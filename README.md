@@ -9,7 +9,7 @@ Este repositório não é uma publicação oficial. Em caso de dúvida, vale o d
 <!-- tabela:inicio -->
 | Lugar | Documentos | Período | Currículos convertidos | Textos históricos | Normas |
 | --- | --- | --- | --- | --- | --- |
-| [Brasil](BR/README.md) | 0 | - | 0 | 0 | [42](BR/normas.md) |
+| [Brasil](BR/README.md) | 1 | 2018 a 2018 | 1 | 0 | [42](BR/normas.md) |
 | [Mato Grosso do Sul](MS/README.md) | 14 | 2019 a 2026 | 2 | 0 | [46](MS/normas.md) |
 <!-- tabela:fim -->
 

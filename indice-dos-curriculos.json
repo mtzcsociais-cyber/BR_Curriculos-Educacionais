@@ -37,6 +37,24 @@
       "situacao": "conferido automaticamente",
       "atualizadoEm": "2026-12-30",
       "arquivo": "MS/ensino-medio-habilidades-essenciais-2022.json"
+    },
+    {
+      "id": "br-em-bncc-2018",
+      "nome": "Brasil: Ensino Médio, Base Nacional Comum Curricular (BNCC)",
+      "uf": "BR",
+      "rede": "nacional",
+      "etapa": "EM",
+      "tipo": "curriculo",
+      "ano": 2018,
+      "uso": {
+        "inicio": 2020,
+        "fim": null
+      },
+      "vigencia": "vigente",
+      "versao": "2018.1",
+      "situacao": "conferido automaticamente",
+      "atualizadoEm": "2026-12-30",
+      "arquivo": "BR/ensino-medio-bncc-2018.json"
     }
   ],
   "historicos": []
