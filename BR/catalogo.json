@@ -1,0 +1,828 @@
+{
+  "formato": "catalogo",
+  "formato_versao": 1,
+  "uf": "BR",
+  "versao": "1.0.0",
+  "atualizado_em": "2026-12-30",
+  "descricao": "Normas e documentos nacionais. Os estados apontam para eles, sem repetir.",
+  "avisos": [],
+  "documentos": [],
+  "documentos_a_localizar": [],
+  "normas": [
+    {
+      "id": "BR-CF-1988",
+      "esfera": "federal",
+      "ato": "Constituição da República Federativa do Brasil de 1988",
+      "data": "1988-10-05",
+      "assunto": "Marco constitucional geral e direito à educação.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-LEI-9394-1996",
+      "esfera": "federal",
+      "ato": "Lei nº 9.394/1996 (LDB)",
+      "data": "1996-12-20",
+      "assunto": "Diretrizes e Bases da Educação Nacional (inclui arts. 12, V e 37).",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-LEI-9503-1997",
+      "esfera": "federal",
+      "ato": "Lei nº 9.503/1997 (CTB)",
+      "data": "1997-09-23",
+      "assunto": "Código de Trânsito Brasileiro (referência transversal).",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-RCNEI-1998",
+      "esfera": "federal",
+      "ato": "Referencial Curricular Nacional para as Escolas Indígenas (RCNEI)",
+      "data": "1998",
+      "assunto": "Orientações para projetos pedagógicos de escolas indígenas.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": "A citação foi conferida nos currículos ligados a ela.",
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-LEI-9795-1999",
+      "esfera": "federal",
+      "ato": "Lei nº 9.795/1999",
+      "data": "1999-04-27",
+      "assunto": "Política Nacional de Educação Ambiental.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-PAR-CNE-CEB-11-2000",
+      "esfera": "federal",
+      "ato": "Parecer CNE/CEB nº 11/2000",
+      "data": "2000",
+      "assunto": "Diretrizes Curriculares Nacionais para a EJA (funções reparadora, equalizadora e qualificadora).",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-LEI-10172-2001",
+      "esfera": "federal",
+      "ato": "Lei nº 10.172/2001",
+      "data": "2001-01-09",
+      "assunto": "Plano Nacional de Educação (2001).",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-LEI-10639-2003",
+      "esfera": "federal",
+      "ato": "Lei nº 10.639/2003",
+      "data": "2003",
+      "assunto": "Inclui História e Cultura Afro-Brasileira no currículo oficial.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": "A citação foi conferida nos currículos ligados a ela.",
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-RES-CNE-CEB-04-2009",
+      "esfera": "federal",
+      "ato": "Resolução CNE/CEB nº 4/2009",
+      "data": "2009",
+      "assunto": "Atendimento Educacional Especializado (AEE) na Educação Especial.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-RES-CNE-CEB-05-2009",
+      "esfera": "federal",
+      "ato": "Resolução CNE/CEB nº 5/2009",
+      "data": "2009-12-17",
+      "assunto": "Diretrizes Curriculares Nacionais para a Educação Infantil (DCNEI).",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-RES-CNE-CEB-03-2010",
+      "esfera": "federal",
+      "ato": "Resolução CNE/CEB nº 3/2010",
+      "data": "2010",
+      "assunto": "Citada no bloco de Educação Especial/EJA do PDF EJA-EF.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-PAR-CNE-CEB-11-2010",
+      "esfera": "federal",
+      "ato": "Parecer CNE/CEB nº 11/2010",
+      "data": "2010-07-07",
+      "assunto": "DCN para o Ensino Fundamental de 9 anos.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-RES-CNE-CEB-07-2010",
+      "esfera": "federal",
+      "ato": "Resolução CNE/CEB nº 7/2010",
+      "data": "2010-12-14",
+      "assunto": "Diretrizes Curriculares Nacionais para o Ensino Fundamental de 9 anos (DCNEF).",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-DEC-7397-2010",
+      "esfera": "federal",
+      "ato": "Decreto nº 7.397/2010",
+      "data": "2010-12-22",
+      "assunto": "Estratégia Nacional de Educação Financeira (ENEF).",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-DEC-7611-2011",
+      "esfera": "federal",
+      "ato": "Decreto nº 7.611/2011",
+      "data": "2011",
+      "assunto": "Educação Especial e Atendimento Educacional Especializado.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-PAR-CNE-CEB-05-2011",
+      "esfera": "federal",
+      "ato": "Parecer CNE/CEB nº 5/2011",
+      "data": "2011",
+      "assunto": "Diretrizes Curriculares Nacionais para o Ensino Médio.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-LEI-12711-2012",
+      "esfera": "federal",
+      "ato": "Lei nº 12.711/2012 (Lei de Cotas)",
+      "data": "2012",
+      "assunto": "Reserva vagas em universidades e institutos federais.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": "A citação foi conferida nos currículos ligados a ela.",
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-RES-CNE-CEB-06-2012",
+      "esfera": "federal",
+      "ato": "Resolução CNE/CEB nº 6/2012",
+      "data": "2012",
+      "assunto": "Diretrizes Curriculares Nacionais da Educação Profissional Técnica de Nível Médio.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": "A citação foi conferida nos currículos ligados a ela.",
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-PAR-CNE-CEB-07-2013",
+      "esfera": "federal",
+      "ato": "Parecer CNE/CEB nº 7/2013",
+      "data": "2013-03-14",
+      "assunto": "Altera redação do art. 31 da Resolução CNE/CEB nº 7/2010.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-LEI-13146-2015",
+      "esfera": "federal",
+      "ato": "Lei nº 13.146/2015 (LBI)",
+      "data": "2015-07-06",
+      "assunto": "Lei Brasileira de Inclusão da Pessoa com Deficiência.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-PAR-CNE-CP-15-2017",
+      "esfera": "federal",
+      "ato": "Parecer CNE/CP nº 15/2017",
+      "data": "2017",
+      "assunto": "Fundamenta a Resolução CNE/CP nº 2/2017 (BNCC).",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-LEI-13415-2017",
+      "esfera": "federal",
+      "ato": "Lei nº 13.415/2017",
+      "data": "2017-02-16",
+      "assunto": "Altera a LDB e institui diretrizes do Novo Ensino Médio.",
+      "situacao": "revogada em parte",
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [
+        "BR-LEI-14945-2024"
+      ],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "confirmada",
+        "fonte": "https://www.ba.gov.br/educacao/noticias/2024-12/991/sancionada-lei-que-reestrutura-o-ensino-medio",
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "id": "BR-BNCC-2017",
+      "esfera": "federal",
+      "ato": "BNCC: EI e EF (homologação)",
+      "data": "2017-12-20",
+      "assunto": "Base Nacional Comum Curricular: Educação Infantil e Ensino Fundamental.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-RES-CNE-CP-02-2017",
+      "esfera": "federal",
+      "ato": "Resolução CNE/CP nº 2/2017",
+      "data": "2017-12-22",
+      "assunto": "Institui e orienta a implantação da BNCC.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-BNCC-2018",
+      "esfera": "federal",
+      "ato": "BNCC: Etapa Ensino Médio (3ª versão complementada e revisada)",
+      "data": "2018",
+      "assunto": "Base Nacional Comum Curricular: Ensino Médio.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-PORT-MEC-1432-2018",
+      "esfera": "federal",
+      "ato": "Portaria MEC nº 1.432/2018",
+      "data": "2018",
+      "assunto": "Referenciais para elaboração dos Itinerários Formativos.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-LEI-13632-2018",
+      "esfera": "federal",
+      "ato": "Lei nº 13.632/2018",
+      "data": "2018-03-06",
+      "assunto": "Altera art. 37 da LDB (educação e aprendizagem ao longo da vida / EJA).",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-RES-CNE-CEB-03-2018",
+      "esfera": "federal",
+      "ato": "Resolução CNE/CEB nº 3/2018",
+      "data": "2018-11-21",
+      "assunto": "Atualiza as Diretrizes Curriculares Nacionais para o Ensino Médio (DCNEM).",
+      "situacao": "revogada",
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [
+        "BR-RES-CNE-CEB-02-2024"
+      ],
+      "observacao": "Revogada pelo art. 43 da Resolução nº 2/2024, salvo a regra de transição do art. 42.",
+      "conferencia": {
+        "nivel": "confirmada",
+        "fonte": "https://www.seduc.pa.gov.br/site/public/upload/arquivo/probncc/RESOLUCAO%20CNE-CEB%202-2024-f599f.pdf",
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "id": "BR-RES-CNE-CP-04-2018",
+      "esfera": "federal",
+      "ato": "Resolução CNE/CP nº 4/2018",
+      "data": "2018-12-17",
+      "assunto": "Institui a BNCC na etapa do Ensino Médio.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-TCT-BNCC-2019",
+      "esfera": "federal",
+      "ato": "MEC: Temas Contemporâneos Transversais na BNCC",
+      "data": "2019",
+      "assunto": "Contexto histórico e pressupostos pedagógicos dos TCT.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-RES-CNE-CP-01-2021",
+      "esfera": "federal",
+      "ato": "Resolução CNE/CP nº 1/2021",
+      "data": "2021-01-05",
+      "assunto": "DCN Gerais para a Educação Profissional e Tecnológica (DCNEPT).",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-LEI-14180-2021",
+      "esfera": "federal",
+      "ato": "Lei nº 14.180/2021",
+      "data": "2021-07-01",
+      "assunto": "Política de Inovação Educação Conectada.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-RES-CNE-CEB-01-2022",
+      "esfera": "federal",
+      "ato": "Resolução CNE/CEB nº 1/2022",
+      "data": "2022-10-04",
+      "assunto": "Normas sobre Computação na Educação Básica: Complemento à BNCC.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-LEI-14533-2023",
+      "esfera": "federal",
+      "ato": "Lei nº 14.533/2023",
+      "data": "2023-01-11",
+      "assunto": "Política Nacional de Educação Digital (PNED).",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-DEC-11713-2023",
+      "esfera": "federal",
+      "ato": "Decreto nº 11.713/2023",
+      "data": "2023-09-26",
+      "assunto": "Estratégia Nacional de Escolas Conectadas.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-LEI-14817-2024",
+      "esfera": "federal",
+      "ato": "Lei Federal nº 14.817/2024",
+      "data": "2024-01-16",
+      "assunto": "Diretrizes para valorização dos profissionais da educação escolar básica pública.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-RES-CENEC-02-2024",
+      "esfera": "federal",
+      "ato": "Resolução CENEC nº 2/2024",
+      "data": "2024-02-22",
+      "assunto": "Parâmetros de conectividade para fins pedagógicos (grafia conforme referência do PDF).",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-LEI-14945-2024",
+      "esfera": "federal",
+      "ato": "Lei nº 14.945/2024",
+      "data": "2024-07-31",
+      "assunto": "Altera a LDB e redefine as regras do Ensino Médio.",
+      "situacao": "vigente",
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": "O art. 5º manda iniciar o novo currículo no ano letivo de 2025.",
+      "conferencia": {
+        "nivel": "confirmada",
+        "fonte": "https://legis.senado.leg.br/norma/39388636/publicacao/39391416",
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "id": "BR-PAR-CNE-CEB-04-2024",
+      "esfera": "federal",
+      "ato": "Parecer CNE/CEB nº 4/2024",
+      "data": "2024-11-07",
+      "assunto": "Revisão das Diretrizes Curriculares Nacionais para o Ensino Médio.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "confirmada",
+        "fonte": "https://www.gov.br/mec/pt-br/cne/pdf/pareceres-do-cne/ceb/2024/pceb004_24.pdf",
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "id": "BR-RES-CNE-CEB-02-2024",
+      "esfera": "federal",
+      "ato": "Resolução CNE/CEB nº 2/2024",
+      "data": "2024-11-13",
+      "assunto": "Institui as Diretrizes Curriculares Nacionais para o Ensino Médio.",
+      "situacao": "vigente",
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [
+        "BR-RES-CNE-CEB-03-2018"
+      ],
+      "revogada_por": [],
+      "observacao": "Efeitos a partir de 02/12/2024. O art. 42 traz regra de transição para quem já estava matriculado. Cópia consultada no site da Seduc/PA.",
+      "conferencia": {
+        "nivel": "confirmada",
+        "fonte": "https://www.seduc.pa.gov.br/site/public/upload/arquivo/probncc/RESOLUCAO%20CNE-CEB%202-2024-f599f.pdf",
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "id": "BR-RES-CNE-CEB-02-2025",
+      "esfera": "federal",
+      "ato": "Resolução CNE/CEB nº 2/2025",
+      "data": "2025-03-21",
+      "assunto": "Diretrizes Operacionais Nacionais sobre dispositivos digitais em espaços escolares e educação digital/midiática.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "BR-RES-CNE-CEB-04-2025",
+      "esfera": "federal",
+      "ato": "Resolução CNE/CEB nº 4/2025",
+      "data": "2025-05-12",
+      "assunto": "Institui os Parâmetros Nacionais para a Oferta dos Itinerários Formativos de Aprofundamento no Ensino Médio.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "confirmada",
+        "fonte": "https://www.gov.br/mec/pt-br/cne/2025/maio-2025/rceb004_25.pdf",
+        "data": "2026-12-30"
+      }
+    }
+  ],
+  "pendencias": [
+    "Conferir na fonte as normas marcadas como \"herdada\".",
+    "Incluir a BNCC como documento e como currículo."
+  ],
+  "historico": [
+    {
+      "versao": "1.0.0",
+      "data": "2026-12-30",
+      "resumo": "Primeira versão, com as normas federais citadas nos currículos de MS."
+    }
+  ]
+}

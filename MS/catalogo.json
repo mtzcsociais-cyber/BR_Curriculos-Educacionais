@@ -1,0 +1,2178 @@
+{
+  "formato": "catalogo",
+  "formato_versao": 1,
+  "uf": "MS",
+  "versao": "1.0.0",
+  "atualizado_em": "2026-12-30",
+  "descricao": "Documentos curriculares da Rede Estadual de Ensino de Mato Grosso do Sul e normas estaduais ligadas a eles.",
+  "avisos": [
+    "Os organizadores são do ciclo 2026. Novas matrizes curriculares valem a partir de 01/01/2027. O organizador de 2027 não foi localizado até 30/12/2026.",
+    "O currículo do Ensino Médio é de 2021, anterior à Lei nº 14.945/2024 e às diretrizes nacionais de 2024.",
+    "EJA: não foi localizado o parecer do CEE/MS que valida o currículo do Ensino Fundamental. Segundo o catálogo anterior, a Deliberação CEE/MS nº 13.203/2025 veda novas matrículas EaD nessa etapa, mas o currículo ainda menciona a EaD."
+  ],
+  "documentos": [
+    {
+      "id": "MS-CR-2019-EIEF",
+      "titulo": "Currículo de Referência de Mato Grosso do Sul: Educação Infantil e Ensino Fundamental",
+      "tipo": "estruturante",
+      "etapas": [
+        "EI",
+        "EF-AI",
+        "EF-AF"
+      ],
+      "modalidade": "regular",
+      "ano": 2019,
+      "versao": "1.09",
+      "isbn": "978-85-65491-12-9",
+      "orgao": "SED/MS e Undime/MS",
+      "organizadores": [
+        "Helio Queiroz Daher",
+        "Kalícia de Brito França",
+        "Manuelina Martins da Silva Arantes Cabral"
+      ],
+      "vigencia": {
+        "situacao": "vigente",
+        "inicio": "2019",
+        "fim": null,
+        "observacao": null
+      },
+      "substitui": [],
+      "substituido_por": [],
+      "nivel": 1,
+      "arquivos": [],
+      "links_oficiais": [
+        {
+          "url": "https://basenacionalcomum.mec.gov.br/images/implementacao/curriculos_estados/ms_curriculo.pdf",
+          "observacao": "Versão 1.09, no site do MEC: a catalogada aqui."
+        },
+        {
+          "url": "https://www.sed.ms.gov.br/wp-content/uploads/2019/07/Curr%C3%ADculo-MS-V26.pdf",
+          "observacao": "Versão 1.03, no site da SED: mais antiga que a catalogada."
+        }
+      ],
+      "arquivo_de_origem": {
+        "nome_original": "ms_curriculo.pdf",
+        "paginas_do_pdf": 821,
+        "tamanho_bytes": 8310433,
+        "sha256": "0cb42b12413c643e3dc1ef958d48dfccbacee9d4bad22517531e1f39d5d657b4",
+        "copia_guardada": null
+      },
+      "paginas_na_ficha_catalografica": 863,
+      "abrangencia": {
+        "educacao_infantil": "5 Campos de Experiências",
+        "ensino_fundamental": [
+          "Língua Portuguesa",
+          "Arte",
+          "Educação Física",
+          "Língua Inglesa",
+          "Língua Espanhola",
+          "Matemática",
+          "Ciências",
+          "Geografia",
+          "História",
+          "Ensino Religioso"
+        ],
+        "modalidades": [
+          "Campo",
+          "Especial",
+          "Indígena",
+          "EJA",
+          "Quilombola"
+        ]
+      },
+      "colunas_do_quadro": null,
+      "codigos": {
+        "padrao": "MS.EI... e MS.EF[ano(s)][componente][número].[s|c|a|d|n].[sequência]",
+        "sufixos": {
+          "s": "sem alteração em relação à BNCC",
+          "c": "contextualizada",
+          "a": "aprofundada",
+          "d": "desdobrada",
+          "n": "nova (específica de MS)"
+        }
+      },
+      "nomes_da_epoca": null,
+      "parecer": "MS-PAR-CEE-351-2018",
+      "base_legal": [
+        "BR-CF-1988",
+        "BR-LEI-9394-1996",
+        "BR-LEI-9503-1997",
+        "BR-RES-CNE-CEB-05-2009",
+        "BR-PAR-CNE-CEB-11-2010",
+        "BR-RES-CNE-CEB-07-2010",
+        "BR-DEC-7397-2010",
+        "BR-PAR-CNE-CEB-07-2013",
+        "BR-BNCC-2017",
+        "MS-DEL-CEE-10814-2016",
+        "MS-RES-P-SED-2766-2017",
+        "MS-PLANO-PROEEA-2018",
+        "MS-PAR-CEE-351-2018",
+        "BR-LEI-10639-2003"
+      ],
+      "base_legal_observacao": null,
+      "baseado_em": [],
+      "observacoes": [
+        "Comparada com a versão 1.05: a diferença está quase toda na revisão do texto e na lista de equipe.",
+        "A ficha catalográfica diz 863 páginas; o PDF tem 821. As páginas 24, 58, 68 e 106 estão em branco."
+      ]
+    },
+    {
+      "id": "MS-CR-2021-EM",
+      "titulo": "Currículo de Referência de Mato Grosso do Sul: Ensino Médio e Novo Ensino Médio",
+      "tipo": "estruturante",
+      "etapas": [
+        "EM"
+      ],
+      "modalidade": "regular",
+      "ano": 2021,
+      "versao": "1.1",
+      "isbn": "978-65-88366-05-9",
+      "orgao": "SED/MS e Undime/MS",
+      "organizadores": [
+        "Helio Queiroz Daher",
+        "Davi de Oliveira Santos",
+        "Marcia Proescholdt Wilhelms"
+      ],
+      "vigencia": {
+        "situacao": "vigente",
+        "inicio": "2021",
+        "fim": null,
+        "observacao": null
+      },
+      "substitui": [],
+      "substituido_por": [],
+      "nivel": 1,
+      "arquivos": [],
+      "links_oficiais": [
+        {
+          "url": "https://www.gov.br/mec/pt-br/novo-ensino-medio/pdfs/RCSEEMS.pdf",
+          "observacao": "Cópia no site do MEC. Versão não conferida."
+        }
+      ],
+      "arquivo_de_origem": {
+        "nome_original": "Currículo de Referência de Mato Grosso do Sul_Ensino Médio.pdf",
+        "paginas_do_pdf": 357,
+        "tamanho_bytes": 4483388,
+        "sha256": "7d3047c91b6cdb87112a50ab6b8b268ad8c48b4fb627ec5883ec02b6b2de9809",
+        "copia_guardada": null
+      },
+      "paginas_na_ficha_catalografica": 375,
+      "abrangencia": {
+        "formacao_geral_basica": [
+          "Linguagens",
+          "Matemática",
+          "Ciências da Natureza",
+          "Ciências Humanas e Sociais Aplicadas"
+        ],
+        "itinerarios_formativos": [
+          "Aprofundamento",
+          "Projetos de Vida",
+          "Eletivas",
+          "Formação Técnica e Profissional"
+        ]
+      },
+      "colunas_do_quadro": null,
+      "codigos": {
+        "padrao": "MS.EM13[LGG|LP|MAT|CNT|CHS][número]",
+        "observacao": "Em Língua Portuguesa, o número sublinhado indica habilidade ligada a duas ou mais competências. O sublinhado se perde na extração do texto."
+      },
+      "nomes_da_epoca": null,
+      "parecer": "MS-PAR-CEE-004-2021",
+      "base_legal": [
+        "BR-LEI-9394-1996",
+        "BR-LEI-13415-2017",
+        "BR-PAR-CNE-CEB-05-2011",
+        "BR-PAR-CNE-CP-15-2017",
+        "BR-RES-CNE-CP-02-2017",
+        "BR-RES-CNE-CEB-03-2018",
+        "BR-RES-CNE-CP-04-2018",
+        "BR-PORT-MEC-1432-2018",
+        "BR-BNCC-2018",
+        "BR-RES-CNE-CP-01-2021",
+        "MS-PAR-CEE-131-2005",
+        "MS-DEL-CEE-10603-2014",
+        "MS-DEL-CEE-10814-2016",
+        "MS-LEI-5287-2018",
+        "MS-RES-SED-3808-2020",
+        "MS-PAR-CEE-004-2021",
+        "BR-RCNEI-1998",
+        "BR-LEI-10639-2003",
+        "BR-RES-CNE-CEB-06-2012"
+      ],
+      "base_legal_observacao": null,
+      "baseado_em": [
+        "MS-CR-2019-EIEF"
+      ],
+      "observacoes": [
+        "Foi escrito com base em normas federais de 2017 e 2018. Duas delas mudaram em 2024: a Lei nº 13.415/2017 foi revogada em parte e a Resolução CNE/CEB nº 3/2018 foi substituída pela nº 2/2024.",
+        "A ficha catalográfica diz 375 páginas; o PDF tem 357."
+      ]
+    },
+    {
+      "id": "MS-CR-2024-EJA-EF",
+      "titulo": "Currículo de Referência de Mato Grosso do Sul: Educação de Jovens e Adultos, etapa do Ensino Fundamental",
+      "tipo": "estruturante",
+      "etapas": [
+        "EF-AF"
+      ],
+      "modalidade": "EJA",
+      "ano": 2024,
+      "versao": "3ª versão (segundo a Apresentação)",
+      "isbn": null,
+      "orgao": "SED/MS (Suped/Comesp)",
+      "organizadores": [
+        "Alfredo Anastácio Neto",
+        "Ana de Fátima Donato"
+      ],
+      "vigencia": {
+        "situacao": "a confirmar",
+        "inicio": "2024",
+        "fim": null,
+        "observacao": "O parecer de validação do CEE/MS não foi localizado."
+      },
+      "substitui": [],
+      "substituido_por": [],
+      "nivel": 1,
+      "arquivos": [],
+      "links_oficiais": [
+        {
+          "url": "https://www.sed.ms.gov.br/wp-content/uploads/2026/02/Curriculo-EJA_EF_2026.pdf",
+          "observacao": "Publicado em fevereiro de 2026."
+        }
+      ],
+      "arquivo_de_origem": {
+        "nome_original": "Curriculo-EJA_EF_2026.pdf",
+        "paginas_do_pdf": 162,
+        "tamanho_bytes": 2989386,
+        "sha256": "48a32566c121f911e183aee408c9531c7905c2ade9ff3e6a1665f858da64ad02",
+        "copia_guardada": null
+      },
+      "paginas_na_ficha_catalografica": null,
+      "abrangencia": {
+        "modulos": [
+          "Sociedade e Meio Ambiente",
+          "Cidadania",
+          "Saúde",
+          "Tecnologia e Mundo do Trabalho"
+        ],
+        "areas_e_paginas_impressas": {
+          "Linguagens": "22-63",
+          "Matemática": "64-90",
+          "Ciências da Natureza": "91-105",
+          "Ciências Humanas": "106-144",
+          "Ensino Religioso": "145-153",
+          "Referências": "154"
+        }
+      },
+      "colunas_do_quadro": null,
+      "codigos": {
+        "padrao": "MS.EJAEF[ano(s)][componente][número].[s|c|a|d|n].[sequência]",
+        "sufixos": {
+          "s": "sem alteração em relação à BNCC",
+          "c": "contextualizada",
+          "a": "aprofundada",
+          "d": "desdobrada",
+          "n": "nova (específica de MS)"
+        },
+        "erros_no_pdf": [
+          "MS.EJAEF06LP01.5.04",
+          "MS.EJAEF06L101.s.01",
+          "MS.EJAEF07L100.n.03",
+          "MS.EJA.EF07LP04.s.07",
+          "MS.EJAEFLI15.s.04",
+          "MS.EJAEFLP01.s.01",
+          "MS.EJAEJAEF69AR34.s.01"
+        ]
+      },
+      "nomes_da_epoca": null,
+      "parecer": null,
+      "base_legal": [
+        "BR-LEI-9394-1996",
+        "BR-LEI-9795-1999",
+        "BR-PAR-CNE-CEB-11-2000",
+        "BR-LEI-10172-2001",
+        "BR-RES-CNE-CEB-04-2009",
+        "BR-RES-CNE-CEB-03-2010",
+        "BR-DEC-7611-2011",
+        "BR-LEI-13415-2017",
+        "BR-BNCC-2017",
+        "BR-BNCC-2018",
+        "BR-LEI-13632-2018",
+        "BR-TCT-BNCC-2019",
+        "MS-DEL-CEE-9090-2009",
+        "MS-PEE-2014-2024",
+        "MS-DEL-CEE-10647-2015",
+        "MS-RES-SED-2960-2015",
+        "MS-RES-SED-2961-2015",
+        "MS-DEL-CEE-11055-2017",
+        "MS-DEL-CEE-11063-2017",
+        "MS-RES-SED-3322-2017",
+        "MS-RES-SED-3351-2017",
+        "MS-DEL-CEE-11883-2019",
+        "MS-RES-SED-3794-2020",
+        "MS-PEE-PRISIONAL-2021-2024",
+        "MS-DEL-CEE-13203-2025",
+        "BR-RCNEI-1998",
+        "BR-LEI-10639-2003",
+        "BR-LEI-12711-2012"
+      ],
+      "base_legal_observacao": null,
+      "baseado_em": [
+        "MS-CR-2019-EIEF"
+      ],
+      "observacoes": [
+        "O nome do arquivo diz 2026, mas a folha de rosto diz 2024.",
+        "O título fala em Ensino Fundamental, mas o texto de Linguagens se dirige aos Anos Finais.",
+        "O texto ainda prevê EaD na EJA. Segundo o catálogo anterior, a Deliberação CEE/MS nº 13.203/2025 veda novas matrículas EaD no Ensino Fundamental.",
+        "No fim do documento, a numeração impressa não coincide com a do PDF: a página 156 impressa é a 160 do PDF."
+      ]
+    },
+    {
+      "id": "MS-CR-2025-EDIG",
+      "titulo": "Currículo da Educação Digital, Midiática e Computacional do Estado de Mato Grosso do Sul",
+      "tipo": "complementar",
+      "etapas": [
+        "EI",
+        "EF-AI",
+        "EF-AF",
+        "EM"
+      ],
+      "modalidade": "regular",
+      "ano": 2025,
+      "versao": "1.3",
+      "isbn": null,
+      "orgao": "SED/MS e Undime/MS",
+      "organizadores": [
+        "José Flávio Rodrigues Siqueira",
+        "Edgar dos Santos Gomes"
+      ],
+      "vigencia": {
+        "situacao": "vigente",
+        "inicio": "2025",
+        "fim": null,
+        "observacao": null
+      },
+      "substitui": [],
+      "substituido_por": [],
+      "nivel": 1,
+      "arquivos": [],
+      "links_oficiais": [
+        {
+          "url": "https://www.sed.ms.gov.br/wp-content/uploads/2026/10/Curriculo-da-Educacao-Digital-Versao-1.3.pdf",
+          "observacao": "Versão 1.3, publicada em outubro de 2026: a catalogada aqui e a mais nova localizada."
+        },
+        {
+          "url": "https://www.sed.ms.gov.br/wp-content/uploads/2026/06/Curriculo-da-Educacao-Digital-Versao-1.2.pdf",
+          "observacao": "Versão 1.2, publicada em junho de 2026."
+        },
+        {
+          "url": "https://www.sed.ms.gov.br/wp-content/uploads/2026/03/Curriculo-da-Educacao-Digital-Versao-1.1.pdf",
+          "observacao": "Versão 1.1, publicada em março de 2026."
+        }
+      ],
+      "arquivo_de_origem": {
+        "nome_original": "Currículo de Referência de Mato Grosso do Sul_Educação Digital, Midiática e Computacional.pdf",
+        "paginas_do_pdf": 611,
+        "tamanho_bytes": 10891526,
+        "sha256": "025c80f8ccb50c524163df9056733a77d3324c01877c1402305f35c9faaa6df4",
+        "copia_guardada": null
+      },
+      "paginas_na_ficha_catalografica": null,
+      "abrangencia": {
+        "eixos": [
+          "Pensamento Computacional",
+          "Mundo Digital",
+          "Cultura Digital"
+        ],
+        "uso": "integrado aos outros componentes ou como componente próprio"
+      },
+      "colunas_do_quadro": null,
+      "codigos": {
+        "padrao": "[EI|EF|EM][ano(s)]CO[número], ligados a habilidades MS.*"
+      },
+      "nomes_da_epoca": null,
+      "parecer": "MS-PAR-CEE-060-2025",
+      "base_legal": [
+        "BR-LEI-13146-2015",
+        "BR-RES-CNE-CP-02-2017",
+        "BR-RES-CNE-CP-01-2021",
+        "BR-LEI-14180-2021",
+        "BR-RES-CNE-CEB-01-2022",
+        "BR-LEI-14533-2023",
+        "BR-DEC-11713-2023",
+        "BR-LEI-14817-2024",
+        "BR-RES-CENEC-02-2024",
+        "BR-RES-CNE-CEB-02-2025",
+        "MS-RES-SED-4244-2024",
+        "MS-PAR-CEE-060-2025"
+      ],
+      "base_legal_observacao": null,
+      "baseado_em": [
+        "MS-CR-2019-EIEF",
+        "MS-CR-2021-EM"
+      ],
+      "observacoes": [
+        "Comparada com a versão 1.1: traz os mesmos códigos; mudaram os nomes de prefeitos, secretários e equipe.",
+        "A capa diz \"V 1.0\" em todas as versões. Vale o número da página de Produção.",
+        "As escolas do Sistema Estadual usam este currículo por adesão (Parecer Orientativo nº 60/2025)."
+      ]
+    },
+    {
+      "id": "MS-MAT-2022-HE",
+      "titulo": "Matriz de Habilidades Essenciais",
+      "tipo": "priorizacao",
+      "etapas": [
+        "EF-AI",
+        "EF-AF",
+        "EM"
+      ],
+      "modalidade": "regular",
+      "ano": 2022,
+      "versao": null,
+      "isbn": null,
+      "orgao": "SED/MS (Suped/Copef/Copemep)",
+      "organizadores": [],
+      "vigencia": {
+        "situacao": "vigente",
+        "inicio": "2022",
+        "fim": null,
+        "observacao": "Em uso na recomposição das aprendizagens."
+      },
+      "substitui": [],
+      "substituido_por": [],
+      "nivel": 3,
+      "arquivos": [
+        "MS/ensino-medio-habilidades-essenciais-2022.json"
+      ],
+      "links_oficiais": [],
+      "arquivo_de_origem": {
+        "nome_original": "Matriz de Habilidades Essenciais - REEMS.pdf",
+        "paginas_do_pdf": 235,
+        "tamanho_bytes": 3611964,
+        "sha256": "a4b42090a42b3cbb52327a3f1998226118c887e9c38b2ee162d0720ca391cd0f",
+        "copia_guardada": null
+      },
+      "paginas_na_ficha_catalografica": null,
+      "abrangencia": {
+        "anos": "do 2º ano do Fundamental ao 3º do Médio; o 1º ano traz só sugestões de acolhimento",
+        "areas": [
+          "Linguagens",
+          "Matemática",
+          "Ciências Humanas",
+          "Ciências da Natureza",
+          "Terra, Vida e Trabalho"
+        ]
+      },
+      "colunas_do_quadro": null,
+      "codigos": {
+        "padrao": "MS.EF..., MS.EM13... e MS.EM13TVT.00...",
+        "observacao": "Os códigos de Terra, Vida e Trabalho têm grafia irregular no PDF."
+      },
+      "nomes_da_epoca": null,
+      "parecer": null,
+      "base_legal": [
+        "BR-LEI-9394-1996",
+        "MS-RES-SED-4026-2022",
+        "MS-RES-SED-4161-2023"
+      ],
+      "base_legal_observacao": null,
+      "baseado_em": [
+        "MS-CR-2019-EIEF",
+        "MS-CR-2021-EM"
+      ],
+      "observacoes": [
+        "O PDF não traz o ano. A data veio do próprio arquivo (11/04/2022) e da Resolução/SED nº 4.026/2022.",
+        "Não tem divisão por bimestre.",
+        "O sumário escreve \"Tranbalho\" em vez de \"Trabalho\".",
+        "Convertida só a parte do Ensino Médio."
+      ]
+    },
+    {
+      "id": "MS-ORG-2026-EM-FGB",
+      "titulo": "Organizador Curricular 2026: Formação Geral Básica, Ensino Médio",
+      "tipo": "organizador_anual",
+      "etapas": [
+        "EM"
+      ],
+      "modalidade": "regular",
+      "ano": 2026,
+      "versao": null,
+      "isbn": null,
+      "orgao": "SED/MS (Sudeb)",
+      "organizadores": [],
+      "vigencia": {
+        "situacao": "vigente",
+        "inicio": "2026-01-01",
+        "fim": "2026-12-31",
+        "observacao": "O PDF traz o ano, mas não declara data de fim. O fim foi deduzido das matrizes curriculares de 2027 (Resolução/SED nº 4.559/2026)."
+      },
+      "substitui": [],
+      "substituido_por": [],
+      "nivel": 3,
+      "arquivos": [
+        "MS/ensino-medio-curriculo-2026.json"
+      ],
+      "links_oficiais": [],
+      "arquivo_de_origem": {
+        "nome_original": "ORGANIZADOR CURRICULAR - 2026 - Formação Geral Básica - ENSINO MÉDIO.pdf",
+        "paginas_do_pdf": 252,
+        "tamanho_bytes": 48838467,
+        "sha256": "96fc7e33b9e24d922b35ba4ecc0c6f03ae3001fcc63c167102cd846567fc4e5c",
+        "copia_guardada": null
+      },
+      "paginas_na_ficha_catalografica": null,
+      "abrangencia": {
+        "componentes": [
+          "Língua Portuguesa",
+          "Literatura e Produção Textual",
+          "Língua Inglesa",
+          "Arte",
+          "Educação Física",
+          "Matemática",
+          "Matemática-Geometria",
+          "História",
+          "Geografia",
+          "Filosofia",
+          "Sociologia",
+          "Biologia",
+          "Química",
+          "Física"
+        ],
+        "periodos": "4 bimestres"
+      },
+      "colunas_do_quadro": [
+        "Habilidade",
+        "Objeto de conhecimento",
+        "Conteúdo detalhado/complementar"
+      ],
+      "codigos": {
+        "padrao": "MS.EM13[LGG|LP|MAT|CNT|CHS][número]"
+      },
+      "nomes_da_epoca": null,
+      "parecer": null,
+      "base_legal": [
+        "MS-RES-SED-4363-2024",
+        "MS-RES-SED-4483-2025",
+        "MS-RES-SED-4490-2025",
+        "MS-RES-SED-4502-2026"
+      ],
+      "base_legal_observacao": "O PDF não cita essas resoluções pelo número. O vínculo foi feito pelo ano letivo.",
+      "baseado_em": [
+        "MS-CR-2021-EM"
+      ],
+      "observacoes": [
+        "O PDF guarda bimestres antigos escondidos sob os visíveis. A extração do texto precisa ser conferida com a imagem.",
+        "As páginas 42 a 45 (Literatura) dizem 1º ano, mas estão na seção do 2º ano.",
+        "O próprio documento se define como orientador, não obrigatório."
+      ]
+    },
+    {
+      "id": "MS-ORG-2026-EM-RA",
+      "titulo": "Organizador Curricular 2026: Recomposição das Aprendizagens, Ensino Médio",
+      "tipo": "organizador_anual",
+      "etapas": [
+        "EM"
+      ],
+      "modalidade": "regular",
+      "ano": 2026,
+      "versao": null,
+      "isbn": null,
+      "orgao": "SED/MS (Sudeb)",
+      "organizadores": [],
+      "vigencia": {
+        "situacao": "vigente",
+        "inicio": "2026-01-01",
+        "fim": "2026-12-31",
+        "observacao": "O PDF traz o ano, mas não declara data de fim. O fim foi deduzido das matrizes curriculares de 2027 (Resolução/SED nº 4.559/2026)."
+      },
+      "substitui": [],
+      "substituido_por": [],
+      "nivel": 1,
+      "arquivos": [],
+      "links_oficiais": [],
+      "arquivo_de_origem": {
+        "nome_original": "ORGANIZADOR CURRICULAR - RECOMPOSIÇÃO DAS APRENDIZAGENS - 2026.pdf",
+        "paginas_do_pdf": 37,
+        "tamanho_bytes": 7186257,
+        "sha256": "cdced63018c59e6ccf87fe58b177f8ccc9622ac7c4b0d4f418be2c6cff43ae3f",
+        "copia_guardada": null
+      },
+      "paginas_na_ficha_catalografica": null,
+      "abrangencia": {
+        "componentes": [
+          "Língua Portuguesa - RA",
+          "Matemática - RA"
+        ],
+        "anos": "1º ao 3º"
+      },
+      "colunas_do_quadro": null,
+      "codigos": {
+        "padrao": "D[número].MSRALP e D[número][ano][bimestre].MSRAMAT",
+        "observacao": "São descritores, não habilidades. O PDF não traz tabela que os ligue aos códigos MS.EM13."
+      },
+      "nomes_da_epoca": null,
+      "parecer": null,
+      "base_legal": [
+        "MS-RES-SED-4363-2024",
+        "MS-RES-SED-4483-2025",
+        "MS-RES-SED-4490-2025",
+        "MS-RES-SED-4502-2026"
+      ],
+      "base_legal_observacao": "O PDF não cita essas resoluções pelo número. O vínculo foi feito pelo ano letivo.",
+      "baseado_em": [
+        "MS-CR-2021-EM",
+        "MS-MAT-2022-HE"
+      ],
+      "observacoes": [
+        "A página 3 repete, por engano, o título do Organizador da Formação Geral Básica."
+      ]
+    },
+    {
+      "id": "MS-ORG-2026-EF-AI-LING",
+      "titulo": "Organizador Curricular 2026: Base Nacional Comum, Linguagens, Anos Iniciais",
+      "tipo": "organizador_anual",
+      "etapas": [
+        "EF-AI"
+      ],
+      "modalidade": "regular",
+      "ano": 2026,
+      "versao": null,
+      "isbn": null,
+      "orgao": "SED/MS (Sudeb/CEIEF)",
+      "organizadores": [
+        "Vanderlis Legramante Barbosa",
+        "Sabrina Terezinha Pinto"
+      ],
+      "vigencia": {
+        "situacao": "vigente",
+        "inicio": "2026-01-01",
+        "fim": "2026-12-31",
+        "observacao": "O PDF traz o ano, mas não declara data de fim. O fim foi deduzido das matrizes curriculares de 2027 (Resolução/SED nº 4.559/2026)."
+      },
+      "substitui": [],
+      "substituido_por": [],
+      "nivel": 1,
+      "arquivos": [],
+      "links_oficiais": [],
+      "arquivo_de_origem": {
+        "nome_original": "Organizador Curricular Base Comum 2026 - Anos Iniciais - Linguagens.pdf",
+        "paginas_do_pdf": 282,
+        "tamanho_bytes": 17220642,
+        "sha256": "f75649caf14cb35d14f8184eb3604cd1efd446c21b4ce9b03e4fb2ae1ce5fb5c",
+        "copia_guardada": null
+      },
+      "paginas_na_ficha_catalografica": null,
+      "abrangencia": {
+        "componentes": [
+          "Língua Portuguesa",
+          "Língua Portuguesa - RA",
+          "Língua Inglesa",
+          "Arte",
+          "Educação Física"
+        ],
+        "periodos": "4 bimestres"
+      },
+      "colunas_do_quadro": [
+        "Código da habilidade e descrição",
+        "Objeto de conhecimento",
+        "Expectativa de aprendizagem"
+      ],
+      "codigos": {
+        "padrao": "MS.EF[ano(s)][componente][número].[s|c|a|d|n].[sequência]",
+        "sufixos": {
+          "s": "sem alteração em relação à BNCC",
+          "c": "contextualizada",
+          "a": "aprofundada",
+          "d": "desdobrada",
+          "n": "nova (específica de MS)"
+        }
+      },
+      "nomes_da_epoca": null,
+      "parecer": null,
+      "base_legal": [
+        "MS-RES-SED-4363-2024",
+        "MS-RES-SED-4483-2025",
+        "MS-RES-SED-4490-2025",
+        "MS-RES-SED-4502-2026"
+      ],
+      "base_legal_observacao": "O PDF não cita essas resoluções pelo número. O vínculo foi feito pelo ano letivo.",
+      "baseado_em": [
+        "MS-CR-2019-EIEF"
+      ],
+      "observacoes": [
+        "O título gravado nas propriedades do PDF está errado (\"Anos Finais - Parte Diversificada\"). O conteúdo é de Linguagens, Anos Iniciais."
+      ]
+    },
+    {
+      "id": "MS-ORG-2026-EF-AF-LING",
+      "titulo": "Organizador Curricular 2026: Base Nacional Comum, Linguagens, Anos Finais",
+      "tipo": "organizador_anual",
+      "etapas": [
+        "EF-AF"
+      ],
+      "modalidade": "regular",
+      "ano": 2026,
+      "versao": null,
+      "isbn": null,
+      "orgao": "SED/MS (Sudeb/CEIEF)",
+      "organizadores": [
+        "Vanderlis Legramante Barbosa",
+        "Sabrina Terezinha Pinto"
+      ],
+      "vigencia": {
+        "situacao": "vigente",
+        "inicio": "2026-01-01",
+        "fim": "2026-12-31",
+        "observacao": "O PDF traz o ano, mas não declara data de fim. O fim foi deduzido das matrizes curriculares de 2027 (Resolução/SED nº 4.559/2026)."
+      },
+      "substitui": [],
+      "substituido_por": [],
+      "nivel": 1,
+      "arquivos": [],
+      "links_oficiais": [],
+      "arquivo_de_origem": {
+        "nome_original": "Organizador Curricular Base Comum 2026 - Anos Finais - Linguagens.pdf",
+        "paginas_do_pdf": 329,
+        "tamanho_bytes": 19907653,
+        "sha256": "d6b3d956bdc27a19c46555c2d7da5d24e98b7dc8b68c56c59c89ef09fa8119e9",
+        "copia_guardada": null
+      },
+      "paginas_na_ficha_catalografica": null,
+      "abrangencia": {
+        "componentes": [
+          "Língua Portuguesa",
+          "Língua Portuguesa - RA",
+          "Língua Inglesa",
+          "Arte",
+          "Educação Física",
+          "Língua Espanhola"
+        ],
+        "periodos": "4 bimestres"
+      },
+      "colunas_do_quadro": [
+        "Código da habilidade e descrição",
+        "Objeto de conhecimento",
+        "Expectativa de aprendizagem"
+      ],
+      "codigos": {
+        "padrao": "MS.EF[ano(s)][componente][número].[s|c|a|d|n].[sequência]",
+        "sufixos": {
+          "s": "sem alteração em relação à BNCC",
+          "c": "contextualizada",
+          "a": "aprofundada",
+          "d": "desdobrada",
+          "n": "nova (específica de MS)"
+        }
+      },
+      "nomes_da_epoca": null,
+      "parecer": null,
+      "base_legal": [
+        "MS-RES-SED-4363-2024",
+        "MS-RES-SED-4483-2025",
+        "MS-RES-SED-4490-2025",
+        "MS-RES-SED-4502-2026"
+      ],
+      "base_legal_observacao": "O PDF não cita essas resoluções pelo número. O vínculo foi feito pelo ano letivo.",
+      "baseado_em": [
+        "MS-CR-2019-EIEF"
+      ],
+      "observacoes": [
+        "Em Língua Portuguesa há uma quarta coluna: \"Sugestão de material didático complementar\"."
+      ]
+    },
+    {
+      "id": "MS-ORG-2026-EF-MAT",
+      "titulo": "Organizador Curricular 2026: Base Nacional Comum, Matemática, Anos Iniciais e Finais",
+      "tipo": "organizador_anual",
+      "etapas": [
+        "EF-AI",
+        "EF-AF"
+      ],
+      "modalidade": "regular",
+      "ano": 2026,
+      "versao": null,
+      "isbn": null,
+      "orgao": "SED/MS (Sudeb/CEIEF)",
+      "organizadores": [
+        "Vanderlis Legramante Barbosa",
+        "Sabrina Terezinha Pinto"
+      ],
+      "vigencia": {
+        "situacao": "vigente",
+        "inicio": "2026-01-01",
+        "fim": "2026-12-31",
+        "observacao": "O PDF traz o ano, mas não declara data de fim. O fim foi deduzido das matrizes curriculares de 2027 (Resolução/SED nº 4.559/2026)."
+      },
+      "substitui": [],
+      "substituido_por": [],
+      "nivel": 1,
+      "arquivos": [],
+      "links_oficiais": [],
+      "arquivo_de_origem": {
+        "nome_original": "Organizador Curricular Base Comum 2026 - Matemática.pdf",
+        "paginas_do_pdf": 150,
+        "tamanho_bytes": 10476820,
+        "sha256": "48f4c0e1664d32b6840c5ae9ded5dc41cd4cbf91c093d6ab2211cc302fcbbfb6",
+        "copia_guardada": null
+      },
+      "paginas_na_ficha_catalografica": null,
+      "abrangencia": {
+        "componentes": [
+          "Matemática",
+          "Matemática - RA"
+        ],
+        "periodos": "4 bimestres"
+      },
+      "colunas_do_quadro": [
+        "Código da habilidade e descrição",
+        "Objeto de conhecimento",
+        "Expectativa de aprendizagem"
+      ],
+      "codigos": {
+        "padrao": "MS.EF[ano(s)][componente][número].[s|c|a|d|n].[sequência]",
+        "sufixos": {
+          "s": "sem alteração em relação à BNCC",
+          "c": "contextualizada",
+          "a": "aprofundada",
+          "d": "desdobrada",
+          "n": "nova (específica de MS)"
+        }
+      },
+      "nomes_da_epoca": null,
+      "parecer": null,
+      "base_legal": [
+        "MS-RES-SED-4363-2024",
+        "MS-RES-SED-4483-2025",
+        "MS-RES-SED-4490-2025",
+        "MS-RES-SED-4502-2026"
+      ],
+      "base_legal_observacao": "O PDF não cita essas resoluções pelo número. O vínculo foi feito pelo ano letivo.",
+      "baseado_em": [
+        "MS-CR-2019-EIEF"
+      ],
+      "observacoes": []
+    },
+    {
+      "id": "MS-ORG-2026-EF-CN",
+      "titulo": "Organizador Curricular 2026: Base Nacional Comum, Ciências da Natureza, Anos Iniciais e Finais",
+      "tipo": "organizador_anual",
+      "etapas": [
+        "EF-AI",
+        "EF-AF"
+      ],
+      "modalidade": "regular",
+      "ano": 2026,
+      "versao": null,
+      "isbn": null,
+      "orgao": "SED/MS (Sudeb/CEIEF)",
+      "organizadores": [
+        "Vanderlis Legramante Barbosa",
+        "Sabrina Terezinha Pinto"
+      ],
+      "vigencia": {
+        "situacao": "vigente",
+        "inicio": "2026-01-01",
+        "fim": "2026-12-31",
+        "observacao": "O PDF traz o ano, mas não declara data de fim. O fim foi deduzido das matrizes curriculares de 2027 (Resolução/SED nº 4.559/2026)."
+      },
+      "substitui": [],
+      "substituido_por": [],
+      "nivel": 1,
+      "arquivos": [],
+      "links_oficiais": [],
+      "arquivo_de_origem": {
+        "nome_original": "Organizador Curricular Base Comum 2026 - Ciências.pdf",
+        "paginas_do_pdf": 51,
+        "tamanho_bytes": 4441785,
+        "sha256": "0c0434020a3c029b7a4f60ae20dbe0e7551d57ecf519659d197408207621000f",
+        "copia_guardada": null
+      },
+      "paginas_na_ficha_catalografica": null,
+      "abrangencia": {
+        "componentes": [
+          "Ciências"
+        ],
+        "periodos": "4 bimestres"
+      },
+      "colunas_do_quadro": [
+        "Código da habilidade e descrição",
+        "Objeto de conhecimento",
+        "Expectativa de aprendizagem"
+      ],
+      "codigos": {
+        "padrao": "MS.EF[ano(s)][componente][número].[s|c|a|d|n].[sequência]",
+        "sufixos": {
+          "s": "sem alteração em relação à BNCC",
+          "c": "contextualizada",
+          "a": "aprofundada",
+          "d": "desdobrada",
+          "n": "nova (específica de MS)"
+        }
+      },
+      "nomes_da_epoca": null,
+      "parecer": null,
+      "base_legal": [
+        "MS-RES-SED-4363-2024",
+        "MS-RES-SED-4483-2025",
+        "MS-RES-SED-4490-2025",
+        "MS-RES-SED-4502-2026"
+      ],
+      "base_legal_observacao": "O PDF não cita essas resoluções pelo número. O vínculo foi feito pelo ano letivo.",
+      "baseado_em": [
+        "MS-CR-2019-EIEF"
+      ],
+      "observacoes": []
+    },
+    {
+      "id": "MS-ORG-2026-EF-CH",
+      "titulo": "Organizador Curricular 2026: Base Nacional Comum, Ciências Humanas, Anos Iniciais e Finais",
+      "tipo": "organizador_anual",
+      "etapas": [
+        "EF-AI",
+        "EF-AF"
+      ],
+      "modalidade": "regular",
+      "ano": 2026,
+      "versao": null,
+      "isbn": null,
+      "orgao": "SED/MS (Sudeb/CEIEF)",
+      "organizadores": [
+        "Vanderlis Legramante Barbosa",
+        "Sabrina Terezinha Pinto"
+      ],
+      "vigencia": {
+        "situacao": "vigente",
+        "inicio": "2026-01-01",
+        "fim": "2026-12-31",
+        "observacao": "O PDF traz o ano, mas não declara data de fim. O fim foi deduzido das matrizes curriculares de 2027 (Resolução/SED nº 4.559/2026)."
+      },
+      "substitui": [],
+      "substituido_por": [],
+      "nivel": 1,
+      "arquivos": [],
+      "links_oficiais": [],
+      "arquivo_de_origem": {
+        "nome_original": "Organizador Curricular Base Comum 2026 - Ciências Humanas.pdf",
+        "paginas_do_pdf": 119,
+        "tamanho_bytes": 6219347,
+        "sha256": "72b68805750252ebf4488dfabe30de681100140a981e2599ad30bdf121a636cd",
+        "copia_guardada": null
+      },
+      "paginas_na_ficha_catalografica": null,
+      "abrangencia": {
+        "componentes": [
+          "Geografia",
+          "História"
+        ],
+        "periodos": "4 bimestres"
+      },
+      "colunas_do_quadro": [
+        "Código da habilidade e descrição",
+        "Objeto de conhecimento",
+        "Expectativa de aprendizagem"
+      ],
+      "codigos": {
+        "padrao": "MS.EF[ano(s)][componente][número].[s|c|a|d|n].[sequência]",
+        "sufixos": {
+          "s": "sem alteração em relação à BNCC",
+          "c": "contextualizada",
+          "a": "aprofundada",
+          "d": "desdobrada",
+          "n": "nova (específica de MS)"
+        }
+      },
+      "nomes_da_epoca": null,
+      "parecer": null,
+      "base_legal": [
+        "MS-RES-SED-4363-2024",
+        "MS-RES-SED-4483-2025",
+        "MS-RES-SED-4490-2025",
+        "MS-RES-SED-4502-2026"
+      ],
+      "base_legal_observacao": "O PDF não cita essas resoluções pelo número. O vínculo foi feito pelo ano letivo.",
+      "baseado_em": [
+        "MS-CR-2019-EIEF"
+      ],
+      "observacoes": []
+    },
+    {
+      "id": "MS-ORG-2026-EF-AI-PD",
+      "titulo": "Organizador Curricular 2026: Parte Diversificada, Anos Iniciais",
+      "tipo": "organizador_anual",
+      "etapas": [
+        "EF-AI"
+      ],
+      "modalidade": "regular",
+      "ano": 2026,
+      "versao": null,
+      "isbn": null,
+      "orgao": "SED/MS (Sudeb/CEIEF)",
+      "organizadores": [
+        "Vanderlis Legramante Barbosa",
+        "Sabrina Terezinha Pinto"
+      ],
+      "vigencia": {
+        "situacao": "vigente",
+        "inicio": "2026-01-01",
+        "fim": "2026-12-31",
+        "observacao": "O PDF traz o ano, mas não declara data de fim. O fim foi deduzido das matrizes curriculares de 2027 (Resolução/SED nº 4.559/2026)."
+      },
+      "substitui": [],
+      "substituido_por": [],
+      "nivel": 1,
+      "arquivos": [],
+      "links_oficiais": [],
+      "arquivo_de_origem": {
+        "nome_original": "Organizador Curricular 2026 - Anos Iniciais - Parte Diversificada.pdf",
+        "paginas_do_pdf": 138,
+        "tamanho_bytes": 6586752,
+        "sha256": "0b376891bb05fc33c9c959eeaed0dac7f3963016ce76c584b07e0b65b815ac6f",
+        "copia_guardada": null
+      },
+      "paginas_na_ficha_catalografica": null,
+      "abrangencia": {
+        "componentes": [
+          "Leitura e Produção Textual",
+          "Ciências Humanas e Sociedade",
+          "Letramento e Raciocínio Matemático",
+          "Ciências Naturais na Contemporaneidade"
+        ],
+        "periodos": "4 bimestres"
+      },
+      "colunas_do_quadro": [
+        "Código da habilidade e descrição",
+        "Objeto de conhecimento",
+        "Expectativa de aprendizagem"
+      ],
+      "codigos": {
+        "padrao": "MS.EF[ano(s)][componente][número].[s|c|a|d|n].[sequência]",
+        "sufixos": {
+          "s": "sem alteração em relação à BNCC",
+          "c": "contextualizada",
+          "a": "aprofundada",
+          "d": "desdobrada",
+          "n": "nova (específica de MS)"
+        }
+      },
+      "nomes_da_epoca": null,
+      "parecer": null,
+      "base_legal": [
+        "MS-RES-SED-4363-2024",
+        "MS-RES-SED-4483-2025",
+        "MS-RES-SED-4490-2025",
+        "MS-RES-SED-4502-2026"
+      ],
+      "base_legal_observacao": "O PDF não cita essas resoluções pelo número. O vínculo foi feito pelo ano letivo.",
+      "baseado_em": [
+        "MS-CR-2019-EIEF"
+      ],
+      "observacoes": []
+    },
+    {
+      "id": "MS-ORG-2026-EF-AF-PD",
+      "titulo": "Organizador Curricular 2026: Parte Diversificada, Anos Finais",
+      "tipo": "organizador_anual",
+      "etapas": [
+        "EF-AF"
+      ],
+      "modalidade": "regular",
+      "ano": 2026,
+      "versao": null,
+      "isbn": null,
+      "orgao": "SED/MS (Sudeb/CEIEF)",
+      "organizadores": [
+        "Vanderlis Legramante Barbosa",
+        "Sabrina Terezinha Pinto"
+      ],
+      "vigencia": {
+        "situacao": "vigente",
+        "inicio": "2026-01-01",
+        "fim": "2026-12-31",
+        "observacao": "O PDF traz o ano, mas não declara data de fim. O fim foi deduzido das matrizes curriculares de 2027 (Resolução/SED nº 4.559/2026)."
+      },
+      "substitui": [],
+      "substituido_por": [],
+      "nivel": 1,
+      "arquivos": [],
+      "links_oficiais": [],
+      "arquivo_de_origem": {
+        "nome_original": "Organizador Curricular 2026 - Anos Finais - Parte Diversificada.pdf",
+        "paginas_do_pdf": 159,
+        "tamanho_bytes": 8315178,
+        "sha256": "26c423ad6d04b79487edf0259b0593a75898c82ff72afc4bf2ea2822b0fbc85f",
+        "copia_guardada": null
+      },
+      "paginas_na_ficha_catalografica": null,
+      "abrangencia": {
+        "componentes": [
+          "Letramento e Raciocínio Matemático",
+          "Ciências Humanas e Sociedade",
+          "Leitura e Produção Textual",
+          "Ciências Naturais na Contemporaneidade",
+          "Literatura, Arte e Movimento"
+        ],
+        "periodos": "4 bimestres"
+      },
+      "colunas_do_quadro": [
+        "Código da habilidade e descrição",
+        "Objeto de conhecimento",
+        "Expectativa de aprendizagem"
+      ],
+      "codigos": {
+        "padrao": "MS.EF[ano(s)][componente][número].[s|c|a|d|n].[sequência]",
+        "sufixos": {
+          "s": "sem alteração em relação à BNCC",
+          "c": "contextualizada",
+          "a": "aprofundada",
+          "d": "desdobrada",
+          "n": "nova (específica de MS)"
+        }
+      },
+      "nomes_da_epoca": null,
+      "parecer": null,
+      "base_legal": [
+        "MS-RES-SED-4363-2024",
+        "MS-RES-SED-4483-2025",
+        "MS-RES-SED-4490-2025",
+        "MS-RES-SED-4502-2026"
+      ],
+      "base_legal_observacao": "O PDF não cita essas resoluções pelo número. O vínculo foi feito pelo ano letivo.",
+      "baseado_em": [
+        "MS-CR-2019-EIEF"
+      ],
+      "observacoes": []
+    }
+  ],
+  "documentos_a_localizar": [
+    {
+      "titulo": "Currículo de Referência de MS: EJA, Ensino Médio",
+      "arquivo": "Curriculo-de-Referencia_EJA-MS.pdf",
+      "observacao": "Publicado no site da SED em novembro de 2022, segundo o catálogo anterior."
+    }
+  ],
+  "normas": [
+    {
+      "id": "MS-PAR-CEE-131-2005",
+      "esfera": "estadual",
+      "ato": "Parecer Orientativo CEE/MS nº 131/2005",
+      "data": "2005",
+      "assunto": null,
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": "http://www.cee.ms.gov.br/wp-content/uploads/2015/08/par-131-20051.pdf",
+        "data": null
+      }
+    },
+    {
+      "id": "MS-DEL-CEE-9160-2009",
+      "esfera": "estadual",
+      "ato": "Deliberação CEE/MS nº 9.160/2009",
+      "data": "2009",
+      "assunto": null,
+      "situacao": "revogada em parte",
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": "Arts. 2º a 5º revogados pela Deliberação CEE/MS nº 13.203/2025.",
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-DEL-CEE-9090-2009",
+      "esfera": "estadual",
+      "ato": "Deliberação CEE/MS nº 9.090/2009",
+      "data": "2009-05-15",
+      "assunto": "Estabelece normas para Cursos de Educação de Jovens e Adultos e Exames Supletivos no Sistema Estadual de Ensino de MS.",
+      "situacao": "alterada",
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [
+        "MS-DEL-CEE-12936-2024",
+        "MS-DEL-CEE-13203-2025"
+      ],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": "Art. 58 revogado pela Deliberação CEE/MS nº 13.203/2025.",
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-DEL-CEE-10603-2014",
+      "esfera": "estadual",
+      "ato": "Deliberação CEE/MS nº 10.603/2014",
+      "data": "2014-12-18",
+      "assunto": "Fixa normas para a oferta da educação profissional técnica de nível médio no Sistema Estadual de Ensino de Mato Grosso do Sul, e dá outras providências.",
+      "situacao": "alterada",
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [
+        "MS-DEL-CEE-12936-2024"
+      ],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": "O art. 11 prevê articulação com a EJA.",
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": "http://www.cee.ms.gov.br/wp-content/uploads/2015/08/del.10.603.pdf",
+        "data": null
+      }
+    },
+    {
+      "id": "MS-DEL-CEE-10647-2015",
+      "esfera": "estadual",
+      "ato": "Deliberação CEE/MS nº 10.647/2015",
+      "data": "2015",
+      "assunto": "Normatiza a oferta da Educação Escolar Indígena em MS.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-RES-SED-2960-2015",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 2.960/2015",
+      "data": "2015-04-27",
+      "assunto": "Educação Escolar Indígena: território etnoeducacional Povos do Pantanal.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-RES-SED-2961-2015",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 2.961/2015",
+      "data": "2015-04-27",
+      "assunto": "Educação Escolar Indígena: território etnoeducacional Cone Sul.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-DEL-CEE-10814-2016",
+      "esfera": "estadual",
+      "ato": "Deliberação CEE/MS nº 10.814/2016",
+      "data": "2016-03-10",
+      "assunto": "Estabelece normas para a Educação Básica no Sistema Estadual de Ensino de Mato Grosso do Sul.",
+      "situacao": "alterada",
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [
+        "MS-DEL-CEE-12936-2024"
+      ],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": "http://www.cee.ms.gov.br/wp-content/uploads/sites/84/2015/08/Del.-10.814-2016.pdf",
+        "data": null
+      }
+    },
+    {
+      "id": "MS-DEL-CEE-11055-2017",
+      "esfera": "estadual",
+      "ato": "Deliberação CEE/MS nº 11.055/2017",
+      "data": "2017-06-26",
+      "assunto": null,
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-DEL-CEE-11063-2017",
+      "esfera": "estadual",
+      "ato": "Deliberação CEE/MS nº 11.063/2017",
+      "data": "2017-07-13",
+      "assunto": null,
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-RES-P-SED-2766-2017",
+      "esfera": "estadual",
+      "ato": "Resolução 'P' SED nº 2.766/2017",
+      "data": "2017-08-28",
+      "assunto": "Constitui a Comissão Estadual para a Implementação da BNCC em MS.",
+      "situacao": null,
+      "publicacao": {
+        "numero": "9.483",
+        "data": "2017",
+        "paginas": null
+      },
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-RES-SED-3322-2017",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 3.322/2017",
+      "data": "2017-09-13",
+      "assunto": "Inclusão da Educação Ambiental no currículo da REE/MS.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-RES-SED-3351-2017",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 3.351/2017",
+      "data": "2017-12-01",
+      "assunto": "Educação a Distância (EaD) na REE/MS.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-PAR-CEE-351-2018",
+      "esfera": "estadual",
+      "ato": "Parecer Orientativo CP/CEE/MS nº 351/2018",
+      "data": "2018",
+      "assunto": "Parecer sobre o Currículo de Referência: Educação Infantil e Ensino Fundamental.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-PLANO-PROEEA-2018",
+      "esfera": "estadual",
+      "ato": "PROEEA/MS (2018)",
+      "data": "2018-06-06",
+      "assunto": "Programa Estadual de Educação Ambiental de MS (Imasul).",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-LEI-5287-2018",
+      "esfera": "estadual",
+      "ato": "Lei Estadual nº 5.287/2018",
+      "data": "2018-12-13",
+      "assunto": "Política Estadual de Educação Ambiental.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-DEL-CEE-11883-2019",
+      "esfera": "estadual",
+      "ato": "Deliberação CEE/MS nº 11.883/2019",
+      "data": "2019-12-05",
+      "assunto": "Normas para Educação Especial em MS.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": "http://www.cee.ms.gov.br/wp-content/uploads/2020/01/del.-11.883-2019-Educa%C3%A7ao-Especial-.pdf",
+        "data": null
+      }
+    },
+    {
+      "id": "MS-RES-SED-3794-2020",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 3.794/2020",
+      "data": "2020-12-02",
+      "assunto": "Projeto Pedagógico do Curso de EJA: Conectando Saberes.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-RES-SED-3808-2020",
+      "esfera": "estadual",
+      "ato": "Resolução SED/MS nº 3.808/2020",
+      "data": "2020-12-15",
+      "assunto": "Ensino Médio em Tempo Integral: Programa Escola da Autoria.",
+      "situacao": null,
+      "publicacao": {
+        "numero": "10.354",
+        "data": "2020-12-17",
+        "paginas": "23-24",
+        "url": "https://www.spdo.ms.gov.br/diariodoe/Index/Download/DO10354_17_12_2020"
+      },
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-PAR-CEE-004-2021",
+      "esfera": "estadual",
+      "ato": "Parecer Orientativo CP/CEE/MS nº 004/2021",
+      "data": "2021-02-08",
+      "assunto": "Parecer sobre o Currículo de Referência: Ensino Médio.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-RES-SED-4026-2022",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 4.026/2022",
+      "data": "2022-05-02",
+      "assunto": "Institui o PRA-MS e prevê a Matriz de Habilidades Essenciais no art. 8º, I.",
+      "situacao": "alterada",
+      "publicacao": {
+        "numero": "10.819",
+        "data": "2022-05-03",
+        "paginas": "11-16"
+      },
+      "republicacao": null,
+      "alterada_por": [
+        "MS-RES-SED-4161-2023"
+      ],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": "No título do legased a data aparece no formato americano 05/02/2022; texto legal confirma 02/05/2022.",
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-DEL-CEE-12684-2023",
+      "esfera": "estadual",
+      "ato": "Deliberação CEE/MS nº 12.684/2023",
+      "data": "2023",
+      "assunto": null,
+      "situacao": "revogada em parte",
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": "Art. 2º revogado pela Deliberação CEE/MS nº 13.203/2025.",
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-RES-SED-4161-2023",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 4.161/2023",
+      "data": "2023-03-06",
+      "assunto": "Altera dispositivos da Resolução/SED nº 4.026/2022 mantendo o art. 8º, I.",
+      "situacao": null,
+      "publicacao": {
+        "numero": "11.095",
+        "data": "2023-03-07",
+        "paginas": "24-28"
+      },
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-RES-SED-4356-2024",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 4.356/2024",
+      "data": "2024",
+      "assunto": "Calendário Escolar 2025.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": "Segundo o catálogo anterior, o art. 13 cita o Organizador Curricular como base dos planos de aula.",
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-RES-SED-4252-2024",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 4.252/2024",
+      "data": "2024-01-03",
+      "assunto": "Dispõe sobre a aprovação das Matrizes Curriculares das etapas do Ensino Fundamental e do Ensino Médio para as unidades escolares da Rede Estadual de Ensino de Mato Grosso do Sul, que operacionalizam o ensino de tempo parcial e de tempo integral, e dá outras providências.",
+      "situacao": "revogada",
+      "publicacao": {
+        "numero": "11.374",
+        "data": "2024-01-04",
+        "paginas": "37-47"
+      },
+      "republicacao": {
+        "numero": "11.376",
+        "data": "2024-01-08",
+        "paginas": "50-61"
+      },
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [
+        "MS-RES-SED-4483-2025"
+      ],
+      "observacao": "Revogada pelo art. 94 da Resolução nº 4.483/2025. Esse artigo foi alterado pela nº 4.502/2026, por isso o catálogo anterior atribuía a revogação a ela.",
+      "conferencia": {
+        "nivel": "confirmada",
+        "fonte": "https://aacpdappls.net.ms.gov.br/appls/legislacao/sed/legased.nsf/db43d98dcb91798304256e600057d8ff/8844fcaba067fcc904258d56006494fb?OpenDocument=",
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "id": "MS-DEL-CEE-12936-2024",
+      "esfera": "estadual",
+      "ato": "Deliberação CEE/MS nº 12.936/2024",
+      "data": "2024-02-08",
+      "assunto": "Altera as Deliberações CEE/MS nº 9.090/2009, nº 10.603/2014 e nº 10.814/2016.",
+      "situacao": null,
+      "publicacao": {
+        "numero": "11.419",
+        "data": "2024-02-20",
+        "paginas": "9",
+        "url": "https://www.sed.ms.gov.br/wp-content/uploads/2024/02/DO11419_20_02_2024.pdf"
+      },
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": "A nota de republicação que aparece logo acima, no Diário, parece se referir ao extrato do Parecer nº 5/2024, e não a esta deliberação.",
+      "conferencia": {
+        "nivel": "confirmada",
+        "fonte": "https://www.sed.ms.gov.br/wp-content/uploads/2024/02/DO11419_20_02_2024.pdf",
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "id": "MS-RES-SED-4244-2024",
+      "esfera": "estadual",
+      "ato": "Resolução SED/MS nº 4.244/2024",
+      "data": "2024-03-20",
+      "assunto": "Regulamenta a Política de Formação Continuada dos Profissionais da Educação Básica da rede pública de MS.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-RES-SED-4363-2024",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 4.363/2024",
+      "data": "2024-12-18",
+      "assunto": "Aprova as Matrizes Curriculares do Ensino Fundamental e do Ensino Médio, em tempo parcial e integral.",
+      "situacao": "revogada; vale até 31/12/2026",
+      "publicacao": {
+        "numero": "11.700",
+        "data": "2024-12-19",
+        "paginas": "50-61"
+      },
+      "republicacao": {
+        "numero": "11.713",
+        "data": "2025-01-07",
+        "paginas": null
+      },
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [
+        "MS-RES-SED-4559-2026"
+      ],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "confirmada",
+        "fonte": "https://aacpdappls.net.ms.gov.br/appls/legislacao/sed/legased.nsf/e3258672435f390e04257134005057a1/c2654279fcb7c51e04258c27006adff1?OpenDocument=",
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "id": "MS-RES-SED-4386-2025",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 4.386/2025",
+      "data": "2025-01-31",
+      "assunto": "Dispõe sobre a organização curricular do Ensino Fundamental e do Ensino Médio nas unidades escolares da Rede Estadual de Ensino de Mato Grosso do Sul, e dá outras providências.",
+      "situacao": "revogada",
+      "publicacao": {
+        "numero": "11.734",
+        "data": "2025-02-03",
+        "paginas": "9-20"
+      },
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [
+        "MS-RES-SED-4483-2025"
+      ],
+      "observacao": "Revogada pelo art. 94 da Resolução nº 4.483/2025, a partir de 01/01/2026.",
+      "conferencia": {
+        "nivel": "confirmada",
+        "fonte": "https://aacpdappls.net.ms.gov.br/appls/legislacao/sed/legased.nsf/db43d98dcb91798304256e600057d8ff/8844fcaba067fcc904258d56006494fb?OpenDocument=",
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "id": "MS-DEL-CEE-13203-2025",
+      "esfera": "estadual",
+      "ato": "Deliberação CEE/MS nº 13.203/2025",
+      "data": "2025-08-25",
+      "assunto": "Redefine as regras de oferta da EJA e dos Exames Supletivos em MS. Não aprova o currículo da EJA.",
+      "situacao": null,
+      "publicacao": {
+        "numero": "11.929",
+        "data": "2025-09-02",
+        "paginas": null
+      },
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": "Revoga o art. 58 da Deliberação nº 9.090/2009, o art. 2º da nº 12.684/2023 e os arts. 2º a 5º da nº 9.160/2009. Veda novas matrículas EaD no Ensino Fundamental.",
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-RES-SED-4480-2025",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 4.480/2025",
+      "data": "2025-11-03",
+      "assunto": "Matrizes anteriores do Ensino Médio com Itinerário Formativo Profissional.",
+      "situacao": "revogada",
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [
+        "MS-RES-SED-4566-2026"
+      ],
+      "observacao": "Republicada em 12/11/2025. Assunto deduzido da norma que a revogou.",
+      "conferencia": {
+        "nivel": "confirmada",
+        "fonte": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/23/DO12370_23_12_2026.pdf",
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "id": "MS-RES-SED-4483-2025",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 4.483/2025",
+      "data": "2025-11-12",
+      "assunto": "Organização curricular (inclui arts. 49 e 53 sobre Núcleo de Recomposição das Aprendizagens).",
+      "situacao": "alterada",
+      "publicacao": {
+        "numero": "11.997",
+        "data": "2025-11-14",
+        "paginas": "144-156"
+      },
+      "republicacao": null,
+      "alterada_por": [
+        "MS-RES-SED-4502-2026"
+      ],
+      "revoga": [
+        "MS-RES-SED-4386-2025",
+        "MS-RES-SED-4252-2024"
+      ],
+      "revogada_por": [],
+      "observacao": "O art. 24 trata da Recomposição das Aprendizagens no Ensino Fundamental; os arts. 41, 49 e 53, no Ensino Médio.",
+      "conferencia": {
+        "nivel": "confirmada",
+        "fonte": "https://aacpdappls.net.ms.gov.br/appls/legislacao/sed/legased.nsf/db43d98dcb91798304256e600057d8ff/8844fcaba067fcc904258d56006494fb?OpenDocument=",
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "id": "MS-RES-SED-4484-2025",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 4.484/2025",
+      "data": "2025-11-12",
+      "assunto": "Matrizes anteriores da Educação Escolar Indígena.",
+      "situacao": "revogada",
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [
+        "MS-RES-SED-4567-2026"
+      ],
+      "observacao": "Assunto deduzido da norma que a revogou.",
+      "conferencia": {
+        "nivel": "confirmada",
+        "fonte": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/28/DO12372_28_12_2026.pdf",
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "id": "MS-RES-SED-4485-2025",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 4.485/2025",
+      "data": "2025-11-14",
+      "assunto": "Matrizes anteriores da Educação do Campo.",
+      "situacao": "revogada",
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [
+        "MS-RES-SED-4568-2026"
+      ],
+      "observacao": "Assunto deduzido da norma que a revogou.",
+      "conferencia": {
+        "nivel": "confirmada",
+        "fonte": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/28/DO12372_28_12_2026.pdf",
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "id": "MS-RES-SED-4490-2025",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 4.490/2025",
+      "data": "2025-12-02",
+      "assunto": "Calendário Escolar 2026.",
+      "situacao": "revogada; vale até 31/12/2026",
+      "publicacao": {
+        "numero": "12.012",
+        "data": "2025-12-03",
+        "paginas": "22-31"
+      },
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [
+        "MS-RES-SED-4557-2026"
+      ],
+      "observacao": "Bimestres de 2026, segundo o catálogo anterior: 3/2 a 30/4; 4/5 a 16/7; 3/8 a 1º/10; 2/10 a 9/12.",
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-PAR-CEE-060-2025",
+      "esfera": "estadual",
+      "ato": "Parecer Orientativo CEE/MS/CP nº 60/2025",
+      "data": "2025-12-17",
+      "assunto": "Aprova o Currículo de Educação Digital, Midiática e Computacional para uso no Sistema Estadual de Ensino, por adesão.",
+      "situacao": null,
+      "publicacao": {
+        "numero": "12.032",
+        "data": "2025-12-22",
+        "paginas": "6-8",
+        "url": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2025/12/22/DO12032_22_12_2025.pdf"
+      },
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "confirmada",
+        "fonte": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2025/12/22/DO12032_22_12_2025.pdf",
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "id": "MS-RES-SED-4502-2026",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 4.502/2026",
+      "data": "2026-01-08",
+      "assunto": "Altera e revoga dispositivos da Resolução/SED nº 4.483/2025.",
+      "situacao": "vigente",
+      "publicacao": {
+        "numero": "12.043",
+        "data": "2026-01-09",
+        "paginas": "7",
+        "url": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/01/09/DO12043_09_01_2026.pdf"
+      },
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": "O número da página veio do catálogo anterior.",
+      "conferencia": {
+        "nivel": "confirmada",
+        "fonte": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/01/09/DO12043_09_01_2026.pdf",
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "id": "MS-RES-SED-4554-2026",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 4.554/2026",
+      "data": "2026-10-26",
+      "assunto": "Regulamenta a Política de Educação Integral em Tempo Integral da REE/MS e diretrizes de implementação.",
+      "situacao": null,
+      "publicacao": {
+        "numero": "12.316",
+        "data": "2026-10-27",
+        "paginas": "10-16"
+      },
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-RES-SED-4557-2026",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 4.557/2026",
+      "data": "2026-11-17",
+      "assunto": "Calendário Escolar 2027.",
+      "situacao": "alterada",
+      "publicacao": {
+        "numero": "12.341",
+        "data": "2026-11-27",
+        "paginas": null
+      },
+      "republicacao": null,
+      "alterada_por": [
+        "MS-RES-SED-4561-2026"
+      ],
+      "revoga": [
+        "MS-RES-SED-4490-2025"
+      ],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-RES-SED-4559-2026",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 4.559/2026",
+      "data": "2026-11-30",
+      "assunto": "Aprova as Matrizes Curriculares do Ensino Fundamental e do Ensino Médio, em tempo parcial e integral, para 2027.",
+      "situacao": "efeitos a partir de 01/01/2027",
+      "publicacao": {
+        "numero": "12.349",
+        "data": "2026-12-03",
+        "paginas": "28-36"
+      },
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [
+        "MS-RES-SED-4363-2024"
+      ],
+      "revogada_por": [],
+      "observacao": "Número, data e revogação confirmados no Legased (página da nº 4.363/2024). As páginas do Diário Oficial vieram do catálogo anterior.",
+      "conferencia": {
+        "nivel": "confirmada",
+        "fonte": "https://aacpdappls.net.ms.gov.br/appls/legislacao/sed/legased.nsf/e3258672435f390e04257134005057a1/c2654279fcb7c51e04258c27006adff1?OpenDocument=",
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "id": "MS-RES-SED-4561-2026",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 4.561/2026",
+      "data": "2026-12-02",
+      "assunto": "Altera a Resolução/SED nº 4.557/2026 (Calendário Escolar 2027).",
+      "situacao": null,
+      "publicacao": {
+        "numero": "12.349",
+        "data": "2026-12-03",
+        "paginas": "36-40"
+      },
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-RES-SED-4566-2026",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 4.566/2026",
+      "data": "2026-12-22",
+      "assunto": "Aprova as Matrizes Curriculares do Ensino Médio com Itinerário Formativo Profissional.",
+      "situacao": "efeitos a partir de 01/01/2027",
+      "publicacao": {
+        "numero": "12.370",
+        "data": "2026-12-23",
+        "paginas": "12-26",
+        "url": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/23/DO12370_23_12_2026.pdf"
+      },
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [
+        "MS-RES-SED-4480-2025"
+      ],
+      "revogada_por": [],
+      "observacao": "Traz 16 anexos, com modelos urbano, do campo, cívico-militar e indígena.",
+      "conferencia": {
+        "nivel": "confirmada",
+        "fonte": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/23/DO12370_23_12_2026.pdf",
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "id": "MS-RES-SED-4567-2026",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 4.567/2026",
+      "data": "2026-12-23",
+      "assunto": "Aprova as Matrizes Curriculares da Educação Escolar Indígena, em tempo parcial e integral.",
+      "situacao": "efeitos a partir de 01/01/2027",
+      "publicacao": {
+        "numero": "12.372",
+        "data": "2026-12-28",
+        "paginas": "19-36",
+        "url": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/28/DO12372_28_12_2026.pdf"
+      },
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [
+        "MS-RES-SED-4484-2025"
+      ],
+      "revogada_por": [],
+      "observacao": "Corrigido: o catálogo anterior dizia que ela tratava da Educação do Campo e que era republicação.",
+      "conferencia": {
+        "nivel": "confirmada",
+        "fonte": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/28/DO12372_28_12_2026.pdf",
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "id": "MS-RES-SED-4568-2026",
+      "esfera": "estadual",
+      "ato": "Resolução/SED nº 4.568/2026",
+      "data": "2026-12-23",
+      "assunto": "Aprova as Matrizes Curriculares da Educação do Campo, em tempo parcial e integral.",
+      "situacao": "efeitos a partir de 01/01/2027",
+      "publicacao": {
+        "numero": "12.372",
+        "data": "2026-12-28",
+        "paginas": "37 em diante",
+        "url": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/28/DO12372_28_12_2026.pdf"
+      },
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [
+        "MS-RES-SED-4485-2025"
+      ],
+      "revogada_por": [],
+      "observacao": "As matrizes por alternância dependem de autorização da Comesp. A página final não foi conferida.",
+      "conferencia": {
+        "nivel": "confirmada",
+        "fonte": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/28/DO12372_28_12_2026.pdf",
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "id": "MS-PEE-2014-2024",
+      "esfera": "estadual",
+      "ato": "PEE-MS (2014–2024)",
+      "data": null,
+      "assunto": "Plano Estadual de Educação de MS (Meta 9 / Estratégia 9.4 referenciadas no currículo EJA-EF).",
+      "situacao": "prazo encerrado em 2024",
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
+      "id": "MS-PEE-PRISIONAL-2021-2024",
+      "esfera": "estadual",
+      "ato": "Plano Estadual de Educação para Pessoas Privadas de Liberdade e Egressas do Sistema Prisional (2021–2024)",
+      "data": null,
+      "assunto": "Base para oferta de EJA nas prisões em MS.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": null,
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    }
+  ],
+  "pendencias": [
+    "Localizar o Organizador Curricular de 2027.",
+    "Confirmar no CEE/MS se há parecer de validação do currículo da EJA (Ensino Fundamental).",
+    "Conferir na fonte as normas marcadas como \"herdada\".",
+    "Conferir as páginas do Diário Oficial da Deliberação CEE/MS nº 13.203/2025 e da Resolução/SED nº 4.557/2026, e a página final da nº 4.568/2026.",
+    "Identificar o ato publicado nas páginas 5 a 10 do Diário Oficial nº 10.097, de 19/02/2020 (pendência do catálogo anterior)."
+  ],
+  "historico": [
+    {
+      "versao": "1.0.0",
+      "data": "2026-12-30",
+      "resumo": "Primeira versão neste repositório. Refaz e corrige o catálogo 1.2.0, de 29/12/2026."
+    }
+  ]
+}

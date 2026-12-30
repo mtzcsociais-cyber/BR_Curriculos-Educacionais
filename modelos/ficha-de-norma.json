@@ -1,0 +1,23 @@
+{
+  "id": "UF-RES-SED-0000-1996",
+  "esfera": "estadual",
+  "ato": "",
+  "data": "AAAA-MM-DD",
+  "assunto": "",
+  "situacao": null,
+  "publicacao": {
+    "numero": "",
+    "data": "",
+    "paginas": null
+  },
+  "republicacao": null,
+  "alterada_por": [],
+  "revoga": [],
+  "revogada_por": [],
+  "observacao": null,
+  "conferencia": {
+    "nivel": "confirmada",
+    "fonte": "",
+    "data": "AAAA-MM-DD"
+  }
+}

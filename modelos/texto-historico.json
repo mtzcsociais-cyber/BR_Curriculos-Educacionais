@@ -1,0 +1,38 @@
+{
+  "formato": "texto-historico",
+  "formato_versao": 1,
+  "id": "uf-ef-curriculo-1996",
+  "nome": "",
+  "uf": "UF",
+  "etapa": "EF",
+  "ano": 1996,
+  "documento": "UF-CR-1996-EF",
+  "versao": "1996.1",
+  "situacao": "em revisão",
+  "atualizadoEm": "AAAA-MM-DD",
+  "blocos": [
+    {
+      "etapa_original": "1º grau",
+      "serie_original": "5ª série",
+      "ano_equivalente": 6,
+      "disciplina_original": "Estudos Sociais",
+      "disciplina_equivalente": [
+        "História",
+        "Geografia"
+      ],
+      "periodo": "1º bimestre",
+      "titulo": "",
+      "itens": [
+        {
+          "tipo": "objetivo",
+          "texto": ""
+        },
+        {
+          "tipo": "conteudo",
+          "texto": ""
+        }
+      ],
+      "pagina": 1
+    }
+  ]
+}

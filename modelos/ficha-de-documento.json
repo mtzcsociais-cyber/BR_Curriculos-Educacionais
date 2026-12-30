@@ -1,0 +1,53 @@
+{
+  "id": "UF-CR-1996-EF",
+  "titulo": "",
+  "tipo": "estruturante",
+  "etapas": [
+    "EF-AI",
+    "EF-AF"
+  ],
+  "modalidade": "regular",
+  "ano": 1996,
+  "versao": null,
+  "isbn": null,
+  "orgao": "",
+  "organizadores": [],
+  "vigencia": {
+    "situacao": "historico",
+    "inicio": "1996",
+    "fim": null,
+    "observacao": null
+  },
+  "substitui": [],
+  "substituido_por": [],
+  "nivel": 1,
+  "arquivos": [],
+  "links_oficiais": [
+    {
+      "url": "",
+      "observacao": ""
+    }
+  ],
+  "arquivo_de_origem": {
+    "nome_original": "",
+    "paginas_do_pdf": null,
+    "tamanho_bytes": null,
+    "sha256": null,
+    "copia_guardada": null
+  },
+  "paginas_na_ficha_catalografica": null,
+  "abrangencia": {},
+  "colunas_do_quadro": null,
+  "codigos": null,
+  "nomes_da_epoca": [
+    {
+      "original": "8ª série do 1º grau",
+      "equivale_a": "9º ano do Ensino Fundamental"
+    }
+  ],
+  "parecer": null,
+  "base_legal": [],
+  "base_legal_observacao": null,
+  "baseado_em": [],
+  "observacoes": []
+}
