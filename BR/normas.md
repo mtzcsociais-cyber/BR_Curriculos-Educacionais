@@ -24,7 +24,7 @@ As ressalvas de cada norma estão no campo `observacao` do `catalogo.json`.
 | Lei nº 14.180/2021 | 01/07/2021 | Política de Inovação Educação Conectada. | não conferida | herdada |
 | Resolução CNE/CP nº 1/2021 | 05/01/2021 | DCN Gerais para a Educação Profissional e Tecnológica (DCNEPT). | não conferida | herdada |
 | MEC: Temas Contemporâneos Transversais na BNCC | 2019 | Contexto histórico e pressupostos pedagógicos dos TCT. | não conferida | herdada |
-| Resolução CNE/CP nº 4/2018 | 17/12/2018 | Institui a BNCC na etapa do Ensino Médio. | não conferida | herdada |
+| Resolução CNE/CP nº 4/2018 | 17/12/2018 | Institui a BNCC na etapa do Ensino Médio. | não conferida | ✔ [fonte](https://goias.gov.br/educacao/wp-content/uploads/sites/40/2024/08/rcp004_18.pdf) |
 | Resolução CNE/CEB nº 3/2018 | 21/11/2018 | Atualiza as Diretrizes Curriculares Nacionais para o Ensino Médio (DCNEM). | revogada (por 2/2024) | ✔ [fonte](https://www.seduc.pa.gov.br/site/public/upload/arquivo/probncc/RESOLUCAO%20CNE-CEB%202-2024-f599f.pdf) |
 | Lei nº 13.632/2018 | 06/03/2018 | Altera art. 37 da LDB (educação e aprendizagem ao longo da vida / EJA). | não conferida | herdada |
 | BNCC: Etapa Ensino Médio (3ª versão complementada e revisada) | 2018 | Base Nacional Comum Curricular: Ensino Médio. | não conferida | herdada |
