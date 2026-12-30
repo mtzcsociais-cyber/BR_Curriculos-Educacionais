@@ -1,0 +1,19 @@
+{
+  "id": "uf-ef-curriculo-2027",
+  "nome": "",
+  "uf": "UF",
+  "rede": "estadual",
+  "municipio": null,
+  "etapa": "EF",
+  "tipo": "curriculo",
+  "ano": 2027,
+  "uso": {
+    "inicio": 2027,
+    "fim": null
+  },
+  "vigencia": "vigente",
+  "versao": "2027.1",
+  "situacao": "em revisão",
+  "atualizadoEm": "AAAA-MM-DD",
+  "arquivo": "UF/ensino-fundamental-curriculo-2027.json"
+}

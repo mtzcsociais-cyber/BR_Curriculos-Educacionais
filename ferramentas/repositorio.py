@@ -14,6 +14,7 @@ UFS = dict(BR='Brasil', AC='Acre', AL='Alagoas', AP='Amapá', AM='Amazonas', BA=
            SC='Santa Catarina', SP='São Paulo', SE='Sergipe', TO='Tocantins')
 TIPOS = dict(estruturante='Currículos', complementar='Currículos complementares', priorizacao='Matrizes de priorização',
              organizador_anual='Organizadores anuais', outro='Outros documentos')
+REDES = {'nacional', 'estadual', 'municipal', 'federal', 'privada'}
 SITUACOES = {'vigente', 'historico', 'a confirmar'}
 ITENS = {'objetivo', 'competencia', 'habilidade', 'conteudo', 'orientacao', 'avaliacao', 'outro'}
 erros = []
@@ -83,7 +84,7 @@ for i, n in normas.items():
             if x not in normas:
                 erro(i, f'cita a norma {x}, que não existe')
 
-ids, listados = set(), set()
+ids, listados, usos = set(), set(), {}
 for grupo in ('curriculos', 'historicos'):
     for e in indice.get(grupo, []):
         i, arq = e['id'], e['arquivo']
@@ -113,6 +114,18 @@ for grupo in ('curriculos', 'historicos'):
             if doc['vigencia']['situacao'] != e['vigencia']:
                 erro(i, 'vigência diferente entre o índice e a ficha')
         if grupo == 'curriculos':
+            uso = e.get('uso') or {}
+            ini, fim = uso.get('inicio'), uso.get('fim')
+            if not isinstance(ini, int) or 'fim' not in uso or not (fim is None or isinstance(fim, int) and fim >= ini):
+                erro(i, 'falta o período de uso no índice: "uso": {"inicio": 2027, "fim": null}')
+            else:
+                usos.setdefault(re.sub(r'-\d{4}$', '', i), []).append((ini, fim or 9999, i))
+            if not i.endswith(f"-{e['ano']}"):
+                erro(i, 'o id de um currículo precisa terminar com o ano')
+            if e.get('rede') not in REDES:
+                erro(i, f"rede desconhecida no índice: {e.get('rede')}")
+            if e.get('rede') == 'municipal' and not e.get('municipio'):
+                erro(i, 'currículo de rede municipal precisa do campo "municipio"')
             regs = d.get('recuperacao' if d.get('tipo') == 'recuperacao' else 'distribuicao') or []
             cods = {h['codigo'] for h in d.get('habilidades', [])}
             if not regs or not cods:
@@ -128,6 +141,21 @@ for grupo in ('curriculos', 'historicos'):
                 for it in b['itens']:
                     if it['tipo'] not in ITENS:
                         erro(i, f"tipo de item desconhecido: {it['tipo']}")
+for periodos in usos.values():
+    periodos.sort()
+    for a, b in zip(periodos, periodos[1:]):
+        if b[0] <= a[1]:
+            erro(a[2], f'o período de uso se sobrepõe ao de {b[2]}: preencha "fim" no mais antigo')
+escolas = 0
+for p in sorted((RAIZ / 'escolas').glob('*.json')):
+    d = ler(p)
+    if d is None:
+        continue
+    if d.get('uf') != p.stem or p.stem not in UFS or not d.get('escolas'):
+        erro(f'escolas/{p.name}', 'a sigla não confere ou a lista está vazia')
+    elif any(len(x) != 4 or not 0 <= x[1] < len(d['municipios']) for x in d['escolas']):
+        erro(f'escolas/{p.name}', 'há escola com dado incompleto')
+    escolas += len(d.get('escolas') or [])
 for d in docs.values():
     for a in d['arquivos']:
         if a not in listados:
@@ -240,4 +268,4 @@ p = RAIZ / 'README.md'
 t = p.read_text(encoding='utf-8')
 bloco = '<!-- tabela:inicio -->\n' + '\n'.join(tabela(['Lugar', 'Documentos', 'Período', 'Currículos convertidos', 'Textos históricos', 'Normas'], linhas)) + '<!-- tabela:fim -->'
 p.write_text(re.sub(r'<!-- tabela:inicio -->.*?<!-- tabela:fim -->', lambda m: bloco, t, flags=re.S), encoding='utf-8')
-print(f'Tudo certo: {len(cats)} catálogo(s), {len(docs)} documento(s), {len(normas)} norma(s), {len(ids)} arquivo(s) no índice.')
+print(f'Tudo certo: {len(cats)} catálogo(s), {len(docs)} documento(s), {len(normas)} norma(s), {len(ids)} arquivo(s) no índice, {escolas} escolas.')

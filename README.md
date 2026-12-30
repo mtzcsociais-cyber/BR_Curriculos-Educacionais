@@ -32,7 +32,13 @@ Na página inicial, o `indice-dos-curriculos.json` lista os currículos converti
 2. **Texto:** o conteúdo como está no original. Serve para currículos antigos, sem habilidades com código.
 3. **Currículo:** habilidades, objetos e conteúdos organizados para uso em programas.
 
+No índice, o campo `uso` de cada currículo diz em que anos letivos ele vale. `"fim": null` quer dizer que continua em uso. É por ele que um programa sabe o que mostrar em 2026, 2027 e assim por diante.
+
 Um documento pode entrar só com a ficha e subir de nível depois.
+
+## Lista de escolas
+
+A pasta `escolas` tem um arquivo por estado, usado para descobrir o município e a rede de uma escola pelo nome. A origem é o Catálogo de Escolas do INEP, redistribuído pelo IPEA no pacote [geobr](https://github.com/ipeaGIT/geobr), edição de 2023, sem as escolas paralisadas. Escolas mais novas podem não aparecer.
 
 ## Regras para durar
 
@@ -43,7 +49,7 @@ Um documento pode entrar só com a ficha e subir de nível depois.
 5. Norma federal fica só em `BR`. Os estados apontam para ela.
 6. Toda informação tem origem. O que não foi conferido na fonte aparece como "herdada" ou fica vazio.
 7. Documento antigo mantém os nomes da época, com o equivalente atual ao lado.
-8. Nenhum dado de alunos, professores ou escolas.
+8. Nenhum dado de alunos, professores ou outras pessoas. Das escolas, só o cadastro público: nome, município, rede e código INEP.
 
 Para incluir algo, veja [COMO-ADICIONAR.md](COMO-ADICIONAR.md).
 

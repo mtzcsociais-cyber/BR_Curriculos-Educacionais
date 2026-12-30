@@ -24,10 +24,16 @@ O documento já está no acervo, no nível 1 (ficha).
 
 1. Faça a ficha do documento.
 2. Salve o currículo na pasta do estado, com o ano no nome. Use como modelo um que já existe.
-3. Acrescente uma entrada na lista `curriculos` do índice.
+3. Acrescente uma entrada na lista `curriculos` do índice, a partir de `modelos/entrada-do-indice.json`.
 4. Na ficha, ponha `nivel` 3 e o arquivo em `arquivos`.
 
-Quando chega um ano novo, o anterior permanece. Só a situação dele passa a `historico`, na ficha e no índice.
+Campos do índice que pedem atenção:
+
+- `id`: termina com o ano. Edições do mesmo currículo têm o mesmo começo: `ms-em-fgb-2026` e `ms-em-fgb-2027`. É assim que um programa sabe que uma substitui a outra.
+- `uso`: o primeiro e o último ano letivo em que ele vale. Use `null` em `fim` se ele continua valendo.
+- `rede`: `nacional`, `estadual`, `municipal`, `federal` ou `privada`. Se for `municipal`, preencha também `municipio`.
+
+Quando chega um ano novo, o anterior permanece. No índice, preencha o `fim` do período de uso dele. A situação passa a `historico`, na ficha e no índice.
 
 ## Um estado
 
@@ -40,6 +46,10 @@ Quando chega um ano novo, o anterior permanece. Só a situação dele passa a `h
 1. Copie `modelos/ficha-de-norma.json` para a lista `normas` do catálogo.
 2. Norma federal vai em `BR/catalogo.json`. Norma estadual vai na pasta do estado.
 3. Use `confirmada` em `conferencia` só se você viu o dado na fonte.
+
+## A lista de escolas
+
+Os arquivos da pasta `escolas` são gerados por `ferramentas/escolas.py`, não edite à mão. Só é preciso refazê-los quando o IPEA publicar uma edição nova.
 
 ## Conferir
 
