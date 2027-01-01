@@ -1,0 +1,184 @@
+{
+ "formato": 1,
+ "id": "br-ei-computacao-2022",
+ "nome": "Brasil: Educação Infantil, Computação (complemento à BNCC)",
+ "uf": "BR",
+ "etapa": "EI",
+ "ano": 2022,
+ "documento": "BR-CR-2022-COMP",
+ "versao": "2022.1",
+ "situacao": "conferido automaticamente",
+ "atualizadoEm": "2027-01-01",
+ "fontes": [
+  {
+   "id": "anexo-computacao-2022",
+   "titulo": "Computação na Educação Básica: Complemento à BNCC (anexo ao Parecer CNE/CEB nº 2/2022)",
+   "orgao": "CNE",
+   "url": "https://www.gov.br/mec/pt-br/escolas-conectadas/AnexoaoParecerCNECEBn22022BNCCComputao.pdf"
+  },
+  {
+   "id": "bncc-dev",
+   "titulo": "bncc.dev: dados abertos e verificados da Base Nacional Comum Curricular",
+   "orgao": "bncc.dev (mantido pela Profy)",
+   "url": "https://github.com/bncc-dev/bncc-dados",
+   "versao": "dados-2026.08",
+   "doi": "10.5281/zenodo.23403987",
+   "licenca": "CC BY 4.0",
+   "licencaUrl": "https://creativecommons.org/licenses/by/4.0/deed.pt-br",
+   "alteracoes": "Dados reorganizados no formato deste repositório. Diferenças em relação à origem estão na ficha do documento, em BR/catalogo.json."
+  }
+ ],
+ "observacoes": [
+  "O anexo traz objetivos de aprendizagem só para crianças pequenas (código EI03). Não há ano nem bimestre (\"null\") nem objetos de conhecimento.",
+  "Não foram incluídos as explicações e os exemplos que o anexo traz para cada habilidade.",
+  "\"pagina\" é a página do PDF do anexo. \"paginaImpressa\" é a que aparece no papel."
+ ],
+ "habilidades": [
+  {
+   "codigo": "EI03CO01",
+   "descricao": "Reconhecer padrão de repetição em sequência de sons, movimentos, desenhos.",
+   "eixo": "Pensamento Computacional",
+   "grupoEtario": "Crianças pequenas",
+   "pagina": 6,
+   "paginaImpressa": 2
+  },
+  {
+   "codigo": "EI03CO02",
+   "descricao": "Expressar as etapas para a realização de uma tarefa de forma clara e ordenada.",
+   "eixo": "Pensamento Computacional",
+   "grupoEtario": "Crianças pequenas",
+   "pagina": 6,
+   "paginaImpressa": 2
+  },
+  {
+   "codigo": "EI03CO03",
+   "descricao": "Experienciar a execução de algoritmos brincando com objetos (des)plugados.",
+   "eixo": "Pensamento Computacional",
+   "grupoEtario": "Crianças pequenas",
+   "pagina": 6,
+   "paginaImpressa": 2
+  },
+  {
+   "codigo": "EI03CO04",
+   "descricao": "Criar e representar algoritmos para resolver problemas.",
+   "eixo": "Pensamento Computacional",
+   "grupoEtario": "Crianças pequenas",
+   "pagina": 8,
+   "paginaImpressa": 4
+  },
+  {
+   "codigo": "EI03CO05",
+   "descricao": "Comparar soluções algorítmicas para resolver um mesmo problema.",
+   "eixo": "Pensamento Computacional",
+   "grupoEtario": "Crianças pequenas",
+   "pagina": 8,
+   "paginaImpressa": 4
+  },
+  {
+   "codigo": "EI03CO06",
+   "descricao": "Compreender decisões em dois estados (verdadeiro ou falso).",
+   "eixo": "Pensamento Computacional",
+   "grupoEtario": "Crianças pequenas",
+   "pagina": 8,
+   "paginaImpressa": 4
+  },
+  {
+   "codigo": "EI03CO07",
+   "descricao": "Reconhecer dispositivos eletrônicos (e não-eletrônicos), identificando quando estão ligados ou desligados (abertos ou fechados).",
+   "eixo": "Mundo Digital",
+   "grupoEtario": "Crianças pequenas",
+   "pagina": 10,
+   "paginaImpressa": 6
+  },
+  {
+   "codigo": "EI03CO08",
+   "descricao": "Compreender o conceito de interfaces para comunicação com objetos (des)plugados.",
+   "eixo": "Mundo Digital",
+   "grupoEtario": "Crianças pequenas",
+   "pagina": 10,
+   "paginaImpressa": 6
+  },
+  {
+   "codigo": "EI03CO09",
+   "descricao": "Identificar dispositivos computacionais e as diferentes formas de interação.",
+   "eixo": "Mundo Digital",
+   "grupoEtario": "Crianças pequenas",
+   "pagina": 10,
+   "paginaImpressa": 6
+  },
+  {
+   "codigo": "EI03CO10",
+   "descricao": "Utilizar tecnologia digital de maneira segura, consciente e respeitosa.",
+   "eixo": "Cultura Digital",
+   "grupoEtario": "Crianças pequenas",
+   "pagina": 12,
+   "paginaImpressa": 8
+  },
+  {
+   "codigo": "EI03CO11",
+   "descricao": "Adotar hábitos saudáveis de uso de artefatos computacionais, seguindo recomendações de órgãos de saúde competentes.",
+   "eixo": "Cultura Digital",
+   "grupoEtario": "Crianças pequenas",
+   "pagina": 12,
+   "paginaImpressa": 8
+  }
+ ],
+ "distribuicao": [
+  {
+   "componente": "Computação",
+   "ano": null,
+   "bimestre": null,
+   "grupoEtario": "Crianças pequenas",
+   "faixaEtaria": "4 anos a 5 anos e 11 meses",
+   "ordem": 1,
+   "eixo": "Pensamento Computacional",
+   "objetos": [],
+   "habilidades": [
+    "EI03CO01",
+    "EI03CO02",
+    "EI03CO03",
+    "EI03CO04",
+    "EI03CO05",
+    "EI03CO06"
+   ],
+   "conteudos": [],
+   "pagina": 6,
+   "paginaImpressa": 2
+  },
+  {
+   "componente": "Computação",
+   "ano": null,
+   "bimestre": null,
+   "grupoEtario": "Crianças pequenas",
+   "faixaEtaria": "4 anos a 5 anos e 11 meses",
+   "ordem": 2,
+   "eixo": "Mundo Digital",
+   "objetos": [],
+   "habilidades": [
+    "EI03CO07",
+    "EI03CO08",
+    "EI03CO09"
+   ],
+   "conteudos": [],
+   "pagina": 10,
+   "paginaImpressa": 6
+  },
+  {
+   "componente": "Computação",
+   "ano": null,
+   "bimestre": null,
+   "grupoEtario": "Crianças pequenas",
+   "faixaEtaria": "4 anos a 5 anos e 11 meses",
+   "ordem": 3,
+   "eixo": "Cultura Digital",
+   "objetos": [],
+   "habilidades": [
+    "EI03CO10",
+    "EI03CO11"
+   ],
+   "conteudos": [],
+   "pagina": 12,
+   "paginaImpressa": 8
+  }
+ ]
+}

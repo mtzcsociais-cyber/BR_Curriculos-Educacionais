@@ -55,6 +55,96 @@
       "situacao": "conferido automaticamente",
       "atualizadoEm": "2026-12-30",
       "arquivo": "BR/ensino-medio-bncc-2018.json"
+    },
+    {
+      "id": "br-ei-bncc-2018",
+      "nome": "Brasil: Educação Infantil, Base Nacional Comum Curricular (BNCC)",
+      "uf": "BR",
+      "rede": "nacional",
+      "etapa": "EI",
+      "tipo": "curriculo",
+      "ano": 2018,
+      "uso": {
+        "inicio": 2020,
+        "fim": null
+      },
+      "vigencia": "vigente",
+      "versao": "2018.1",
+      "situacao": "conferido automaticamente",
+      "atualizadoEm": "2027-01-01",
+      "arquivo": "BR/educacao-infantil-bncc-2018.json"
+    },
+    {
+      "id": "br-ef-bncc-2018",
+      "nome": "Brasil: Ensino Fundamental, Base Nacional Comum Curricular (BNCC)",
+      "uf": "BR",
+      "rede": "nacional",
+      "etapa": "EF",
+      "tipo": "curriculo",
+      "ano": 2018,
+      "uso": {
+        "inicio": 2020,
+        "fim": null
+      },
+      "vigencia": "vigente",
+      "versao": "2018.1",
+      "situacao": "conferido automaticamente",
+      "atualizadoEm": "2027-01-01",
+      "arquivo": "BR/ensino-fundamental-bncc-2018.json"
+    },
+    {
+      "id": "br-ei-computacao-2022",
+      "nome": "Brasil: Educação Infantil, Computação (complemento à BNCC)",
+      "uf": "BR",
+      "rede": "nacional",
+      "etapa": "EI",
+      "tipo": "curriculo",
+      "ano": 2022,
+      "uso": {
+        "inicio": 2023,
+        "fim": null
+      },
+      "vigencia": "vigente",
+      "versao": "2022.1",
+      "situacao": "conferido automaticamente",
+      "atualizadoEm": "2027-01-01",
+      "arquivo": "BR/educacao-infantil-computacao-2022.json"
+    },
+    {
+      "id": "br-ef-computacao-2022",
+      "nome": "Brasil: Ensino Fundamental, Computação (complemento à BNCC)",
+      "uf": "BR",
+      "rede": "nacional",
+      "etapa": "EF",
+      "tipo": "curriculo",
+      "ano": 2022,
+      "uso": {
+        "inicio": 2023,
+        "fim": null
+      },
+      "vigencia": "vigente",
+      "versao": "2022.1",
+      "situacao": "conferido automaticamente",
+      "atualizadoEm": "2027-01-01",
+      "arquivo": "BR/ensino-fundamental-computacao-2022.json"
+    },
+    {
+      "id": "br-em-computacao-2022",
+      "nome": "Brasil: Ensino Médio, Computação (complemento à BNCC)",
+      "uf": "BR",
+      "rede": "nacional",
+      "etapa": "EM",
+      "tipo": "curriculo",
+      "ano": 2022,
+      "uso": {
+        "inicio": 2023,
+        "fim": null
+      },
+      "vigencia": "vigente",
+      "versao": "2022.1",
+      "situacao": "conferido automaticamente",
+      "atualizadoEm": "2027-01-01",
+      "arquivo": "BR/ensino-medio-computacao-2022.json"
     }
   ],
   "historicos": []

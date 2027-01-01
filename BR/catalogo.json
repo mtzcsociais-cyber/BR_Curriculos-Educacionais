@@ -2,8 +2,8 @@
   "formato": "catalogo",
   "formato_versao": 1,
   "uf": "BR",
-  "versao": "1.1.0",
-  "atualizado_em": "2026-12-30",
+  "versao": "1.2.0",
+  "atualizado_em": "2027-01-01",
   "descricao": "Normas e documentos nacionais. Os estados apontam para eles, sem repetir.",
   "avisos": [],
   "documentos": [
@@ -27,12 +27,14 @@
         "situacao": "vigente",
         "inicio": "2018-12-18",
         "fim": null,
-        "observacao": "Início pela publicação da Resolução CNE/CP nº 4/2018, que completou a BNCC com o Ensino Médio. A parte da Educação Infantil e do Ensino Fundamental é de dezembro de 2017. No Ensino Médio, os currículos deviam se adequar até o início do ano letivo de 2020, com implantação completa em 2022 (art. 12): por isso o uso no índice começa em 2020. O art. 19 prevê revisão 3 anos depois disso; não foi localizado, até 30/12/2026, ato que a substitua."
+        "observacao": "Início pela publicação da Resolução CNE/CP nº 4/2018, que completou a BNCC com o Ensino Médio. A parte da Educação Infantil e do Ensino Fundamental é de dezembro de 2017. Nas três etapas, os currículos deviam se adequar até o início do ano letivo de 2020 (art. 15 da Resolução CNE/CP nº 2/2017 e art. 12 da nº 4/2018): por isso o uso no índice começa em 2020. No Ensino Médio, a implantação completa era em 2022. A nº 4/2018 prevê revisão do Ensino Médio 3 anos depois disso (art. 19); não foi localizado, até 30/12/2026, ato que a substitua."
       },
       "substitui": [],
       "substituido_por": [],
       "nivel": 3,
       "arquivos": [
+        "BR/educacao-infantil-bncc-2018.json",
+        "BR/ensino-fundamental-bncc-2018.json",
         "BR/ensino-medio-bncc-2018.json"
       ],
       "links_oficiais": [
@@ -51,21 +53,23 @@
       "paginas_na_ficha_catalografica": null,
       "abrangencia": {
         "convertido": [
+          "Educação Infantil: 93 objetivos de aprendizagem e desenvolvimento",
+          "Ensino Fundamental: 84 competências específicas e 1.304 habilidades",
           "Ensino Médio: 21 competências específicas e 183 habilidades"
         ],
         "nao_convertido": [
           "Competências gerais da Educação Básica e textos introdutórios",
-          "Educação Infantil",
-          "Ensino Fundamental, Anos Iniciais e Finais"
+          "Direitos de aprendizagem e desenvolvimento e quadro-síntese da Educação Infantil"
         ]
       },
       "colunas_do_quadro": [
-        "Habilidades",
-        "Competências específicas (só em Língua Portuguesa)"
+        "Unidade temática ou prática de linguagem",
+        "Objeto de conhecimento",
+        "Habilidade (o Ensino Médio tem só habilidades e, em Língua Portuguesa, competências específicas)"
       ],
       "codigos": {
-        "padrao": "EM13[LGG|MAT|CNT|CHS][competência][número] e EM13LP[número]",
-        "observacao": "Educação Infantil e Ensino Fundamental usam EI... e EF..., ainda não convertidos."
+        "padrao": "EI[grupo][campo][número], EF[ano(s)][componente][número], EM13[LGG|MAT|CNT|CHS][competência][número] e EM13LP[número]",
+        "observacao": null
       },
       "nomes_da_epoca": null,
       "parecer": null,
@@ -86,9 +90,97 @@
       "base_legal_observacao": "O PDF não cita as resoluções que instituíram a BNCC (CNE/CP nº 2/2017 e nº 4/2018): o vínculo foi feito pelo assunto. As demais normas são citadas no texto.",
       "baseado_em": [],
       "observacoes": [
-        "Convertida só a parte do Ensino Médio.",
+        "Educação Infantil e Ensino Fundamental vêm dos dados abertos do bncc.dev (mantido pela Profy, licença CC BY 4.0, https://github.com/bncc-dev/bncc-dados, versão dados-2026.08), conferidos com o PDF do MEC. O Ensino Médio foi extraído direto do PDF.",
         "Os metadados do PDF indicam 13 e 19 de dezembro de 2018.",
         "O texto é anterior à Lei nº 14.945/2024 e às diretrizes nacionais do Ensino Médio de 2024.",
+        "A tabela interna do PDF tem defeito e alguns leitores não o abrem. O texto foi extraído com o PDFium.",
+        "Onde os dados do bncc.dev divergem do PDF, vale o PDF. Classificação corrigida: EF04LP25 e EF05LP25 (campo, prática e objeto estavam trocados entre si) e EF89LP24 a EF89LP31 (campo das práticas de estudo e pesquisa).",
+        "Nomes de objeto corrigidos pelo PDF: EF03LP08, EF05LP05 e EF05LP06 (Morfologia/Morfossintaxe), EF15AR13 (Contexto e práticas), EF15AR24 (Matrizes estéticas culturais) e EF09LI12 (vírgula). O campo jornalístico-midiático segue a grafia do PDF, e espaços depois de barra, que vinham de quebra de linha, foram retirados.",
+        "O símbolo π de EF07MA33 não sai na extração do texto. Ele foi conferido na imagem da página impressa 309."
+      ]
+    },
+    {
+      "id": "BR-CR-2022-COMP",
+      "titulo": "Computação na Educação Básica: Complemento à BNCC",
+      "tipo": "complementar",
+      "etapas": [
+        "EI",
+        "EF-AI",
+        "EF-AF",
+        "EM"
+      ],
+      "modalidade": "regular",
+      "ano": 2022,
+      "versao": null,
+      "isbn": null,
+      "orgao": "CNE/CEB e MEC",
+      "organizadores": [],
+      "vigencia": {
+        "situacao": "vigente",
+        "inicio": "2022-11-01",
+        "fim": null,
+        "observacao": "A Resolução CNE/CEB nº 1/2022 entrou em vigor em 01/11/2022 (art. 6º) e deu até 1 ano após a homologação para iniciar a implementação (art. 3º). Como o parecer foi homologado em outubro de 2022, o uso no índice começa em 2023."
+      },
+      "substitui": [],
+      "substituido_por": [],
+      "nivel": 3,
+      "arquivos": [
+        "BR/educacao-infantil-computacao-2022.json",
+        "BR/ensino-fundamental-computacao-2022.json",
+        "BR/ensino-medio-computacao-2022.json"
+      ],
+      "links_oficiais": [
+        {
+          "url": "https://www.gov.br/mec/pt-br/escolas-conectadas/AnexoaoParecerCNECEBn22022BNCCComputao.pdf",
+          "observacao": "Anexo ao Parecer CNE/CEB nº 2/2022, no site do MEC. O gov.br barra downloads automáticos: este link não foi aberto na conferência."
+        }
+      ],
+      "arquivo_de_origem": {
+        "nome_original": "anexo-ao-parecer-cneceb-no-2-2022-bncc-computacao.pdf",
+        "paginas_do_pdf": 75,
+        "tamanho_bytes": 1426596,
+        "sha256": "b0f021db3c7c2c042b821cec5fab7d77ed1888dbb61590461ce2afef404865b7",
+        "copia_guardada": "https://github.com/bncc-dev/bncc-dados/tree/main/fontes"
+      },
+      "paginas_na_ficha_catalografica": null,
+      "abrangencia": {
+        "convertido": [
+          "Educação Infantil: 11 objetivos de aprendizagem",
+          "Ensino Fundamental: 7 competências e 104 habilidades",
+          "Ensino Médio: 7 competências específicas e 26 habilidades"
+        ],
+        "nao_convertido": [
+          "Premissas da Educação Infantil",
+          "Explicações e exemplos de cada habilidade",
+          "Descrições dos objetos de conhecimento mais amplos"
+        ]
+      },
+      "colunas_do_quadro": [
+        "Eixo",
+        "Objeto de conhecimento",
+        "Habilidade",
+        "Explicação da habilidade",
+        "Exemplos"
+      ],
+      "codigos": {
+        "padrao": "EI03CO[número], EF[ano(s)]CO[número] e EM13CO[número]",
+        "erros_no_pdf": [
+          "EF05CO011"
+        ]
+      },
+      "nomes_da_epoca": null,
+      "parecer": "BR-PAR-CNE-CEB-02-2022",
+      "base_legal": [
+        "BR-LEI-9394-1996",
+        "BR-RES-CNE-CEB-01-2022"
+      ],
+      "base_legal_observacao": "Normas citadas na Resolução CNE/CEB nº 1/2022, e a própria resolução.",
+      "baseado_em": [
+        "BR-CR-2018-BNCC"
+      ],
+      "observacoes": [
+        "Os dados vêm do bncc.dev (mantido pela Profy, licença CC BY 4.0, https://github.com/bncc-dev/bncc-dados, versão dados-2026.08) e foram conferidos com o PDF do anexo que aquele repositório guarda.",
+        "Diferença em relação ao bncc.dev: em EF03CO03 e EF15CO04, o quadro do anexo não traz o objeto mais amplo \"Estratégias de solução de problemas\", que por isso não aparece aqui.",
         "A tabela interna do PDF tem defeito e alguns leitores não o abrem. O texto foi extraído com o PDFium."
       ]
     }
@@ -708,6 +800,25 @@
       }
     },
     {
+      "id": "BR-PAR-CNE-CEB-02-2022",
+      "esfera": "federal",
+      "ato": "Parecer CNE/CEB nº 2/2022",
+      "data": "2022-02-17",
+      "assunto": "Normas sobre Computação na Educação Básica: Complemento à BNCC.",
+      "situacao": null,
+      "publicacao": null,
+      "republicacao": null,
+      "alterada_por": [],
+      "revoga": [],
+      "revogada_por": [],
+      "observacao": "Homologação publicada no Diário Oficial da União de 03/10/2022, segundo a Resolução CNE/CEB nº 1/2022. A data de aprovação vem do título da página do CNE, que não abriu para consulta.",
+      "conferencia": {
+        "nivel": "herdada",
+        "fonte": null,
+        "data": null
+      }
+    },
+    {
       "id": "BR-RES-CNE-CEB-01-2022",
       "esfera": "federal",
       "ato": "Resolução CNE/CEB nº 1/2022",
@@ -719,11 +830,11 @@
       "alterada_por": [],
       "revoga": [],
       "revogada_por": [],
-      "observacao": null,
+      "observacao": "Publicada no Diário Oficial da União de 06/10/2022, Seção 1, p. 33. Em vigor desde 01/11/2022 (art. 6º). Cópia consultada no site do governo de Goiás.",
       "conferencia": {
-        "nivel": "herdada",
-        "fonte": null,
-        "data": null
+        "nivel": "confirmada",
+        "fonte": "https://goias.gov.br/educacao/wp-content/uploads/sites/40/2024/08/rceb001_22.pdf",
+        "data": "2027-01-01"
       }
     },
     {
@@ -901,8 +1012,7 @@
     }
   ],
   "pendencias": [
-    "Conferir na fonte as normas marcadas como \"herdada\".",
-    "Converter a BNCC da Educação Infantil e do Ensino Fundamental. O documento já está catalogado e o Ensino Médio já foi convertido."
+    "Conferir na fonte as normas marcadas como \"herdada\"."
   ],
   "historico": [
     {
@@ -914,6 +1024,11 @@
       "versao": "1.1.0",
       "data": "2026-12-30",
       "resumo": "Inclusão da BNCC como documento e do currículo do Ensino Médio."
+    },
+    {
+      "versao": "1.2.0",
+      "data": "2027-01-01",
+      "resumo": "Inclusão dos currículos da Educação Infantil e do Ensino Fundamental da BNCC e do complemento de Computação, a partir dos dados abertos do bncc.dev."
     }
   ]
 }

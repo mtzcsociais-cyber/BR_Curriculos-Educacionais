@@ -1,0 +1,443 @@
+{
+ "formato": 1,
+ "id": "br-em-computacao-2022",
+ "nome": "Brasil: Ensino Médio, Computação (complemento à BNCC)",
+ "uf": "BR",
+ "etapa": "EM",
+ "ano": 2022,
+ "documento": "BR-CR-2022-COMP",
+ "versao": "2022.1",
+ "situacao": "conferido automaticamente",
+ "atualizadoEm": "2027-01-01",
+ "fontes": [
+  {
+   "id": "anexo-computacao-2022",
+   "titulo": "Computação na Educação Básica: Complemento à BNCC (anexo ao Parecer CNE/CEB nº 2/2022)",
+   "orgao": "CNE",
+   "url": "https://www.gov.br/mec/pt-br/escolas-conectadas/AnexoaoParecerCNECEBn22022BNCCComputao.pdf"
+  },
+  {
+   "id": "bncc-dev",
+   "titulo": "bncc.dev: dados abertos e verificados da Base Nacional Comum Curricular",
+   "orgao": "bncc.dev (mantido pela Profy)",
+   "url": "https://github.com/bncc-dev/bncc-dados",
+   "versao": "dados-2026.08",
+   "doi": "10.5281/zenodo.23403987",
+   "licenca": "CC BY 4.0",
+   "licencaUrl": "https://creativecommons.org/licenses/by/4.0/deed.pt-br",
+   "alteracoes": "Dados reorganizados no formato deste repositório. Diferenças em relação à origem estão na ficha do documento, em BR/catalogo.json."
+  }
+ ],
+ "observacoes": [
+  "O anexo não divide as habilidades do Ensino Médio por ano, bimestre, eixo ou objeto: elas se ligam só às competências específicas.",
+  "As competências 4, 5 e 7 têm redação diferente na lista (página impressa 61) e nos quadros (páginas impressas 66 e 70). Aqui está a da lista.",
+  "Não foram incluídos as explicações e os exemplos que o anexo traz para cada habilidade.",
+  "\"pagina\" é a página do PDF do anexo. \"paginaImpressa\" é a que aparece no papel."
+ ],
+ "competencias": [
+  {
+   "area": "Computação",
+   "numero": 1,
+   "descricao": "Compreender as possibilidades e os limites da Computação para resolver problemas, tanto em termos de viabilidade quanto de eficiência, propondo e analisando soluções computacionais para diversos domínios do conhecimento, considerando diferentes aspectos.",
+   "pagina": 65,
+   "paginaImpressa": 61
+  },
+  {
+   "area": "Computação",
+   "numero": 2,
+   "descricao": "Analisar criticamente artefatos computacionais, sendo capaz de identificar as vulnerabilidades dos ambientes e das soluções computacionais buscando garantir a integridade, privacidade, sigilo e segurança das informações.",
+   "pagina": 65,
+   "paginaImpressa": 61
+  },
+  {
+   "area": "Computação",
+   "numero": 3,
+   "descricao": "Analisar situações do mundo contemporâneo, selecionando técnicas computacionais apropriadas para a solução de problemas.",
+   "pagina": 65,
+   "paginaImpressa": 61
+  },
+  {
+   "area": "Computação",
+   "numero": 4,
+   "descricao": "Construir conhecimento usando técnicas e tecnologias computacionais, produzindo conteúdos e artefatos de forma criativa, com respeito às questões éticas e legais, que proporcionem experiências para si e os demais.",
+   "pagina": 65,
+   "paginaImpressa": 61
+  },
+  {
+   "area": "Computação",
+   "numero": 5,
+   "descricao": "Desenvolver projetos para investigar desafios do mundo contemporâneo, construir soluções e tomar decisões éticas, democráticas e socialmente responsáveis, articulando conceitos, procedimentos e linguagens próprias da Computação preferencialmente de maneira colaborativa.",
+   "pagina": 65,
+   "paginaImpressa": 61
+  },
+  {
+   "area": "Computação",
+   "numero": 6,
+   "descricao": "Expressar e partilhar informações, ideias, sentimentos e soluções computacionais utilizando diferentes plataformas, ferramentas, linguagens e tecnologias da Computação de forma fluente, criativa, crítica, significativa, reflexiva e ética.",
+   "pagina": 65,
+   "paginaImpressa": 61
+  },
+  {
+   "area": "Computação",
+   "numero": 7,
+   "descricao": "Agir pessoal e coletivamente com respeito, autonomia, responsabilidade, flexibilidade, resiliência e determinação, identificando e reconhecendo seus direitos e deveres, recorrendo aos conhecimentos da Computação e suas tecnologias frente às questões de diferentes naturezas.",
+   "pagina": 65,
+   "paginaImpressa": 61
+  }
+ ],
+ "habilidades": [
+  {
+   "codigo": "EM13CO01",
+   "descricao": "Explorar e construir a solução de problemas por meio da reutilização de partes de soluções existentes.",
+   "competencias": [
+    1
+   ],
+   "pagina": 66,
+   "paginaImpressa": 62
+  },
+  {
+   "codigo": "EM13CO02",
+   "descricao": "Explorar e construir a solução de problemas por meio de refinamentos, utilizando diversos níveis de abstração desde a especificação até a implementação.",
+   "competencias": [
+    1
+   ],
+   "pagina": 66,
+   "paginaImpressa": 62
+  },
+  {
+   "codigo": "EM13CO03",
+   "descricao": "Identificar o comportamento dos algoritmos no que diz respeito ao consumo de recursos como tempo de execução, espaço de memória e energia, entre outros.",
+   "competencias": [
+    1
+   ],
+   "pagina": 66,
+   "paginaImpressa": 62
+  },
+  {
+   "codigo": "EM13CO04",
+   "descricao": "Reconhecer o conceito de metaprogramação como uma forma de generalização na construção de programas, permitindo que algoritmos sejam entrada ou saída para outros algoritmos.",
+   "competencias": [
+    1
+   ],
+   "pagina": 66,
+   "paginaImpressa": 62
+  },
+  {
+   "codigo": "EM13CO05",
+   "descricao": "Identificar os limites da Computação para diferenciar o que pode ou não ser automatizado, buscando uma compreensão mais ampla dos limites dos processos mentais envolvidos na resolução de problemas.",
+   "competencias": [
+    1
+   ],
+   "pagina": 66,
+   "paginaImpressa": 62
+  },
+  {
+   "codigo": "EM13CO06",
+   "descricao": "Avaliar software levando em consideração diferentes características e métricas associadas.",
+   "competencias": [
+    1
+   ],
+   "pagina": 66,
+   "paginaImpressa": 62
+  },
+  {
+   "codigo": "EM13CO07",
+   "descricao": "Compreender as diferentes tecnologias, bem como equipamentos, protocolos e serviços envolvidos no funcionamento de redes de computadores, identificando suas possibilidades de escala e confiabilidade.",
+   "competencias": [
+    2
+   ],
+   "pagina": 68,
+   "paginaImpressa": 64
+  },
+  {
+   "codigo": "EM13CO08",
+   "descricao": "Entender como mudanças na tecnologia afetam a segurança, incluindo novas maneiras de preservar sua privacidade e dados pessoais on-line, reportando suspeitas e buscando ajuda em situações de risco.",
+   "competencias": [
+    2
+   ],
+   "pagina": 68,
+   "paginaImpressa": 64
+  },
+  {
+   "codigo": "EM13CO09",
+   "descricao": "Identificar tecnologias digitais, sua presença e formas de uso, nas diferentes atividades no mundo do trabalho.",
+   "competencias": [
+    3
+   ],
+   "pagina": 68,
+   "paginaImpressa": 64
+  },
+  {
+   "codigo": "EM13CO10",
+   "descricao": "Conhecer os fundamentos da Inteligência Artificial, comparando-a com a inteligência humana, analisando suas potencialidades, riscos e limites.",
+   "competencias": [
+    3
+   ],
+   "pagina": 68,
+   "paginaImpressa": 64
+  },
+  {
+   "codigo": "EM13CO11",
+   "descricao": "Criar e explorar modelos computacionais simples para simular e fazer previsões, identificando sua importância no desenvolvimento científico.",
+   "competencias": [
+    3
+   ],
+   "pagina": 68,
+   "paginaImpressa": 64
+  },
+  {
+   "codigo": "EM13CO12",
+   "descricao": "Produzir, analisar, gerir e compartilhar informações a partir de dados, utilizando princípios de ciência de dados.",
+   "competencias": [
+    4
+   ],
+   "pagina": 70,
+   "paginaImpressa": 66
+  },
+  {
+   "codigo": "EM13CO13",
+   "descricao": "Analisar e utilizar as diferentes formas de representação e consulta a dados em formato digital para pesquisas científicas.",
+   "competencias": [
+    4
+   ],
+   "pagina": 70,
+   "paginaImpressa": 66
+  },
+  {
+   "codigo": "EM13CO14",
+   "descricao": "Avaliar a confiabilidade das informações encontradas em meio digital, investigando seus modos de construção e considerando a autoria, a estrutura e o propósito da mensagem.",
+   "competencias": [
+    4
+   ],
+   "pagina": 70,
+   "paginaImpressa": 66
+  },
+  {
+   "codigo": "EM13CO15",
+   "descricao": "Analisar a interação entre usuários e artefatos computacionais, abordando aspectos da experiência do usuário e promovendo reflexão sobre a qualidade do uso dos artefatos nas esferas do trabalho, do lazer e do estudo.",
+   "competencias": [
+    4
+   ],
+   "pagina": 70,
+   "paginaImpressa": 66
+  },
+  {
+   "codigo": "EM13CO16",
+   "descricao": "Desenvolver projetos com robótica, utilizando artefatos físicos ou simuladores.",
+   "competencias": [
+    4
+   ],
+   "pagina": 70,
+   "paginaImpressa": 66
+  },
+  {
+   "codigo": "EM13CO17",
+   "descricao": "Construir redes virtuais de interação e colaboração, favorecendo o desenvolvimento de projetos de forma segura, legal e ética.",
+   "competencias": [
+    5
+   ],
+   "pagina": 70,
+   "paginaImpressa": 66
+  },
+  {
+   "codigo": "EM13CO18",
+   "descricao": "Planejar e gerenciar projetos integrados às áreas de conhecimento de forma colaborativa, solucionando problemas, usando diversos artefatos computacionais.",
+   "competencias": [
+    5
+   ],
+   "pagina": 70,
+   "paginaImpressa": 66
+  },
+  {
+   "codigo": "EM13CO19",
+   "descricao": "Expor, argumentar e negociar propostas, produtos e serviços, utilizando diferentes mídias e ferramentas digitais.",
+   "competencias": [
+    6
+   ],
+   "pagina": 72,
+   "paginaImpressa": 68
+  },
+  {
+   "codigo": "EM13CO20",
+   "descricao": "Criar conteúdos, disponibilizando-os em ambientes virtuais para publicação e compartilhamento, avaliando a confiabilidade e as consequências da disseminação dessas informações.",
+   "competencias": [
+    6
+   ],
+   "pagina": 72,
+   "paginaImpressa": 68
+  },
+  {
+   "codigo": "EM13CO21",
+   "descricao": "Comunicar ideias complexas de forma clara por meio de objetos digitais como mapas conceituais, infográficos, hipertextos e outros.",
+   "competencias": [
+    6
+   ],
+   "pagina": 72,
+   "paginaImpressa": 68
+  },
+  {
+   "codigo": "EM13CO22",
+   "descricao": "Produzir e publicar conteúdo como textos, imagens, áudios, vídeos e suas associações, bem como ferramentas para sua integração, organização e apresentação, utilizando diferentes mídias digitais.",
+   "competencias": [
+    6
+   ],
+   "pagina": 72,
+   "paginaImpressa": 68
+  },
+  {
+   "codigo": "EM13CO23",
+   "descricao": "Analisar criticamente as experiências em comunidades virtuais e as relações advindas da interação e comunicação com outras pessoas, bem como seus impactos na sociedade.",
+   "competencias": [
+    7
+   ],
+   "pagina": 74,
+   "paginaImpressa": 70
+  },
+  {
+   "codigo": "EM13CO24",
+   "descricao": "Identificar e reconhecer como as redes sociais e artefatos computacionais em geral interferem na saúde física e mental de seus usuários.",
+   "competencias": [
+    7
+   ],
+   "pagina": 74,
+   "paginaImpressa": 70
+  },
+  {
+   "codigo": "EM13CO25",
+   "descricao": "Dialogar em ambientes virtuais com segurança e respeito às diferenças culturais e pessoais, reconhecendo e denunciando atitudes abusivas.",
+   "competencias": [
+    7
+   ],
+   "pagina": 74,
+   "paginaImpressa": 70
+  },
+  {
+   "codigo": "EM13CO26",
+   "descricao": "Aplicar os conceitos e pressupostos do direito digital em sua conduta e experiências com o cotidiano da cultura digital, bem como na produção e uso de artefatos computacionais.",
+   "competencias": [
+    7
+   ],
+   "pagina": 74,
+   "paginaImpressa": 70
+  }
+ ],
+ "distribuicao": [
+  {
+   "componente": "Computação",
+   "ano": null,
+   "bimestre": null,
+   "ordem": 1,
+   "competencia": 1,
+   "objetos": [],
+   "habilidades": [
+    "EM13CO01",
+    "EM13CO02",
+    "EM13CO03",
+    "EM13CO04",
+    "EM13CO05",
+    "EM13CO06"
+   ],
+   "conteudos": [],
+   "pagina": 66,
+   "paginaImpressa": 62
+  },
+  {
+   "componente": "Computação",
+   "ano": null,
+   "bimestre": null,
+   "ordem": 2,
+   "competencia": 2,
+   "objetos": [],
+   "habilidades": [
+    "EM13CO07",
+    "EM13CO08"
+   ],
+   "conteudos": [],
+   "pagina": 68,
+   "paginaImpressa": 64
+  },
+  {
+   "componente": "Computação",
+   "ano": null,
+   "bimestre": null,
+   "ordem": 3,
+   "competencia": 3,
+   "objetos": [],
+   "habilidades": [
+    "EM13CO09",
+    "EM13CO10",
+    "EM13CO11"
+   ],
+   "conteudos": [],
+   "pagina": 68,
+   "paginaImpressa": 64
+  },
+  {
+   "componente": "Computação",
+   "ano": null,
+   "bimestre": null,
+   "ordem": 4,
+   "competencia": 4,
+   "objetos": [],
+   "habilidades": [
+    "EM13CO12",
+    "EM13CO13",
+    "EM13CO14",
+    "EM13CO15",
+    "EM13CO16"
+   ],
+   "conteudos": [],
+   "pagina": 70,
+   "paginaImpressa": 66
+  },
+  {
+   "componente": "Computação",
+   "ano": null,
+   "bimestre": null,
+   "ordem": 5,
+   "competencia": 5,
+   "objetos": [],
+   "habilidades": [
+    "EM13CO17",
+    "EM13CO18"
+   ],
+   "conteudos": [],
+   "pagina": 70,
+   "paginaImpressa": 66
+  },
+  {
+   "componente": "Computação",
+   "ano": null,
+   "bimestre": null,
+   "ordem": 6,
+   "competencia": 6,
+   "objetos": [],
+   "habilidades": [
+    "EM13CO19",
+    "EM13CO20",
+    "EM13CO21",
+    "EM13CO22"
+   ],
+   "conteudos": [],
+   "pagina": 72,
+   "paginaImpressa": 68
+  },
+  {
+   "componente": "Computação",
+   "ano": null,
+   "bimestre": null,
+   "ordem": 7,
+   "competencia": 7,
+   "objetos": [],
+   "habilidades": [
+    "EM13CO23",
+    "EM13CO24",
+    "EM13CO25",
+    "EM13CO26"
+   ],
+   "conteudos": [],
+   "pagina": 74,
+   "paginaImpressa": 70
+  }
+ ]
+}

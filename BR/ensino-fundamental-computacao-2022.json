@@ -1,0 +1,3691 @@
+{
+ "formato": 1,
+ "id": "br-ef-computacao-2022",
+ "nome": "Brasil: Ensino Fundamental, Computação (complemento à BNCC)",
+ "uf": "BR",
+ "etapa": "EF",
+ "ano": 2022,
+ "documento": "BR-CR-2022-COMP",
+ "versao": "2022.1",
+ "situacao": "conferido automaticamente",
+ "atualizadoEm": "2027-01-01",
+ "fontes": [
+  {
+   "id": "anexo-computacao-2022",
+   "titulo": "Computação na Educação Básica: Complemento à BNCC (anexo ao Parecer CNE/CEB nº 2/2022)",
+   "orgao": "CNE",
+   "url": "https://www.gov.br/mec/pt-br/escolas-conectadas/AnexoaoParecerCNECEBn22022BNCCComputao.pdf"
+  },
+  {
+   "id": "bncc-dev",
+   "titulo": "bncc.dev: dados abertos e verificados da Base Nacional Comum Curricular",
+   "orgao": "bncc.dev (mantido pela Profy)",
+   "url": "https://github.com/bncc-dev/bncc-dados",
+   "versao": "dados-2026.08",
+   "doi": "10.5281/zenodo.23403987",
+   "licenca": "CC BY 4.0",
+   "licencaUrl": "https://creativecommons.org/licenses/by/4.0/deed.pt-br",
+   "alteracoes": "Dados reorganizados no formato deste repositório. Diferenças em relação à origem estão na ficha do documento, em BR/catalogo.json."
+  }
+ ],
+ "observacoes": [
+  "As habilidades por etapa (EF15 e EF69) se repetem na \"distribuicao\" de cada ano. Em \"habilidades\" aparecem uma vez, com todos os anos em \"anos\".",
+  "\"objetoGeral\" é o objeto de conhecimento mais amplo, quando o quadro tem dois níveis.",
+  "O anexo imprime EF05CO011, com um zero a mais. Aqui o código é EF05CO11, e a forma impressa está em \"codigoImpresso\".",
+  "Não há bimestre (\"null\") nem conteúdos separados dos objetos.",
+  "Não foram incluídos as explicações e os exemplos que o anexo traz para cada habilidade.",
+  "\"pagina\" é a página do PDF do anexo. \"paginaImpressa\" é a que aparece no papel."
+ ],
+ "competencias": [
+  {
+   "area": "Computação",
+   "numero": 1,
+   "descricao": "Compreender a Computação como uma área de conhecimento que contribui para explicar o mundo atual e ser um agente ativo e consciente de transformação capaz de analisar criticamente seus impactos sociais, ambientais, culturais, econômicos, científicos, tecnológicos, legais e éticos.",
+   "pagina": 15,
+   "paginaImpressa": 11
+  },
+  {
+   "area": "Computação",
+   "numero": 2,
+   "descricao": "Reconhecer o impacto dos artefatos computacionais e os respectivos desafios para os indivíduos na sociedade, discutindo questões socioambientais, culturais, científicas, políticas e econômicas.",
+   "pagina": 15,
+   "paginaImpressa": 11
+  },
+  {
+   "area": "Computação",
+   "numero": 3,
+   "descricao": "Expressar e partilhar informações, ideias, sentimentos e soluções computacionais utilizando diferentes linguagens e tecnologias da Computação de forma criativa, crítica, significativa, reflexiva e ética.",
+   "pagina": 15,
+   "paginaImpressa": 11
+  },
+  {
+   "area": "Computação",
+   "numero": 4,
+   "descricao": "Aplicar os princípios e técnicas da Computação e suas tecnologias para identificar problemas e criar soluções computacionais, preferencialmente de forma cooperativa, bem como alicerçar descobertas em diversas áreas do conhecimento seguindo uma abordagem científica e inovadora, considerando os impactos sob diferentes contextos.",
+   "pagina": 15,
+   "paginaImpressa": 11
+  },
+  {
+   "area": "Computação",
+   "numero": 5,
+   "descricao": "Avaliar as soluções e os processos envolvidos na resolução computacional de problemas de diversas áreas do conhecimento, sendo capaz de construir argumentações coerentes e consistentes, utilizando conhecimentos da Computação para argumentar em diferentes contextos com base em fatos e informações confiáveis com respeito à diversidade de opiniões, saberes, identidades e culturas.",
+   "pagina": 15,
+   "paginaImpressa": 11
+  },
+  {
+   "area": "Computação",
+   "numero": 6,
+   "descricao": "Desenvolver projetos, baseados em problemas, desafios e oportunidades que façam sentido ao contexto ou interesse do estudante, de maneira individual e/ou cooperativa, fazendo uso da Computação e suas tecnologias, utilizando conceitos, técnicas e ferramentas computacionais que possibilitem automatizar processos em diversas áreas do conhecimento com base em princípios éticos, democráticos, sustentáveis e solidários, valorizando a diversidade de indivíduos e de grupos sociais, de maneira inclusiva.",
+   "pagina": 15,
+   "paginaImpressa": 11
+  },
+  {
+   "area": "Computação",
+   "numero": 7,
+   "descricao": "Agir pessoal e coletivamente com respeito, autonomia, responsabilidade, flexibilidade, resiliência e determinação, identificando e reconhecendo seus direitos e deveres, recorrendo aos conhecimentos da Computação e suas tecnologias para tomar decisões frente às questões de diferentes naturezas.",
+   "pagina": 15,
+   "paginaImpressa": 11
+  }
+ ],
+ "habilidades": [
+  {
+   "codigo": "EF01CO01",
+   "descricao": "Organizar objetos físicos ou digitais considerando diferentes características para esta organização, explicitando semelhanças (padrões) e diferenças.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    1
+   ],
+   "pagina": 16,
+   "paginaImpressa": 12
+  },
+  {
+   "codigo": "EF01CO02",
+   "descricao": "Identificar e seguir sequências de passos aplicados no dia a dia para resolver problemas.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    1
+   ],
+   "pagina": 16,
+   "paginaImpressa": 12
+  },
+  {
+   "codigo": "EF01CO03",
+   "descricao": "Reorganizar e criar sequências de passos em meios físicos ou digitais, relacionando essas sequências à palavra ‘Algoritmos’.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    1
+   ],
+   "pagina": 16,
+   "paginaImpressa": 12
+  },
+  {
+   "codigo": "EF01CO04",
+   "descricao": "Reconhecer o que é a informação, que ela pode ser armazenada, transmitida como mensagem por diversos meios e descrita em várias linguagens.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    1
+   ],
+   "pagina": 16,
+   "paginaImpressa": 12
+  },
+  {
+   "codigo": "EF01CO05",
+   "descricao": "Representar informação usando diferentes codificações.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    1
+   ],
+   "pagina": 16,
+   "paginaImpressa": 12
+  },
+  {
+   "codigo": "EF01CO06",
+   "descricao": "Reconhecer e explorar artefatos computacionais voltados a atender necessidades pessoais ou coletivas.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    1
+   ],
+   "pagina": 18,
+   "paginaImpressa": 14
+  },
+  {
+   "codigo": "EF01CO07",
+   "descricao": "Conhecer as possibilidades de uso seguro das tecnologias computacionais para proteção dos dados pessoais e para garantir a própria segurança.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    1
+   ],
+   "pagina": 18,
+   "paginaImpressa": 14
+  },
+  {
+   "codigo": "EF15CO01",
+   "descricao": "Identificar as principais formas de organizar e representar a informação de maneira estruturada (matrizes, registros, listas e grafos) ou não estruturada (números, palavras, valores verdade).",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "codigo": "EF15CO02",
+   "descricao": "Construir e simular algoritmos, de forma independente ou em colaboração, que resolvam problemas simples e do cotidiano com uso de sequências, seleções condicionais e repetições de instruções.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "codigo": "EF15CO03",
+   "descricao": "Realizar operações de negação, conjunção e disjunção sobre sentenças lógicas e valores 'verdadeiro' e 'falso'.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "codigo": "EF15CO04",
+   "descricao": "Aplicar a estratégia de decomposição para resolver problemas complexos, dividindo esse problema em partes menores, resolvendo-as e combinando suas soluções.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "codigo": "EF15CO05",
+   "descricao": "Codificar a informação de diferentes formas, entendendo a importância desta codificação para o armazenamento, manipulação e transmissão em dispositivos computacionais.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "codigo": "EF15CO06",
+   "descricao": "Conhecer os componentes básicos de dispositivos computacionais, entendendo os princípios de seu funcionamento.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "codigo": "EF15CO07",
+   "descricao": "Conhecer o conceito de Sistema Operacional e sua importância na integração entre software e hardware.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "codigo": "EF15CO08",
+   "descricao": "Reconhecer e utilizar tecnologias computacionais para pesquisar e acessar informações, expressar-se crítica e criativamente e resolver problemas.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "codigo": "EF15CO09",
+   "descricao": "Entender que as tecnologias devem ser utilizadas de maneira segura, ética e responsável, respeitando direitos autorais, de imagem e as leis vigentes.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "codigo": "EF02CO01",
+   "descricao": "Criar e comparar modelos (representações) de objetos, identificando padrões e atributos essenciais.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    2
+   ],
+   "pagina": 20,
+   "paginaImpressa": 16
+  },
+  {
+   "codigo": "EF02CO02",
+   "descricao": "Criar e simular algoritmos representados em linguagem oral, escrita ou pictográfica, construídos como sequências com repetições simples (iterações definidas) com base em instruções preestabelecidas ou criadas, analisando como a precisão da instrução impacta na execução do algoritmo.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    2
+   ],
+   "pagina": 20,
+   "paginaImpressa": 16
+  },
+  {
+   "codigo": "EF02CO03",
+   "descricao": "Identificar que máquinas diferentes executam conjuntos próprios de instruções e que podem ser usadas para definir algoritmos.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    2
+   ],
+   "pagina": 20,
+   "paginaImpressa": 16
+  },
+  {
+   "codigo": "EF02CO04",
+   "descricao": "Diferenciar componentes físicos (hardware) e programas que fornecem as instruções (software) para o hardware.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    2
+   ],
+   "pagina": 20,
+   "paginaImpressa": 16
+  },
+  {
+   "codigo": "EF02CO05",
+   "descricao": "Reconhecer as características e usos das tecnologias computacionais no cotidiano dentro e fora da escola.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    2
+   ],
+   "pagina": 20,
+   "paginaImpressa": 16
+  },
+  {
+   "codigo": "EF02CO06",
+   "descricao": "Reconhecer os cuidados com a segurança no uso de dispositivos computacionais.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    2
+   ],
+   "pagina": 20,
+   "paginaImpressa": 16
+  },
+  {
+   "codigo": "EF03CO01",
+   "descricao": "Associar os valores 'verdadeiro' e 'falso' a sentenças lógicas que dizem respeito a situações do dia a dia, fazendo uso de termos que indicam negação.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    3
+   ],
+   "pagina": 22,
+   "paginaImpressa": 18
+  },
+  {
+   "codigo": "EF03CO02",
+   "descricao": "Criar e simular algoritmos representados em linguagem oral, escrita ou pictográfica, que incluam sequências e repetições simples com condição (iterações indefinidas), para resolver problemas de forma independente e em colaboração.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    3
+   ],
+   "pagina": 22,
+   "paginaImpressa": 18
+  },
+  {
+   "codigo": "EF03CO03",
+   "descricao": "Aplicar a estratégia de decomposição para resolver problemas complexos, dividindo esse problema em partes menores, resolvendo-as e combinando suas soluções.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    3
+   ],
+   "pagina": 22,
+   "paginaImpressa": 18
+  },
+  {
+   "codigo": "EF03CO04",
+   "descricao": "Relacionar o conceito de informação com o de dado.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    3
+   ],
+   "pagina": 24,
+   "paginaImpressa": 20
+  },
+  {
+   "codigo": "EF03CO05",
+   "descricao": "Compreender que dados são estruturados em formatos específicos dependendo da informação armazenada.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    3
+   ],
+   "pagina": 24,
+   "paginaImpressa": 20
+  },
+  {
+   "codigo": "EF03CO06",
+   "descricao": "Reconhecer que, para um computador realizar tarefas, ele se comunica com o mundo exterior com o uso de interfaces físicas (dispositivos de entrada e saída).",
+   "eixo": "Mundo Digital",
+   "anos": [
+    3
+   ],
+   "pagina": 24,
+   "paginaImpressa": 20
+  },
+  {
+   "codigo": "EF03CO07",
+   "descricao": "Utilizar diferentes navegadores e ferramentas de busca para pesquisar e acessar informações.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    3
+   ],
+   "pagina": 26,
+   "paginaImpressa": 22
+  },
+  {
+   "codigo": "EF03CO08",
+   "descricao": "Usar ferramentas computacionais em situações didáticas para se expressar em diferentes formatos digitais.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    3
+   ],
+   "pagina": 26,
+   "paginaImpressa": 22
+  },
+  {
+   "codigo": "EF03CO09",
+   "descricao": "Reconhecer o potencial impacto do compartilhamento de informações pessoais ou de seus pares em meio digital.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    3
+   ],
+   "pagina": 26,
+   "paginaImpressa": 22
+  },
+  {
+   "codigo": "EF04CO01",
+   "descricao": "Reconhecer objetos do mundo real e/ou digital que podem ser representados através de matrizes que estabelecem uma organização na qual cada componente está em uma posição definida por coordenadas, fazendo manipulações simples sobre estas representações.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    4
+   ],
+   "pagina": 28,
+   "paginaImpressa": 24
+  },
+  {
+   "codigo": "EF04CO02",
+   "descricao": "Reconhecer objetos do mundo real e/ou digital que podem ser representados através de registros que estabelecem uma organização na qual cada componente é identificado por um nome, fazendo manipulações sobre estas representações.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    4
+   ],
+   "pagina": 28,
+   "paginaImpressa": 24
+  },
+  {
+   "codigo": "EF04CO03",
+   "descricao": "Criar e simular algoritmos representados em linguagem oral, escrita ou pictográfica, que incluam sequências e repetições simples e aninhadas (iterações definidas e indefinidas), para resolver problemas de forma independente e em colaboração.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    4
+   ],
+   "pagina": 30,
+   "paginaImpressa": 26
+  },
+  {
+   "codigo": "EF04CO04",
+   "descricao": "Entender que para guardar, manipular e transmitir dados deve-se codificá-los de alguma forma que seja compreendida pela máquina (formato digital).",
+   "eixo": "Mundo Digital",
+   "anos": [
+    4
+   ],
+   "pagina": 30,
+   "paginaImpressa": 26
+  },
+  {
+   "codigo": "EF04CO05",
+   "descricao": "Codificar diferentes informações para representação em computador (binária, ASCII, atributos de pixel, como RGB etc.).",
+   "eixo": "Mundo Digital",
+   "anos": [
+    4
+   ],
+   "pagina": 30,
+   "paginaImpressa": 26
+  },
+  {
+   "codigo": "EF04CO06",
+   "descricao": "Usar diferentes ferramentas computacionais para criação de conteúdo (textos, apresentações, vídeos etc.).",
+   "eixo": "Cultura Digital",
+   "anos": [
+    4
+   ],
+   "pagina": 30,
+   "paginaImpressa": 26
+  },
+  {
+   "codigo": "EF04CO07",
+   "descricao": "Demonstrar postura ética nas atividades de coleta, transferência, guarda e uso de dados.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    4
+   ],
+   "pagina": 30,
+   "paginaImpressa": 26
+  },
+  {
+   "codigo": "EF04CO08",
+   "descricao": "Reconhecer a importância de verificar a confiabilidade das fontes de informações obtidas na Internet.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    4
+   ],
+   "pagina": 30,
+   "paginaImpressa": 26
+  },
+  {
+   "codigo": "EF05CO01",
+   "descricao": "Reconhecer objetos do mundo real e/ou digital que podem ser representados através de listas que estabelecem uma organização na qual há um número variável de itens dispostos em sequência, fazendo manipulações simples sobre estas representações.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    5
+   ],
+   "pagina": 32,
+   "paginaImpressa": 28
+  },
+  {
+   "codigo": "EF05CO02",
+   "descricao": "Reconhecer objetos do mundo real e digital que podem ser representados através de grafos que estabelecem uma organização com uma quantidade variável de vértices conectados por arestas, fazendo manipulações simples sobre estas representações.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    5
+   ],
+   "pagina": 32,
+   "paginaImpressa": 28
+  },
+  {
+   "codigo": "EF05CO03",
+   "descricao": "Realizar operações de negação, conjunção e disjunção sobre sentenças lógicas e valores 'verdadeiro' e 'falso'.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    5
+   ],
+   "pagina": 32,
+   "paginaImpressa": 28
+  },
+  {
+   "codigo": "EF05CO04",
+   "descricao": "Criar e simular algoritmos representados em linguagem oral, escrita ou pictográfica, que incluam sequências, repetições e seleções condicionais para resolver problemas de forma independente e em colaboração.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    5
+   ],
+   "pagina": 34,
+   "paginaImpressa": 30
+  },
+  {
+   "codigo": "EF05CO05",
+   "descricao": "Identificar os componentes principais de um computador (dispositivos de entrada/saída, processadores e armazenamento).",
+   "eixo": "Mundo Digital",
+   "anos": [
+    5
+   ],
+   "pagina": 34,
+   "paginaImpressa": 30
+  },
+  {
+   "codigo": "EF05CO06",
+   "descricao": "Reconhecer que os dados podem ser armazenados em um dispositivo local ou remoto.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    5
+   ],
+   "pagina": 34,
+   "paginaImpressa": 30
+  },
+  {
+   "codigo": "EF05CO07",
+   "descricao": "Reconhecer a necessidade de um sistema operacional para a execução de programas e gerenciamento do hardware.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    5
+   ],
+   "pagina": 34,
+   "paginaImpressa": 30
+  },
+  {
+   "codigo": "EF05CO08",
+   "descricao": "Acessar as informações na Internet de forma crítica para distinguir os conteúdos confiáveis de não confiáveis.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    5
+   ],
+   "pagina": 36,
+   "paginaImpressa": 32
+  },
+  {
+   "codigo": "EF05CO09",
+   "descricao": "Usar informações considerando aplicações e limites dos direitos autorais em diferentes mídias digitais.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    5
+   ],
+   "pagina": 36,
+   "paginaImpressa": 32
+  },
+  {
+   "codigo": "EF05CO10",
+   "descricao": "Expressar-se crítica e criativamente na compreensão das mudanças tecnológicas no mundo do trabalho e sobre a evolução da sociedade.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    5
+   ],
+   "pagina": 36,
+   "paginaImpressa": 32
+  },
+  {
+   "codigo": "EF05CO11",
+   "descricao": "Identificar a adequação de diferentes tecnologias computacionais na resolução de problemas.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    5
+   ],
+   "pagina": 36,
+   "paginaImpressa": 32,
+   "codigoImpresso": "EF05CO011"
+  },
+  {
+   "codigo": "EF06CO01",
+   "descricao": "Classificar informações, agrupando-as em coleções (conjuntos) e associando cada coleção a um ‘tipo de dados’",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    6
+   ],
+   "pagina": 42,
+   "paginaImpressa": 38
+  },
+  {
+   "codigo": "EF06CO02",
+   "descricao": "Elaborar algoritmos que envolvam instruções sequenciais, de repetição e de seleção usando uma linguagem de programação.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    6
+   ],
+   "pagina": 42,
+   "paginaImpressa": 38
+  },
+  {
+   "codigo": "EF06CO03",
+   "descricao": "Descrever com precisão a solução de um problema, construindo o programa que implementa a solução descrita.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    6
+   ],
+   "pagina": 42,
+   "paginaImpressa": 38
+  },
+  {
+   "codigo": "EF06CO04",
+   "descricao": "Construir soluções de problemas usando a técnica de decomposição e automatizar tais soluções usando uma linguagem de programação.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    6
+   ],
+   "pagina": 42,
+   "paginaImpressa": 38
+  },
+  {
+   "codigo": "EF06CO05",
+   "descricao": "Identificar os recursos ou insumos necessários (entradas) para a resolução de problemas, bem como os resultados esperados (saídas), determinando os respectivos tipos de dados, e estabelecendo a definição de problema como uma relação entre entrada e saída.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    6
+   ],
+   "pagina": 42,
+   "paginaImpressa": 38
+  },
+  {
+   "codigo": "EF06CO06",
+   "descricao": "Comparar diferentes casos particulares (instâncias) de um mesmo problema, identificando as semelhanças e diferenças entre eles, e criar um algoritmo para resolver todos, fazendo uso de variáveis (parâmetros) para permitir o tratamento de todos os casos de forma genérica.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    6
+   ],
+   "pagina": 42,
+   "paginaImpressa": 38
+  },
+  {
+   "codigo": "EF06CO07",
+   "descricao": "Entender o processo de transmissão de dados, como a informação é quebrada em pedaços, transmitida em pacotes através de múltiplos equipamentos, e reconstruída no destino.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    6
+   ],
+   "pagina": 44,
+   "paginaImpressa": 40
+  },
+  {
+   "codigo": "EF06CO08",
+   "descricao": "Compreender e utilizar diferentes formas de armazenar, manipular, compactar e recuperar arquivos, documentos e metadados.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    6
+   ],
+   "pagina": 44,
+   "paginaImpressa": 40
+  },
+  {
+   "codigo": "EF06CO09",
+   "descricao": "Apresentar conduta e linguagem apropriadas ao se comunicar em ambiente digital, considerando a ética e o respeito.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    6
+   ],
+   "pagina": 44,
+   "paginaImpressa": 40
+  },
+  {
+   "codigo": "EF06CO10",
+   "descricao": "Analisar o consumo de tecnologia na sociedade, compreendendo criticamente o caminho da produção dos recursos bem como aspectos ligados à obsolescência e a sustentabilidade.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    6
+   ],
+   "pagina": 44,
+   "paginaImpressa": 40
+  },
+  {
+   "codigo": "EF69CO01",
+   "descricao": "Classificar informações, agrupando-as em coleções (conjuntos) e associando cada coleção a um ‘tipo de dado’.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "codigo": "EF69CO02",
+   "descricao": "Elaborar algoritmos que envolvam instruções sequenciais, de repetição e de seleção usando uma linguagem de programação.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "codigo": "EF69CO03",
+   "descricao": "Descrever com precisão a solução de um problema, construindo o programa que implementa a solução descrita.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "codigo": "EF69CO04",
+   "descricao": "Construir soluções de problemas usando a técnica de decomposição e automatizar tais soluções usando uma linguagem de programação.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "codigo": "EF69CO05",
+   "descricao": "Identificar os recursos ou insumos necessários (entradas) para a resolução de problemas, bem como os resultados esperados (saídas), determinando os respectivos tipos de dados, e estabelecendo a definição de problema como uma relação entre entrada e saída.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "codigo": "EF69CO06",
+   "descricao": "Comparar diferentes casos particulares (instâncias) de um mesmo problema, identificando as semelhanças e diferenças entre eles, e criar um algoritmo para resolver todos, fazendo uso de variáveis (parâmetros) para permitir o tratamento de todos os casos de forma genérica.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "codigo": "EF69CO07",
+   "descricao": "Entender o processo de transmissão de dados, como a informação é quebrada em pedaços, transmitida em pacotes através de múltiplos equipamentos, e reconstruída no destino.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "codigo": "EF69CO08",
+   "descricao": "Compreender e utilizar diferentes formas de armazenar, manipular, compactar e recuperar arquivos, documentos e metadados.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "codigo": "EF69CO09",
+   "descricao": "Compreender os conceitos de paralelismo, concorrência e armazenamento/processamento distribuídos.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "codigo": "EF69CO10",
+   "descricao": "Entender como é a estrutura e funcionamento da internet.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "codigo": "EF69CO11",
+   "descricao": "Apresentar conduta e linguagem apropriadas ao se comunicar em ambiente digital, considerando a ética e o respeito.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "codigo": "EF69CO12",
+   "descricao": "Analisar o consumo de tecnologia na sociedade, compreendendo criticamente o caminho da produção dos recursos bem como aspectos ligados à obsolescência e a sustentabilidade.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "codigo": "EF07CO01",
+   "descricao": "Criar soluções de problemas para os quais seja adequado o uso de registros e matrizes unidimensionais para descrever suas informações e automatizá-las usando uma linguagem de programação.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    7
+   ],
+   "pagina": 46,
+   "paginaImpressa": 42
+  },
+  {
+   "codigo": "EF07CO02",
+   "descricao": "Analisar programas para detectar e remover erros, ampliando a confiança na sua correção.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    7
+   ],
+   "pagina": 46,
+   "paginaImpressa": 42
+  },
+  {
+   "codigo": "EF07CO03",
+   "descricao": "Construir soluções computacionais de problemas de diferentes áreas do conhecimento, de forma individual e colaborativa, selecionando as estruturas de dados e técnicas adequadas, aperfeiçoando e articulando saberes escolares.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    7
+   ],
+   "pagina": 46,
+   "paginaImpressa": 42
+  },
+  {
+   "codigo": "EF07CO04",
+   "descricao": "Explorar propriedades básicas de grafos.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    7
+   ],
+   "pagina": 46,
+   "paginaImpressa": 42
+  },
+  {
+   "codigo": "EF07CO05",
+   "descricao": "Criar algoritmos fazendo uso da decomposição e do reúso no processo de solução de forma colaborativa e cooperativa e automatizá-los usando uma linguagem de programação.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    7
+   ],
+   "pagina": 48,
+   "paginaImpressa": 44
+  },
+  {
+   "codigo": "EF07CO06",
+   "descricao": "Compreender o papel de protocolos para a transmissão de dados.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    7
+   ],
+   "pagina": 48,
+   "paginaImpressa": 44
+  },
+  {
+   "codigo": "EF07CO07",
+   "descricao": "Identificar problemas de segurança cibernética e experimentar formas de proteção.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    7
+   ],
+   "pagina": 48,
+   "paginaImpressa": 44
+  },
+  {
+   "codigo": "EF07CO08",
+   "descricao": "Demonstrar empatia sobre opiniões divergentes na web.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    7
+   ],
+   "pagina": 50,
+   "paginaImpressa": 46
+  },
+  {
+   "codigo": "EF07CO09",
+   "descricao": "Reconhecer e debater sobre cyberbullying.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    7
+   ],
+   "pagina": 50,
+   "paginaImpressa": 46
+  },
+  {
+   "codigo": "EF07CO10",
+   "descricao": "Identificar os impactos ambientais do descarte de peças de computadores e eletrônicos, bem como sua relação com a sustentabilidade.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    7
+   ],
+   "pagina": 50,
+   "paginaImpressa": 46
+  },
+  {
+   "codigo": "EF07CO11",
+   "descricao": "Criar, documentar e publicar, de forma individual ou colaborativa, produtos (vídeos, podcasts, web sites) usando recursos de tecnologia.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    7
+   ],
+   "pagina": 50,
+   "paginaImpressa": 46
+  },
+  {
+   "codigo": "EF08CO01",
+   "descricao": "Construir soluções de problemas usando a técnica de recursão e automatizar tais soluções usando uma linguagem de programação.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    8
+   ],
+   "pagina": 52,
+   "paginaImpressa": 48
+  },
+  {
+   "codigo": "EF08CO02",
+   "descricao": "Criar soluções de problemas para os quais seja adequado o uso de listas para descrever suas informações e automatizá-las usando uma linguagem de programação, empregando ou não a recursão como uma técnica de resolver o problema.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    8
+   ],
+   "pagina": 52,
+   "paginaImpressa": 48
+  },
+  {
+   "codigo": "EF08CO03",
+   "descricao": "Utilizar algoritmos clássicos de manipulação sobre listas.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    8
+   ],
+   "pagina": 52,
+   "paginaImpressa": 48
+  },
+  {
+   "codigo": "EF08CO04",
+   "descricao": "Construir soluções computacionais de problemas de diferentes áreas do conhecimento, de forma individual e colaborativa, selecionando as estruturas de dados e técnicas adequadas, aperfeiçoando e articulando saberes escolares.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    8
+   ],
+   "pagina": 52,
+   "paginaImpressa": 48
+  },
+  {
+   "codigo": "EF08CO05",
+   "descricao": "Compreender os conceitos de paralelismo, concorrência e armazenamento/processamento distribuídos.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    8
+   ],
+   "pagina": 52,
+   "paginaImpressa": 48
+  },
+  {
+   "codigo": "EF08CO06",
+   "descricao": "Entender como é a estrutura e funcionamento da internet.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    8
+   ],
+   "pagina": 52,
+   "paginaImpressa": 48
+  },
+  {
+   "codigo": "EF08CO07",
+   "descricao": "Compartilhar informações por meio de redes sociais, compreendendo a sua dinâmica de funcionamento, de forma responsável e avaliando sua confiabilidade, considerando o respeito e a ética.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    8
+   ],
+   "pagina": 54,
+   "paginaImpressa": 50
+  },
+  {
+   "codigo": "EF08CO08",
+   "descricao": "Distinguir os tipos de dados pessoais que são solicitados em espaços digitais e os riscos associados.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    8
+   ],
+   "pagina": 54,
+   "paginaImpressa": 50
+  },
+  {
+   "codigo": "EF08CO09",
+   "descricao": "Analisar criticamente as políticas de termos de uso das redes sociais e demais plataformas.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    8
+   ],
+   "pagina": 54,
+   "paginaImpressa": 50
+  },
+  {
+   "codigo": "EF08CO10",
+   "descricao": "Discutir questões sobre segurança e privacidade relacionadas ao uso dos ambientes virtuais.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    8
+   ],
+   "pagina": 54,
+   "paginaImpressa": 50
+  },
+  {
+   "codigo": "EF08CO11",
+   "descricao": "Avaliar a precisão, relevância, adequação, abrangência e vieses que ocorrem em fontes de informação eletrônica.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    8
+   ],
+   "pagina": 54,
+   "paginaImpressa": 50
+  },
+  {
+   "codigo": "EF09CO01",
+   "descricao": "Criar soluções de problemas para os quais seja adequado o uso de árvores e grafos para descrever suas informações e automatizá-las usando uma linguagem de programação.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    9
+   ],
+   "pagina": 56,
+   "paginaImpressa": 52
+  },
+  {
+   "codigo": "EF09CO02",
+   "descricao": "Construir soluções computacionais de problemas de diferentes áreas do conhecimento, de forma individual e colaborativa, selecionando as estruturas de dados e técnicas adequadas, aperfeiçoando e articulando saberes escolares.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    9
+   ],
+   "pagina": 56,
+   "paginaImpressa": 52
+  },
+  {
+   "codigo": "EF09CO03",
+   "descricao": "Usar autômatos para descrever comportamentos de forma abstrata automatizando-os através de uma linguagem de programação baseada em eventos.",
+   "eixo": "Pensamento Computacional",
+   "anos": [
+    9
+   ],
+   "pagina": 56,
+   "paginaImpressa": 52
+  },
+  {
+   "codigo": "EF09CO04",
+   "descricao": "Compreender o funcionamento de malwares e outros ataques cibernéticos.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    9
+   ],
+   "pagina": 56,
+   "paginaImpressa": 52
+  },
+  {
+   "codigo": "EF09CO05",
+   "descricao": "Analisar técnicas de criptografia para armazenamento e transmissão de dados.",
+   "eixo": "Mundo Digital",
+   "anos": [
+    9
+   ],
+   "pagina": 58,
+   "paginaImpressa": 54
+  },
+  {
+   "codigo": "EF09CO06",
+   "descricao": "Analisar problemas sociais de sua cidade e estado a partir de ambientes digitais, propondo soluções.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    9
+   ],
+   "pagina": 58,
+   "paginaImpressa": 54
+  },
+  {
+   "codigo": "EF09CO07",
+   "descricao": "Avaliar aplicações e implicações políticas, socioambientais e culturais das tecnologias digitais para propor alternativas aos desafios do mundo contemporâneo, incluindo aqueles relativos ao mundo do trabalho.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    9
+   ],
+   "pagina": 58,
+   "paginaImpressa": 54
+  },
+  {
+   "codigo": "EF09CO08",
+   "descricao": "Discutir como a distribuição desigual de recursos de computação em uma economia global levanta questões de equidade, acesso e poder.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    9
+   ],
+   "pagina": 58,
+   "paginaImpressa": 54
+  },
+  {
+   "codigo": "EF09CO09",
+   "descricao": "Criar ou utilizar conteúdo em meio digital, compreendendo questões éticas relacionadas a direitos autorais e de uso de imagem.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    9
+   ],
+   "pagina": 58,
+   "paginaImpressa": 54
+  },
+  {
+   "codigo": "EF09CO10",
+   "descricao": "Avaliar a veracidade, credibilidade e relevância da informação em seus diferentes formatos, sendo capaz de identificar o propósito pelo qual foi disseminada.",
+   "eixo": "Cultura Digital",
+   "anos": [
+    9
+   ],
+   "pagina": 58,
+   "paginaImpressa": 54
+  }
+ ],
+ "distribuicao": [
+  {
+   "componente": "Computação",
+   "ano": 1,
+   "bimestre": null,
+   "ordem": 1,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Organização de objetos"
+   ],
+   "habilidades": [
+    "EF01CO01"
+   ],
+   "conteudos": [],
+   "pagina": 16,
+   "paginaImpressa": 12
+  },
+  {
+   "componente": "Computação",
+   "ano": 1,
+   "bimestre": null,
+   "ordem": 2,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Conceituação de Algoritmos"
+   ],
+   "habilidades": [
+    "EF01CO02",
+    "EF01CO03"
+   ],
+   "conteudos": [],
+   "pagina": 16,
+   "paginaImpressa": 12
+  },
+  {
+   "componente": "Computação",
+   "ano": 1,
+   "bimestre": null,
+   "ordem": 3,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Codificação da informação"
+   ],
+   "habilidades": [
+    "EF01CO04",
+    "EF01CO05"
+   ],
+   "conteudos": [],
+   "pagina": 16,
+   "paginaImpressa": 12
+  },
+  {
+   "componente": "Computação",
+   "ano": 1,
+   "bimestre": null,
+   "ordem": 4,
+   "eixo": "Cultura Digital",
+   "objetos": [
+    "Uso de artefatos computacionais"
+   ],
+   "habilidades": [
+    "EF01CO06"
+   ],
+   "conteudos": [],
+   "pagina": 18,
+   "paginaImpressa": 14
+  },
+  {
+   "componente": "Computação",
+   "ano": 1,
+   "bimestre": null,
+   "ordem": 5,
+   "eixo": "Cultura Digital",
+   "objetos": [
+    "Segurança e responsabilidade no uso de tecnologia computacional"
+   ],
+   "habilidades": [
+    "EF01CO07"
+   ],
+   "conteudos": [],
+   "pagina": 18,
+   "paginaImpressa": 14
+  },
+  {
+   "componente": "Computação",
+   "ano": 1,
+   "bimestre": null,
+   "ordem": 6,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Organização e representação da informação"
+   ],
+   "habilidades": [
+    "EF15CO01"
+   ],
+   "conteudos": [],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "componente": "Computação",
+   "ano": 1,
+   "bimestre": null,
+   "ordem": 7,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Algoritmos"
+   ],
+   "habilidades": [
+    "EF15CO02"
+   ],
+   "conteudos": [],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "componente": "Computação",
+   "ano": 1,
+   "bimestre": null,
+   "ordem": 8,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Lógica computacional"
+   ],
+   "habilidades": [
+    "EF15CO03"
+   ],
+   "conteudos": [],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "componente": "Computação",
+   "ano": 1,
+   "bimestre": null,
+   "ordem": 9,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Decomposição"
+   ],
+   "habilidades": [
+    "EF15CO04"
+   ],
+   "conteudos": [],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "componente": "Computação",
+   "ano": 1,
+   "bimestre": null,
+   "ordem": 10,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Codificação da informação"
+   ],
+   "habilidades": [
+    "EF15CO05"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 1,
+   "bimestre": null,
+   "ordem": 11,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Funcionamento de dispositivos computacionais"
+   ],
+   "habilidades": [
+    "EF15CO06"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 1,
+   "bimestre": null,
+   "ordem": 12,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Sistema Operacional"
+   ],
+   "habilidades": [
+    "EF15CO07"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 1,
+   "bimestre": null,
+   "ordem": 13,
+   "eixo": "Cultura Digital",
+   "objetos": [
+    "Uso de artefatos computacionais"
+   ],
+   "habilidades": [
+    "EF15CO08"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 1,
+   "bimestre": null,
+   "ordem": 14,
+   "eixo": "Cultura Digital",
+   "objetos": [
+    "Segurança e responsabilidade no uso da tecnologia computacional"
+   ],
+   "habilidades": [
+    "EF15CO09"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 2,
+   "bimestre": null,
+   "ordem": 1,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Modelagem de objetos"
+   ],
+   "habilidades": [
+    "EF02CO01"
+   ],
+   "conteudos": [],
+   "pagina": 20,
+   "paginaImpressa": 16
+  },
+  {
+   "componente": "Computação",
+   "ano": 2,
+   "bimestre": null,
+   "ordem": 2,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Algoritmos com repetições simples"
+   ],
+   "habilidades": [
+    "EF02CO02"
+   ],
+   "conteudos": [],
+   "pagina": 20,
+   "paginaImpressa": 16
+  },
+  {
+   "componente": "Computação",
+   "ano": 2,
+   "bimestre": null,
+   "ordem": 3,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Instrução de máquina"
+   ],
+   "habilidades": [
+    "EF02CO03"
+   ],
+   "conteudos": [],
+   "pagina": 20,
+   "paginaImpressa": 16
+  },
+  {
+   "componente": "Computação",
+   "ano": 2,
+   "bimestre": null,
+   "ordem": 4,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Hardware e software"
+   ],
+   "habilidades": [
+    "EF02CO04"
+   ],
+   "conteudos": [],
+   "pagina": 20,
+   "paginaImpressa": 16
+  },
+  {
+   "componente": "Computação",
+   "ano": 2,
+   "bimestre": null,
+   "ordem": 5,
+   "eixo": "Cultura Digital",
+   "objetos": [
+    "Uso de artefatos computacionais"
+   ],
+   "habilidades": [
+    "EF02CO05"
+   ],
+   "conteudos": [],
+   "pagina": 20,
+   "paginaImpressa": 16
+  },
+  {
+   "componente": "Computação",
+   "ano": 2,
+   "bimestre": null,
+   "ordem": 6,
+   "eixo": "Cultura Digital",
+   "objetos": [
+    "Segurança e responsabilidade no uso de tecnologia computacional"
+   ],
+   "habilidades": [
+    "EF02CO06"
+   ],
+   "conteudos": [],
+   "pagina": 20,
+   "paginaImpressa": 16
+  },
+  {
+   "componente": "Computação",
+   "ano": 2,
+   "bimestre": null,
+   "ordem": 7,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Organização e representação da informação"
+   ],
+   "habilidades": [
+    "EF15CO01"
+   ],
+   "conteudos": [],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "componente": "Computação",
+   "ano": 2,
+   "bimestre": null,
+   "ordem": 8,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Algoritmos"
+   ],
+   "habilidades": [
+    "EF15CO02"
+   ],
+   "conteudos": [],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "componente": "Computação",
+   "ano": 2,
+   "bimestre": null,
+   "ordem": 9,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Lógica computacional"
+   ],
+   "habilidades": [
+    "EF15CO03"
+   ],
+   "conteudos": [],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "componente": "Computação",
+   "ano": 2,
+   "bimestre": null,
+   "ordem": 10,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Decomposição"
+   ],
+   "habilidades": [
+    "EF15CO04"
+   ],
+   "conteudos": [],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "componente": "Computação",
+   "ano": 2,
+   "bimestre": null,
+   "ordem": 11,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Codificação da informação"
+   ],
+   "habilidades": [
+    "EF15CO05"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 2,
+   "bimestre": null,
+   "ordem": 12,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Funcionamento de dispositivos computacionais"
+   ],
+   "habilidades": [
+    "EF15CO06"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 2,
+   "bimestre": null,
+   "ordem": 13,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Sistema Operacional"
+   ],
+   "habilidades": [
+    "EF15CO07"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 2,
+   "bimestre": null,
+   "ordem": 14,
+   "eixo": "Cultura Digital",
+   "objetos": [
+    "Uso de artefatos computacionais"
+   ],
+   "habilidades": [
+    "EF15CO08"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 2,
+   "bimestre": null,
+   "ordem": 15,
+   "eixo": "Cultura Digital",
+   "objetos": [
+    "Segurança e responsabilidade no uso da tecnologia computacional"
+   ],
+   "habilidades": [
+    "EF15CO09"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 3,
+   "bimestre": null,
+   "ordem": 1,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Lógica computacional"
+   ],
+   "habilidades": [
+    "EF03CO01"
+   ],
+   "conteudos": [],
+   "pagina": 22,
+   "paginaImpressa": 18
+  },
+  {
+   "componente": "Computação",
+   "ano": 3,
+   "bimestre": null,
+   "ordem": 2,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Algoritmos com repetições condicionais simples"
+   ],
+   "habilidades": [
+    "EF03CO02"
+   ],
+   "conteudos": [],
+   "pagina": 22,
+   "paginaImpressa": 18
+  },
+  {
+   "componente": "Computação",
+   "ano": 3,
+   "bimestre": null,
+   "ordem": 3,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Decomposição"
+   ],
+   "habilidades": [
+    "EF03CO03"
+   ],
+   "conteudos": [],
+   "pagina": 22,
+   "paginaImpressa": 18
+  },
+  {
+   "componente": "Computação",
+   "ano": 3,
+   "bimestre": null,
+   "ordem": 4,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Codificação da informação"
+   ],
+   "habilidades": [
+    "EF03CO04",
+    "EF03CO05"
+   ],
+   "conteudos": [],
+   "pagina": 24,
+   "paginaImpressa": 20
+  },
+  {
+   "componente": "Computação",
+   "ano": 3,
+   "bimestre": null,
+   "ordem": 5,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Interface física"
+   ],
+   "habilidades": [
+    "EF03CO06"
+   ],
+   "conteudos": [],
+   "pagina": 24,
+   "paginaImpressa": 20
+  },
+  {
+   "componente": "Computação",
+   "ano": 3,
+   "bimestre": null,
+   "ordem": 6,
+   "eixo": "Cultura Digital",
+   "objetos": [
+    "Uso de tecnologias computacionais"
+   ],
+   "habilidades": [
+    "EF03CO07",
+    "EF03CO08"
+   ],
+   "conteudos": [],
+   "pagina": 26,
+   "paginaImpressa": 22
+  },
+  {
+   "componente": "Computação",
+   "ano": 3,
+   "bimestre": null,
+   "ordem": 7,
+   "eixo": "Cultura Digital",
+   "objetos": [
+    "Segurança e responsabilidade no uso da tecnologia"
+   ],
+   "habilidades": [
+    "EF03CO09"
+   ],
+   "conteudos": [],
+   "pagina": 26,
+   "paginaImpressa": 22
+  },
+  {
+   "componente": "Computação",
+   "ano": 3,
+   "bimestre": null,
+   "ordem": 8,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Organização e representação da informação"
+   ],
+   "habilidades": [
+    "EF15CO01"
+   ],
+   "conteudos": [],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "componente": "Computação",
+   "ano": 3,
+   "bimestre": null,
+   "ordem": 9,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Algoritmos"
+   ],
+   "habilidades": [
+    "EF15CO02"
+   ],
+   "conteudos": [],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "componente": "Computação",
+   "ano": 3,
+   "bimestre": null,
+   "ordem": 10,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Lógica computacional"
+   ],
+   "habilidades": [
+    "EF15CO03"
+   ],
+   "conteudos": [],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "componente": "Computação",
+   "ano": 3,
+   "bimestre": null,
+   "ordem": 11,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Decomposição"
+   ],
+   "habilidades": [
+    "EF15CO04"
+   ],
+   "conteudos": [],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "componente": "Computação",
+   "ano": 3,
+   "bimestre": null,
+   "ordem": 12,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Codificação da informação"
+   ],
+   "habilidades": [
+    "EF15CO05"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 3,
+   "bimestre": null,
+   "ordem": 13,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Funcionamento de dispositivos computacionais"
+   ],
+   "habilidades": [
+    "EF15CO06"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 3,
+   "bimestre": null,
+   "ordem": 14,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Sistema Operacional"
+   ],
+   "habilidades": [
+    "EF15CO07"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 3,
+   "bimestre": null,
+   "ordem": 15,
+   "eixo": "Cultura Digital",
+   "objetos": [
+    "Uso de artefatos computacionais"
+   ],
+   "habilidades": [
+    "EF15CO08"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 3,
+   "bimestre": null,
+   "ordem": 16,
+   "eixo": "Cultura Digital",
+   "objetos": [
+    "Segurança e responsabilidade no uso da tecnologia computacional"
+   ],
+   "habilidades": [
+    "EF15CO09"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 4,
+   "bimestre": null,
+   "ordem": 1,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Matrizes e registros"
+   ],
+   "habilidades": [
+    "EF04CO01",
+    "EF04CO02"
+   ],
+   "conteudos": [],
+   "pagina": 28,
+   "paginaImpressa": 24
+  },
+  {
+   "componente": "Computação",
+   "ano": 4,
+   "bimestre": null,
+   "ordem": 2,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Algoritmos com repetições simples e aninhadas"
+   ],
+   "habilidades": [
+    "EF04CO03"
+   ],
+   "conteudos": [],
+   "pagina": 30,
+   "paginaImpressa": 26
+  },
+  {
+   "componente": "Computação",
+   "ano": 4,
+   "bimestre": null,
+   "ordem": 3,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Codificação da informação"
+   ],
+   "habilidades": [
+    "EF04CO04",
+    "EF04CO05"
+   ],
+   "conteudos": [],
+   "pagina": 30,
+   "paginaImpressa": 26
+  },
+  {
+   "componente": "Computação",
+   "ano": 4,
+   "bimestre": null,
+   "ordem": 4,
+   "eixo": "Cultura Digital",
+   "objetos": [
+    "Uso de tecnologias computacionais"
+   ],
+   "habilidades": [
+    "EF04CO06"
+   ],
+   "conteudos": [],
+   "pagina": 30,
+   "paginaImpressa": 26
+  },
+  {
+   "componente": "Computação",
+   "ano": 4,
+   "bimestre": null,
+   "ordem": 5,
+   "eixo": "Cultura Digital",
+   "objetos": [
+    "Segurança e responsabilidade no uso da tecnologia"
+   ],
+   "habilidades": [
+    "EF04CO07",
+    "EF04CO08"
+   ],
+   "conteudos": [],
+   "pagina": 30,
+   "paginaImpressa": 26
+  },
+  {
+   "componente": "Computação",
+   "ano": 4,
+   "bimestre": null,
+   "ordem": 6,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Organização e representação da informação"
+   ],
+   "habilidades": [
+    "EF15CO01"
+   ],
+   "conteudos": [],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "componente": "Computação",
+   "ano": 4,
+   "bimestre": null,
+   "ordem": 7,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Algoritmos"
+   ],
+   "habilidades": [
+    "EF15CO02"
+   ],
+   "conteudos": [],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "componente": "Computação",
+   "ano": 4,
+   "bimestre": null,
+   "ordem": 8,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Lógica computacional"
+   ],
+   "habilidades": [
+    "EF15CO03"
+   ],
+   "conteudos": [],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "componente": "Computação",
+   "ano": 4,
+   "bimestre": null,
+   "ordem": 9,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Decomposição"
+   ],
+   "habilidades": [
+    "EF15CO04"
+   ],
+   "conteudos": [],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "componente": "Computação",
+   "ano": 4,
+   "bimestre": null,
+   "ordem": 10,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Codificação da informação"
+   ],
+   "habilidades": [
+    "EF15CO05"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 4,
+   "bimestre": null,
+   "ordem": 11,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Funcionamento de dispositivos computacionais"
+   ],
+   "habilidades": [
+    "EF15CO06"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 4,
+   "bimestre": null,
+   "ordem": 12,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Sistema Operacional"
+   ],
+   "habilidades": [
+    "EF15CO07"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 4,
+   "bimestre": null,
+   "ordem": 13,
+   "eixo": "Cultura Digital",
+   "objetos": [
+    "Uso de artefatos computacionais"
+   ],
+   "habilidades": [
+    "EF15CO08"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 4,
+   "bimestre": null,
+   "ordem": 14,
+   "eixo": "Cultura Digital",
+   "objetos": [
+    "Segurança e responsabilidade no uso da tecnologia computacional"
+   ],
+   "habilidades": [
+    "EF15CO09"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 5,
+   "bimestre": null,
+   "ordem": 1,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Listas e grafos"
+   ],
+   "habilidades": [
+    "EF05CO01",
+    "EF05CO02"
+   ],
+   "conteudos": [],
+   "pagina": 32,
+   "paginaImpressa": 28
+  },
+  {
+   "componente": "Computação",
+   "ano": 5,
+   "bimestre": null,
+   "ordem": 2,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Lógica computacional"
+   ],
+   "habilidades": [
+    "EF05CO03"
+   ],
+   "conteudos": [],
+   "pagina": 32,
+   "paginaImpressa": 28
+  },
+  {
+   "componente": "Computação",
+   "ano": 5,
+   "bimestre": null,
+   "ordem": 3,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Algoritmos com seleção condicional"
+   ],
+   "habilidades": [
+    "EF05CO04"
+   ],
+   "conteudos": [],
+   "pagina": 34,
+   "paginaImpressa": 30
+  },
+  {
+   "componente": "Computação",
+   "ano": 5,
+   "bimestre": null,
+   "ordem": 4,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Arquitetura de computadores"
+   ],
+   "habilidades": [
+    "EF05CO05"
+   ],
+   "conteudos": [],
+   "pagina": 34,
+   "paginaImpressa": 30
+  },
+  {
+   "componente": "Computação",
+   "ano": 5,
+   "bimestre": null,
+   "ordem": 5,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Armazenamento de dados"
+   ],
+   "habilidades": [
+    "EF05CO06"
+   ],
+   "conteudos": [],
+   "pagina": 34,
+   "paginaImpressa": 30
+  },
+  {
+   "componente": "Computação",
+   "ano": 5,
+   "bimestre": null,
+   "ordem": 6,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Sistema Operacional"
+   ],
+   "habilidades": [
+    "EF05CO07"
+   ],
+   "conteudos": [],
+   "pagina": 34,
+   "paginaImpressa": 30
+  },
+  {
+   "componente": "Computação",
+   "ano": 5,
+   "bimestre": null,
+   "ordem": 7,
+   "eixo": "Cultura Digital",
+   "objetos": [
+    "Segurança e responsabilidade no uso da tecnologia"
+   ],
+   "habilidades": [
+    "EF05CO08",
+    "EF05CO09"
+   ],
+   "conteudos": [],
+   "pagina": 36,
+   "paginaImpressa": 32
+  },
+  {
+   "componente": "Computação",
+   "ano": 5,
+   "bimestre": null,
+   "ordem": 8,
+   "eixo": "Cultura Digital",
+   "objetos": [
+    "Uso de tecnologias computacionais"
+   ],
+   "habilidades": [
+    "EF05CO10",
+    "EF05CO11"
+   ],
+   "conteudos": [],
+   "pagina": 36,
+   "paginaImpressa": 32
+  },
+  {
+   "componente": "Computação",
+   "ano": 5,
+   "bimestre": null,
+   "ordem": 9,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Organização e representação da informação"
+   ],
+   "habilidades": [
+    "EF15CO01"
+   ],
+   "conteudos": [],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "componente": "Computação",
+   "ano": 5,
+   "bimestre": null,
+   "ordem": 10,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Algoritmos"
+   ],
+   "habilidades": [
+    "EF15CO02"
+   ],
+   "conteudos": [],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "componente": "Computação",
+   "ano": 5,
+   "bimestre": null,
+   "ordem": 11,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Lógica computacional"
+   ],
+   "habilidades": [
+    "EF15CO03"
+   ],
+   "conteudos": [],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "componente": "Computação",
+   "ano": 5,
+   "bimestre": null,
+   "ordem": 12,
+   "eixo": "Pensamento Computacional",
+   "objetos": [
+    "Decomposição"
+   ],
+   "habilidades": [
+    "EF15CO04"
+   ],
+   "conteudos": [],
+   "pagina": 38,
+   "paginaImpressa": 34
+  },
+  {
+   "componente": "Computação",
+   "ano": 5,
+   "bimestre": null,
+   "ordem": 13,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Codificação da informação"
+   ],
+   "habilidades": [
+    "EF15CO05"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 5,
+   "bimestre": null,
+   "ordem": 14,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Funcionamento de dispositivos computacionais"
+   ],
+   "habilidades": [
+    "EF15CO06"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 5,
+   "bimestre": null,
+   "ordem": 15,
+   "eixo": "Mundo Digital",
+   "objetos": [
+    "Sistema Operacional"
+   ],
+   "habilidades": [
+    "EF15CO07"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 5,
+   "bimestre": null,
+   "ordem": 16,
+   "eixo": "Cultura Digital",
+   "objetos": [
+    "Uso de artefatos computacionais"
+   ],
+   "habilidades": [
+    "EF15CO08"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 5,
+   "bimestre": null,
+   "ordem": 17,
+   "eixo": "Cultura Digital",
+   "objetos": [
+    "Segurança e responsabilidade no uso da tecnologia computacional"
+   ],
+   "habilidades": [
+    "EF15CO09"
+   ],
+   "conteudos": [],
+   "pagina": 40,
+   "paginaImpressa": 36
+  },
+  {
+   "componente": "Computação",
+   "ano": 6,
+   "bimestre": null,
+   "ordem": 1,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Programação",
+   "objetos": [
+    "Tipos de dados"
+   ],
+   "habilidades": [
+    "EF06CO01"
+   ],
+   "conteudos": [],
+   "pagina": 42,
+   "paginaImpressa": 38
+  },
+  {
+   "componente": "Computação",
+   "ano": 6,
+   "bimestre": null,
+   "ordem": 2,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Programação",
+   "objetos": [
+    "Linguagem de Programação"
+   ],
+   "habilidades": [
+    "EF06CO02",
+    "EF06CO03"
+   ],
+   "conteudos": [],
+   "pagina": 42,
+   "paginaImpressa": 38
+  },
+  {
+   "componente": "Computação",
+   "ano": 6,
+   "bimestre": null,
+   "ordem": 3,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Estratégias de solução de problemas",
+   "objetos": [
+    "Decomposição"
+   ],
+   "habilidades": [
+    "EF06CO04"
+   ],
+   "conteudos": [],
+   "pagina": 42,
+   "paginaImpressa": 38
+  },
+  {
+   "componente": "Computação",
+   "ano": 6,
+   "bimestre": null,
+   "ordem": 4,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Estratégias de solução de problemas",
+   "objetos": [
+    "Generalização"
+   ],
+   "habilidades": [
+    "EF06CO05",
+    "EF06CO06"
+   ],
+   "conteudos": [],
+   "pagina": 42,
+   "paginaImpressa": 38
+  },
+  {
+   "componente": "Computação",
+   "ano": 6,
+   "bimestre": null,
+   "ordem": 5,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Armazenamento e Transmissão de dados",
+   "objetos": [
+    "Fundamentos de transmissão de dados"
+   ],
+   "habilidades": [
+    "EF06CO07"
+   ],
+   "conteudos": [],
+   "pagina": 44,
+   "paginaImpressa": 40
+  },
+  {
+   "componente": "Computação",
+   "ano": 6,
+   "bimestre": null,
+   "ordem": 6,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Armazenamento e Transmissão de dados",
+   "objetos": [
+    "Gestão de dados"
+   ],
+   "habilidades": [
+    "EF06CO08"
+   ],
+   "conteudos": [],
+   "pagina": 44,
+   "paginaImpressa": 40
+  },
+  {
+   "componente": "Computação",
+   "ano": 6,
+   "bimestre": null,
+   "ordem": 7,
+   "eixo": "Cultura Digital",
+   "objetoGeral": "Segurança e responsabilidade no uso da tecnologia",
+   "objetos": [
+    "Tecnologia digital e sociedade"
+   ],
+   "habilidades": [
+    "EF06CO09"
+   ],
+   "conteudos": [],
+   "pagina": 44,
+   "paginaImpressa": 40
+  },
+  {
+   "componente": "Computação",
+   "ano": 6,
+   "bimestre": null,
+   "ordem": 8,
+   "eixo": "Cultura Digital",
+   "objetoGeral": "Uso de tecnologias computacionais",
+   "objetos": [
+    "Tecnologia digital e sustentabilidade"
+   ],
+   "habilidades": [
+    "EF06CO10"
+   ],
+   "conteudos": [],
+   "pagina": 44,
+   "paginaImpressa": 40
+  },
+  {
+   "componente": "Computação",
+   "ano": 6,
+   "bimestre": null,
+   "ordem": 9,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Programação",
+   "objetos": [
+    "Tipos de dados"
+   ],
+   "habilidades": [
+    "EF69CO01"
+   ],
+   "conteudos": [],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "componente": "Computação",
+   "ano": 6,
+   "bimestre": null,
+   "ordem": 10,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Programação",
+   "objetos": [
+    "Linguagem de Programação"
+   ],
+   "habilidades": [
+    "EF69CO02",
+    "EF69CO03"
+   ],
+   "conteudos": [],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "componente": "Computação",
+   "ano": 6,
+   "bimestre": null,
+   "ordem": 11,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Estratégias de solução de problemas",
+   "objetos": [
+    "Decomposição"
+   ],
+   "habilidades": [
+    "EF69CO04"
+   ],
+   "conteudos": [],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "componente": "Computação",
+   "ano": 6,
+   "bimestre": null,
+   "ordem": 12,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Estratégias de solução de problemas",
+   "objetos": [
+    "Generalização"
+   ],
+   "habilidades": [
+    "EF69CO05",
+    "EF69CO06"
+   ],
+   "conteudos": [],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "componente": "Computação",
+   "ano": 6,
+   "bimestre": null,
+   "ordem": 13,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Armazenamento e Transmissão de dados",
+   "objetos": [
+    "Fundamentos de transmissão de dados"
+   ],
+   "habilidades": [
+    "EF69CO07"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 6,
+   "bimestre": null,
+   "ordem": 14,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Armazenamento e Transmissão de dados",
+   "objetos": [
+    "Gestão de dados"
+   ],
+   "habilidades": [
+    "EF69CO08"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 6,
+   "bimestre": null,
+   "ordem": 15,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Sistemas distribuídos e internet",
+   "objetos": [
+    "Fundamentos de sistemas distribuídos"
+   ],
+   "habilidades": [
+    "EF69CO09"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 6,
+   "bimestre": null,
+   "ordem": 16,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Sistemas distribuídos e internet",
+   "objetos": [
+    "Internet"
+   ],
+   "habilidades": [
+    "EF69CO10"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 6,
+   "bimestre": null,
+   "ordem": 17,
+   "eixo": "Cultura Digital",
+   "objetoGeral": "Segurança e responsabilidade no uso da tecnologia",
+   "objetos": [
+    "Tecnologia digital e sociedade"
+   ],
+   "habilidades": [
+    "EF69CO11"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 6,
+   "bimestre": null,
+   "ordem": 18,
+   "eixo": "Cultura Digital",
+   "objetoGeral": "Uso de tecnologias computacionais",
+   "objetos": [
+    "Tecnologia digital e sustentabilidade"
+   ],
+   "habilidades": [
+    "EF69CO12"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 7,
+   "bimestre": null,
+   "ordem": 1,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Programação",
+   "objetos": [
+    "Programação usando registros e matrizes"
+   ],
+   "habilidades": [
+    "EF07CO01"
+   ],
+   "conteudos": [],
+   "pagina": 46,
+   "paginaImpressa": 42
+  },
+  {
+   "componente": "Computação",
+   "ano": 7,
+   "bimestre": null,
+   "ordem": 2,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Programação",
+   "objetos": [
+    "Análise de programas"
+   ],
+   "habilidades": [
+    "EF07CO02"
+   ],
+   "conteudos": [],
+   "pagina": 46,
+   "paginaImpressa": 42
+  },
+  {
+   "componente": "Computação",
+   "ano": 7,
+   "bimestre": null,
+   "ordem": 3,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Programação",
+   "objetos": [
+    "Projetos com programação"
+   ],
+   "habilidades": [
+    "EF07CO03"
+   ],
+   "conteudos": [],
+   "pagina": 46,
+   "paginaImpressa": 42
+  },
+  {
+   "componente": "Computação",
+   "ano": 7,
+   "bimestre": null,
+   "ordem": 4,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Programação",
+   "objetos": [
+    "Propriedades de grafos"
+   ],
+   "habilidades": [
+    "EF07CO04"
+   ],
+   "conteudos": [],
+   "pagina": 46,
+   "paginaImpressa": 42
+  },
+  {
+   "componente": "Computação",
+   "ano": 7,
+   "bimestre": null,
+   "ordem": 5,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Estratégias de solução de problemas",
+   "objetos": [
+    "Reúso"
+   ],
+   "habilidades": [
+    "EF07CO05"
+   ],
+   "conteudos": [],
+   "pagina": 48,
+   "paginaImpressa": 44
+  },
+  {
+   "componente": "Computação",
+   "ano": 7,
+   "bimestre": null,
+   "ordem": 6,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Armazenamento e Transmissão de dados",
+   "objetos": [
+    "Protocolos de comunicação em redes"
+   ],
+   "habilidades": [
+    "EF07CO06"
+   ],
+   "conteudos": [],
+   "pagina": 48,
+   "paginaImpressa": 44
+  },
+  {
+   "componente": "Computação",
+   "ano": 7,
+   "bimestre": null,
+   "ordem": 7,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Armazenamento e Transmissão de dados",
+   "objetos": [
+    "Fundamentos de Segurança Cibernética"
+   ],
+   "habilidades": [
+    "EF07CO07"
+   ],
+   "conteudos": [],
+   "pagina": 48,
+   "paginaImpressa": 44
+  },
+  {
+   "componente": "Computação",
+   "ano": 7,
+   "bimestre": null,
+   "ordem": 8,
+   "eixo": "Cultura Digital",
+   "objetoGeral": "Segurança e responsabilidade no uso da tecnologia",
+   "objetos": [
+    "Cyberbullying"
+   ],
+   "habilidades": [
+    "EF07CO08",
+    "EF07CO09"
+   ],
+   "conteudos": [],
+   "pagina": 50,
+   "paginaImpressa": 46
+  },
+  {
+   "componente": "Computação",
+   "ano": 7,
+   "bimestre": null,
+   "ordem": 9,
+   "eixo": "Cultura Digital",
+   "objetoGeral": "Uso de tecnologias computacionais",
+   "objetos": [
+    "Impactos da tecnologia digital"
+   ],
+   "habilidades": [
+    "EF07CO10"
+   ],
+   "conteudos": [],
+   "pagina": 50,
+   "paginaImpressa": 46
+  },
+  {
+   "componente": "Computação",
+   "ano": 7,
+   "bimestre": null,
+   "ordem": 10,
+   "eixo": "Cultura Digital",
+   "objetoGeral": "Uso de tecnologias computacionais",
+   "objetos": [
+    "Produção Digital"
+   ],
+   "habilidades": [
+    "EF07CO11"
+   ],
+   "conteudos": [],
+   "pagina": 50,
+   "paginaImpressa": 46
+  },
+  {
+   "componente": "Computação",
+   "ano": 7,
+   "bimestre": null,
+   "ordem": 11,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Programação",
+   "objetos": [
+    "Tipos de dados"
+   ],
+   "habilidades": [
+    "EF69CO01"
+   ],
+   "conteudos": [],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "componente": "Computação",
+   "ano": 7,
+   "bimestre": null,
+   "ordem": 12,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Programação",
+   "objetos": [
+    "Linguagem de Programação"
+   ],
+   "habilidades": [
+    "EF69CO02",
+    "EF69CO03"
+   ],
+   "conteudos": [],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "componente": "Computação",
+   "ano": 7,
+   "bimestre": null,
+   "ordem": 13,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Estratégias de solução de problemas",
+   "objetos": [
+    "Decomposição"
+   ],
+   "habilidades": [
+    "EF69CO04"
+   ],
+   "conteudos": [],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "componente": "Computação",
+   "ano": 7,
+   "bimestre": null,
+   "ordem": 14,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Estratégias de solução de problemas",
+   "objetos": [
+    "Generalização"
+   ],
+   "habilidades": [
+    "EF69CO05",
+    "EF69CO06"
+   ],
+   "conteudos": [],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "componente": "Computação",
+   "ano": 7,
+   "bimestre": null,
+   "ordem": 15,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Armazenamento e Transmissão de dados",
+   "objetos": [
+    "Fundamentos de transmissão de dados"
+   ],
+   "habilidades": [
+    "EF69CO07"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 7,
+   "bimestre": null,
+   "ordem": 16,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Armazenamento e Transmissão de dados",
+   "objetos": [
+    "Gestão de dados"
+   ],
+   "habilidades": [
+    "EF69CO08"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 7,
+   "bimestre": null,
+   "ordem": 17,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Sistemas distribuídos e internet",
+   "objetos": [
+    "Fundamentos de sistemas distribuídos"
+   ],
+   "habilidades": [
+    "EF69CO09"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 7,
+   "bimestre": null,
+   "ordem": 18,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Sistemas distribuídos e internet",
+   "objetos": [
+    "Internet"
+   ],
+   "habilidades": [
+    "EF69CO10"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 7,
+   "bimestre": null,
+   "ordem": 19,
+   "eixo": "Cultura Digital",
+   "objetoGeral": "Segurança e responsabilidade no uso da tecnologia",
+   "objetos": [
+    "Tecnologia digital e sociedade"
+   ],
+   "habilidades": [
+    "EF69CO11"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 7,
+   "bimestre": null,
+   "ordem": 20,
+   "eixo": "Cultura Digital",
+   "objetoGeral": "Uso de tecnologias computacionais",
+   "objetos": [
+    "Tecnologia digital e sustentabilidade"
+   ],
+   "habilidades": [
+    "EF69CO12"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 8,
+   "bimestre": null,
+   "ordem": 1,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Programação",
+   "objetos": [
+    "Programação com listas e recursão"
+   ],
+   "habilidades": [
+    "EF08CO01",
+    "EF08CO02"
+   ],
+   "conteudos": [],
+   "pagina": 52,
+   "paginaImpressa": 48
+  },
+  {
+   "componente": "Computação",
+   "ano": 8,
+   "bimestre": null,
+   "ordem": 2,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Programação",
+   "objetos": [
+    "Algoritmos clássicos"
+   ],
+   "habilidades": [
+    "EF08CO03"
+   ],
+   "conteudos": [],
+   "pagina": 52,
+   "paginaImpressa": 48
+  },
+  {
+   "componente": "Computação",
+   "ano": 8,
+   "bimestre": null,
+   "ordem": 3,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Programação",
+   "objetos": [
+    "Projetos com programação"
+   ],
+   "habilidades": [
+    "EF08CO04"
+   ],
+   "conteudos": [],
+   "pagina": 52,
+   "paginaImpressa": 48
+  },
+  {
+   "componente": "Computação",
+   "ano": 8,
+   "bimestre": null,
+   "ordem": 4,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Sistemas distribuídos e internet",
+   "objetos": [
+    "Fundamentos de sistemas distribuídos"
+   ],
+   "habilidades": [
+    "EF08CO05"
+   ],
+   "conteudos": [],
+   "pagina": 52,
+   "paginaImpressa": 48
+  },
+  {
+   "componente": "Computação",
+   "ano": 8,
+   "bimestre": null,
+   "ordem": 5,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Sistemas distribuídos e internet",
+   "objetos": [
+    "Internet"
+   ],
+   "habilidades": [
+    "EF08CO06"
+   ],
+   "conteudos": [],
+   "pagina": 52,
+   "paginaImpressa": 48
+  },
+  {
+   "componente": "Computação",
+   "ano": 8,
+   "bimestre": null,
+   "ordem": 6,
+   "eixo": "Cultura Digital",
+   "objetoGeral": "Segurança e responsabilidade no uso da tecnologia",
+   "objetos": [
+    "Redes sociais e segurança da informação"
+   ],
+   "habilidades": [
+    "EF08CO07",
+    "EF08CO08",
+    "EF08CO09"
+   ],
+   "conteudos": [],
+   "pagina": 54,
+   "paginaImpressa": 50
+  },
+  {
+   "componente": "Computação",
+   "ano": 8,
+   "bimestre": null,
+   "ordem": 7,
+   "eixo": "Cultura Digital",
+   "objetoGeral": "Segurança e responsabilidade no uso da tecnologia",
+   "objetos": [
+    "Segurança em ambientes virtuais"
+   ],
+   "habilidades": [
+    "EF08CO10"
+   ],
+   "conteudos": [],
+   "pagina": 54,
+   "paginaImpressa": 50
+  },
+  {
+   "componente": "Computação",
+   "ano": 8,
+   "bimestre": null,
+   "ordem": 8,
+   "eixo": "Cultura Digital",
+   "objetoGeral": "Uso de tecnologias computacionais",
+   "objetos": [
+    "Uso crítico das mídias digitais"
+   ],
+   "habilidades": [
+    "EF08CO11"
+   ],
+   "conteudos": [],
+   "pagina": 54,
+   "paginaImpressa": 50
+  },
+  {
+   "componente": "Computação",
+   "ano": 8,
+   "bimestre": null,
+   "ordem": 9,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Programação",
+   "objetos": [
+    "Tipos de dados"
+   ],
+   "habilidades": [
+    "EF69CO01"
+   ],
+   "conteudos": [],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "componente": "Computação",
+   "ano": 8,
+   "bimestre": null,
+   "ordem": 10,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Programação",
+   "objetos": [
+    "Linguagem de Programação"
+   ],
+   "habilidades": [
+    "EF69CO02",
+    "EF69CO03"
+   ],
+   "conteudos": [],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "componente": "Computação",
+   "ano": 8,
+   "bimestre": null,
+   "ordem": 11,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Estratégias de solução de problemas",
+   "objetos": [
+    "Decomposição"
+   ],
+   "habilidades": [
+    "EF69CO04"
+   ],
+   "conteudos": [],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "componente": "Computação",
+   "ano": 8,
+   "bimestre": null,
+   "ordem": 12,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Estratégias de solução de problemas",
+   "objetos": [
+    "Generalização"
+   ],
+   "habilidades": [
+    "EF69CO05",
+    "EF69CO06"
+   ],
+   "conteudos": [],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "componente": "Computação",
+   "ano": 8,
+   "bimestre": null,
+   "ordem": 13,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Armazenamento e Transmissão de dados",
+   "objetos": [
+    "Fundamentos de transmissão de dados"
+   ],
+   "habilidades": [
+    "EF69CO07"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 8,
+   "bimestre": null,
+   "ordem": 14,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Armazenamento e Transmissão de dados",
+   "objetos": [
+    "Gestão de dados"
+   ],
+   "habilidades": [
+    "EF69CO08"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 8,
+   "bimestre": null,
+   "ordem": 15,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Sistemas distribuídos e internet",
+   "objetos": [
+    "Fundamentos de sistemas distribuídos"
+   ],
+   "habilidades": [
+    "EF69CO09"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 8,
+   "bimestre": null,
+   "ordem": 16,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Sistemas distribuídos e internet",
+   "objetos": [
+    "Internet"
+   ],
+   "habilidades": [
+    "EF69CO10"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 8,
+   "bimestre": null,
+   "ordem": 17,
+   "eixo": "Cultura Digital",
+   "objetoGeral": "Segurança e responsabilidade no uso da tecnologia",
+   "objetos": [
+    "Tecnologia digital e sociedade"
+   ],
+   "habilidades": [
+    "EF69CO11"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 8,
+   "bimestre": null,
+   "ordem": 18,
+   "eixo": "Cultura Digital",
+   "objetoGeral": "Uso de tecnologias computacionais",
+   "objetos": [
+    "Tecnologia digital e sustentabilidade"
+   ],
+   "habilidades": [
+    "EF69CO12"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 9,
+   "bimestre": null,
+   "ordem": 1,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Programação",
+   "objetos": [
+    "Programação usando grafos e árvores"
+   ],
+   "habilidades": [
+    "EF09CO01"
+   ],
+   "conteudos": [],
+   "pagina": 56,
+   "paginaImpressa": 52
+  },
+  {
+   "componente": "Computação",
+   "ano": 9,
+   "bimestre": null,
+   "ordem": 2,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Programação",
+   "objetos": [
+    "Projetos com programação"
+   ],
+   "habilidades": [
+    "EF09CO02"
+   ],
+   "conteudos": [],
+   "pagina": 56,
+   "paginaImpressa": 52
+  },
+  {
+   "componente": "Computação",
+   "ano": 9,
+   "bimestre": null,
+   "ordem": 3,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Programação",
+   "objetos": [
+    "Autômatos e linguagens baseadas em eventos"
+   ],
+   "habilidades": [
+    "EF09CO03"
+   ],
+   "conteudos": [],
+   "pagina": 56,
+   "paginaImpressa": 52
+  },
+  {
+   "componente": "Computação",
+   "ano": 9,
+   "bimestre": null,
+   "ordem": 4,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Sistemas distribuídos e internet",
+   "objetos": [
+    "Segurança cibernética"
+   ],
+   "habilidades": [
+    "EF09CO04",
+    "EF09CO05"
+   ],
+   "conteudos": [],
+   "pagina": 56,
+   "paginaImpressa": 52
+  },
+  {
+   "componente": "Computação",
+   "ano": 9,
+   "bimestre": null,
+   "ordem": 5,
+   "eixo": "Cultura Digital",
+   "objetoGeral": "Segurança e responsabilidade no uso da tecnologia",
+   "objetos": [
+    "Tecnologia digital e sociedade"
+   ],
+   "habilidades": [
+    "EF09CO06",
+    "EF09CO07",
+    "EF09CO08"
+   ],
+   "conteudos": [],
+   "pagina": 58,
+   "paginaImpressa": 54
+  },
+  {
+   "componente": "Computação",
+   "ano": 9,
+   "bimestre": null,
+   "ordem": 6,
+   "eixo": "Cultura Digital",
+   "objetoGeral": "Segurança e responsabilidade no uso da tecnologia",
+   "objetos": [
+    "Autoria em meio digital"
+   ],
+   "habilidades": [
+    "EF09CO09"
+   ],
+   "conteudos": [],
+   "pagina": 58,
+   "paginaImpressa": 54
+  },
+  {
+   "componente": "Computação",
+   "ano": 9,
+   "bimestre": null,
+   "ordem": 7,
+   "eixo": "Cultura Digital",
+   "objetoGeral": "Uso de tecnologias computacionais",
+   "objetos": [
+    "Qualidade da informação"
+   ],
+   "habilidades": [
+    "EF09CO10"
+   ],
+   "conteudos": [],
+   "pagina": 58,
+   "paginaImpressa": 54
+  },
+  {
+   "componente": "Computação",
+   "ano": 9,
+   "bimestre": null,
+   "ordem": 8,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Programação",
+   "objetos": [
+    "Tipos de dados"
+   ],
+   "habilidades": [
+    "EF69CO01"
+   ],
+   "conteudos": [],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "componente": "Computação",
+   "ano": 9,
+   "bimestre": null,
+   "ordem": 9,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Programação",
+   "objetos": [
+    "Linguagem de Programação"
+   ],
+   "habilidades": [
+    "EF69CO02",
+    "EF69CO03"
+   ],
+   "conteudos": [],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "componente": "Computação",
+   "ano": 9,
+   "bimestre": null,
+   "ordem": 10,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Estratégias de solução de problemas",
+   "objetos": [
+    "Decomposição"
+   ],
+   "habilidades": [
+    "EF69CO04"
+   ],
+   "conteudos": [],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "componente": "Computação",
+   "ano": 9,
+   "bimestre": null,
+   "ordem": 11,
+   "eixo": "Pensamento Computacional",
+   "objetoGeral": "Estratégias de solução de problemas",
+   "objetos": [
+    "Generalização"
+   ],
+   "habilidades": [
+    "EF69CO05",
+    "EF69CO06"
+   ],
+   "conteudos": [],
+   "pagina": 60,
+   "paginaImpressa": 56
+  },
+  {
+   "componente": "Computação",
+   "ano": 9,
+   "bimestre": null,
+   "ordem": 12,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Armazenamento e Transmissão de dados",
+   "objetos": [
+    "Fundamentos de transmissão de dados"
+   ],
+   "habilidades": [
+    "EF69CO07"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 9,
+   "bimestre": null,
+   "ordem": 13,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Armazenamento e Transmissão de dados",
+   "objetos": [
+    "Gestão de dados"
+   ],
+   "habilidades": [
+    "EF69CO08"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 9,
+   "bimestre": null,
+   "ordem": 14,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Sistemas distribuídos e internet",
+   "objetos": [
+    "Fundamentos de sistemas distribuídos"
+   ],
+   "habilidades": [
+    "EF69CO09"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 9,
+   "bimestre": null,
+   "ordem": 15,
+   "eixo": "Mundo Digital",
+   "objetoGeral": "Sistemas distribuídos e internet",
+   "objetos": [
+    "Internet"
+   ],
+   "habilidades": [
+    "EF69CO10"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 9,
+   "bimestre": null,
+   "ordem": 16,
+   "eixo": "Cultura Digital",
+   "objetoGeral": "Segurança e responsabilidade no uso da tecnologia",
+   "objetos": [
+    "Tecnologia digital e sociedade"
+   ],
+   "habilidades": [
+    "EF69CO11"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  },
+  {
+   "componente": "Computação",
+   "ano": 9,
+   "bimestre": null,
+   "ordem": 17,
+   "eixo": "Cultura Digital",
+   "objetoGeral": "Uso de tecnologias computacionais",
+   "objetos": [
+    "Tecnologia digital e sustentabilidade"
+   ],
+   "habilidades": [
+    "EF69CO12"
+   ],
+   "conteudos": [],
+   "pagina": 62,
+   "paginaImpressa": 58
+  }
+ ]
+}
