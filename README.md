@@ -9,7 +9,7 @@ Este repositório não é uma publicação oficial. Em caso de dúvida, vale o d
 <!-- tabela:inicio -->
 | Lugar | Documentos | Período | Currículos convertidos | Textos históricos | Normas |
 | --- | --- | --- | --- | --- | --- |
-| [Brasil](BR/README.md) | 1 | 2018 a 2018 | 1 | 0 | [42](BR/normas.md) |
+| [Brasil](BR/README.md) | 2 | 2018 a 2022 | 6 | 0 | [43](BR/normas.md) |
 | [Mato Grosso do Sul](MS/README.md) | 14 | 2019 a 2026 | 2 | 0 | [46](MS/normas.md) |
 <!-- tabela:fim -->
 
@@ -52,6 +52,10 @@ A pasta `escolas` tem um arquivo por estado, usado para descobrir o município e
 8. Nenhum dado de alunos, professores ou outras pessoas. Das escolas, só o cadastro público: nome, município, rede e código INEP.
 
 Para incluir algo, veja [COMO-ADICIONAR.md](COMO-ADICIONAR.md).
+
+## Créditos
+
+Os currículos da BNCC para a Educação Infantil e o Ensino Fundamental e o complemento de Computação usam os dados abertos do [bncc.dev](https://github.com/bncc-dev/bncc-dados), mantido pela Profy, sob a licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Os dados foram reorganizados e conferidos com os documentos oficiais. As correções estão nas fichas, em [BR/catalogo.json](BR/catalogo.json).
 
 ## Correções
 

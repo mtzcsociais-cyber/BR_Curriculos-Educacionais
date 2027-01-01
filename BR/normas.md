@@ -2,7 +2,7 @@
 
 # Brasil: normas
 
-Atualizado em 30/12/2026, da mais recente para a mais antiga.
+Atualizado em 01/01/2027, da mais recente para a mais antiga.
 
 - **✔ fonte**: os dados principais foram vistos na fonte do link.
 - **herdada**: veio de um catálogo anterior e ainda não foi conferida.
@@ -20,7 +20,8 @@ As ressalvas de cada norma estão no campo `observacao` do `catalogo.json`.
 | Lei Federal nº 14.817/2024 | 16/01/2024 | Diretrizes para valorização dos profissionais da educação escolar básica pública. | não conferida | herdada |
 | Decreto nº 11.713/2023 | 26/09/2023 | Estratégia Nacional de Escolas Conectadas. | não conferida | herdada |
 | Lei nº 14.533/2023 | 11/01/2023 | Política Nacional de Educação Digital (PNED). | não conferida | herdada |
-| Resolução CNE/CEB nº 1/2022 | 04/10/2022 | Normas sobre Computação na Educação Básica: Complemento à BNCC. | não conferida | herdada |
+| Resolução CNE/CEB nº 1/2022 | 04/10/2022 | Normas sobre Computação na Educação Básica: Complemento à BNCC. | não conferida | ✔ [fonte](https://goias.gov.br/educacao/wp-content/uploads/sites/40/2024/08/rceb001_22.pdf) |
+| Parecer CNE/CEB nº 2/2022 | 17/02/2022 | Normas sobre Computação na Educação Básica: Complemento à BNCC. | não conferida | herdada |
 | Lei nº 14.180/2021 | 01/07/2021 | Política de Inovação Educação Conectada. | não conferida | herdada |
 | Resolução CNE/CP nº 1/2021 | 05/01/2021 | DCN Gerais para a Educação Profissional e Tecnológica (DCNEPT). | não conferida | herdada |
 | MEC: Temas Contemporâneos Transversais na BNCC | 2019 | Contexto histórico e pressupostos pedagógicos dos TCT. | não conferida | herdada |
